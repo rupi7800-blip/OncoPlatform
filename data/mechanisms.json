@@ -13042,6 +13042,682 @@
      }
     }
    ]
+  },
+  {
+   "id": "ozono_ossigeno_osso_mammella",
+   "name": "Ozonoterapia e ossigenoterapia come adiuvanti nel carcinoma mammario con metastasi ossee",
+   "note": "Bozza v0. Nessuna affermazione di partenza fornita: ho trattato come ipotesi implicita da verificare che ossigenare il microambiente (con ozono o con ossigeno, iperbarico o normobarico) aiuti il controllo del tumore osseo da carcinoma mammario; 'ossigenoterapia' è inteso come ossigeno iperbarico (HBOT), normobarico e carbogeno, distinto dall'ozono. Esito: l'ipotesi non è supportata da dati diretti. (1) L'ipossia come meccanismo di progressione ossea (LOX, HIF, osteolisi, nicchia premetastatica) è sostenuta da dati preclinici, ma non da misure di pO2 nelle metastasi ossee umane, e il suo ruolo sugli osteoclasti è contraddittorio. (2) Ozono: nessuno studio su metastasi ossee del seno, né animale né clinico; in vitro effetti pro-apoptotici su MDA-MB-231 (5-20 µg/mL) e potenziamento della doxorubicina in MCF-7 e BT-474, con effetto opposto (protettivo) sui fibroblasti; nessuna iperattivazione di NRF2 in MCF-7; un solo pilota non controllato sulla pO2 tumorale; i dati clinici sull'osso riguardano l'osteonecrosi della mandibola (serie non controllate) e il dolore da inibitori dell'aromatasi (6 pazienti). (3) Ossigeno: nel topo l'HBOT ha ridotto crescita e metastasi di xenotrapianti mammari; nell'uomo l'unico RCT nel seno riguarda la tossicità tardiva da radioterapia (nessun vantaggio sul dolore in ITT, vantaggio sulla fibrosi), e la modifica dell'ipossia con radioterapia migliora il controllo locoregionale ma non l'incidenza di metastasi a distanza (revisione di 86 RCT). (4) Sicurezza: effetti avversi noti dell'HBOT (acuità visiva, barotrauma); per l'ozono segnalazioni opposte (rassegna con eventi gravi e decessi contro rassegna di assenza di effetti); interazioni con bifosfonati, denosumab, taxani, CDK4/6 e terapia endocrina non cercate. Verifica: 26 PMID e 8 record del registro riletti da me nella sessione; gli altri identificativi sono letti dagli agenti (verificata false); giri 2, 3 e passo 6 in corso. Nessuna informazione qui è una raccomandazione terapeutica.",
+   "normale": [
+    {
+     "testo": "Ossigenazione del midollo osseo nel topo: la pO2 misurata con microscopia a fosforescenza in vivo è sotto 32 mmHg con un minimo di circa 9,9 mmHg nelle regioni perisinusoidali profonde e valori meno bassi nella regione endostale; cambia dopo radioterapia e chemioterapia. Non sono state trovate misure di pO2 nel midollo di pazienti con metastasi ossee.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "24590072",
+      "verificata": false
+     },
+     "prova": "sperimentale"
+    },
+    {
+     "testo": "Ipossia e osteoclasti: una revisione sistematica di 20 studi (4 in vivo, 16 in vitro) trova più riassorbimento in ipossia in 12 di 14 studi sull'attività e più osteoclasti in 14, ma meno osteoclasti in 5; gli autori concludono che l'effetto rimane discusso.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "34576310",
+      "verificata": false
+     },
+     "prova": "revisione sistematica"
+    }
+   ],
+   "catena": [
+    {
+     "testo": "Ipossia e metastasi ossee del seno, anello 1: l'ipossia induce LOX nei tumori primari, che favorisce lesioni osteolitiche premetastatiche; il bersaglio di LOX riduce il carico metastatico in modelli (rassegne); in condizioni ipossiche la perdita di ULK1 riduce la mitofagia, aumenta le specie reattive mitocondriali, attiva NLRP3 e promuove differenziazione osteoclastica e metastasi ossea osteolitica nel topo.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "26732355",
+      "verificata": false
+     },
+     "prova": "rassegna e sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29098360",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "33213267",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Ipossia, anello 2: la modifica dell'ipossia (ossigeno normobarico o iperbarico, nitroimidazoli) associata a radioterapia curativa, in 86 RCT con 10.108 pazienti, migliora il controllo locoregionale (OR 0,77; IC 95% 0,71-0,86) e la sopravvivenza globale (OR 0,87; IC 95% 0,80-0,95) ma non ha effetto significativo sull'incidenza di metastasi a distanza né sulle complicanze da radiazioni. È il dato clinico più solido: il beneficio dell'ossigenazione riguarda il tumore irradiato localmente, non le metastasi a distanza.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "17827455",
+      "verificata": true
+     },
+     "prova": "revisione sistematica di RCT"
+    },
+    {
+     "testo": "Ossigeno, anello 3, animale: in topi NOD/SCID con xenotrapianti di MDA-MB-231 (triplo negativo) e BT-474, l'ossigeno iperbarico a 2,5 bar per 90 minuti ogni tre giorni ha ridotto la crescita tumorale e la proliferazione in entrambi i modelli e ridotto numero e area delle metastasi in MDA-MB-231, con calo di N-caderina, Axl e collagene I; non ha cambiato angiogenesi né efficacia del 5-fluorouracile.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28832662",
+      "verificata": true
+     },
+     "prova": "sperimentale"
+    },
+    {
+     "testo": "Ozono, anello 3, in vitro: su MDA-MB-231 l'ozono tra 5 e 20 µg/mL riduce la sopravvivenza in modo dose-dipendente e a 10 µg/mL aumenta i geni pro-apoptotici (con HUVEC come altra linea); in MCF-7 con tamoxifene, basse concentrazioni non sovrastimolano NRF2 né cambiano viabilità e migrazione, quindi non si ricava un effetto protettivo del tumore.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35936665",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39252536",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono con doxorubicina in vitro, direzioni opposte tra tumore e tessuto sano: dopo doxorubicina 1-50 µM, 30 µg/mL di ozono per 25 minuti riducono la vitalità e aumentano l'apoptosi in MCF-7 (luminale A) e in BT-474 (luminale B) e aumentano la vitalità dei fibroblasti L929; i livelli di TNF-alfa, TGF-beta, MMP-2 e MMP-9 cambiano in direzioni diverse nelle linee e gli autori discutono che le cellule possano sviluppare resistenza tramite queste molecole (affermazione speculativa).",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35649075",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37866151",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono e ossigenazione tumorale nell'uomo: in uno studio pilota non controllato su 18 pazienti con autoemotrasfusione con ozono in tre sedute non c'è variazione media significativa della pO2 tumorale, ma calano i valori ipossici (≤10 e ≤5 mmHg), con correlazione inversa (rho -0,725) tra aumento di ossigenazione e pO2 iniziale; in topi con tumore al colon l'acqua ozonizzata ha aumentato la pO2 intratumorale e l'effetto del cisplatino (senza gruppo di ossigeno nell'abstract).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "15257330",
+      "verificata": true
+     },
+     "prova": "pilota non controllato",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30186377",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono e osso, nell'animale (osso non tumorale): in ratti con osteoporosi da ovariectomia e zoledronato, ozono intraperitoneale 0,7 mg/kg a giorni alterni ha aumentato volume osseo e osteociti con sinergia con zoledronato; altri modelli (cranio di ratti diabetici, sutura palatina, alveolo) mostrano più osso neoformato con aumento o nessun cambiamento degli osteoclasti secondo la dose; nessun modello di osteolisi tumorale (letti da un sotto-agente, non riletti da me).",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37933908",
+      "verificata": false
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26991488",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "38747807",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "26136437",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Ozono e osso nell'uomo con metastasi: nell'osteonecrosi della mandibola da zoledronato (24 pazienti, metastasi ossee da seno in 11, senza controllo) risposta 75,0% (IC 95% 53,3-90,2) per intenzione di trattare e 100% nei completatori, 6 interruzioni per progressione oncologica e 11 su 12 lesioni profonde con chirurgia; meta-analisi di 6 studi (178 pazienti) con successo 71% e certezza molto bassa; sono endpoint di guarigione della mandibola e non di controllo del tumore osseo.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "26909261",
+      "verificata": true
+     },
+     "prova": "serie non controllata",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41379333",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono e dolore nel seno: in 6 pazienti con carcinoma mammario in terapia con anastrozolo, autoemoterapia ossigeno-ozono ha ridotto il dolore da 9,43 a 2,36 (P<0,001) e la fatica del 66%, senza controllo e senza dati sulla malattia ossea o sul tumore (letto da un sotto-agente).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38095411",
+      "verificata": false
+     },
+     "prova": "serie di 6 pazienti"
+    },
+    {
+     "testo": "Ossigeno iperbarico nel seno dopo radioterapia (RCT nel registro NCT04193722): in 189 donne con tossicità tardiva (30-40 sedute in 6-8 settimane), dolore a 6 mesi non significativamente diverso in ITT (50% contro 62%; OR 0,63; IC 95% 0,32-1,23; P=0,18), fibrosi ridotta (33% contro 51%; OR 0,36; P=0,02); solo 31 delle 125 offerte hanno accettato e completato (25%); tra i completatori dolore 32% contro 75% (analisi non randomizzata, CACE).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38329746",
+      "verificata": true
+     },
+     "prova": "RCT pragmatico",
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT04193722",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "36587606",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ossigeno iperbarico e osso irradiato: una revisione Cochrane di 18 studi (1071 partecipanti) sul danno tardivo da radiazioni trova risoluzione o miglioramento più probabile con HBOT (RR 1,39), nessun effetto sulla morte a un anno (RR 0,93), più dolore ridotto nell'osteoradionecrosi a 12 mesi (differenza -10,72) e più riduzione dell'acuità visiva (RR 4,03) e barotrauma dell'orecchio senza sham (RR 9,08); nel RCT HOPON (144 randomizzati, 100 analizzati) l'HBOT non ha ridotto l'osteoradionecrosi alla mandibola irradiata dopo estrazioni (6,4% contro 5,7%; OR 1,13; IC 95% 0,14-8,92), con più abbandoni nel braccio HBOT.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37585677",
+      "verificata": true
+     },
+     "prova": "revisione Cochrane",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30851351",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "ridondanze": {
+    "studiate": true,
+    "voci": [
+     {
+      "testo": "Vie di adattamento all'ipossia non toccate dall'ossigeno: in cellule di seno (MCF7, T47D) l'HIF-2alfa e non l'HIF-1alfa induce staminalità in ipossia tramite specie reattive mitocondriali e stress del reticolo; UBE3B stabilizza HIF-2alfa; non è stato testato se ossigeno o ozono agiscano su queste vie (letti da un sotto-agente).",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "35301432",
+       "verificata": false
+      },
+      "prova": "sperimentale",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "37783786",
+        "verificata": false
+       }
+      ]
+     },
+     {
+      "testo": "L'ossigenazione può avere effetti opposti sull'osso: in un modello di artrosi gli osteoclasti attivati aumentano l'ossigeno nell'osso subcondrale e mantenere l'ipossia rallenta la degenerazione; l'ipossia aumenta il riassorbimento in 12 studi su 14 e riduce gli osteoclasti in 5; quindi 'più ossigeno' non è automaticamente protettivo per l'osso.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "37018403",
+       "verificata": false
+      },
+      "prova": "sperimentale",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "34576310",
+        "verificata": false
+       }
+      ]
+     },
+     {
+      "testo": "L'ozono agisce su HIF-1alfa in direzioni opposte secondo il modello: nel cuore di coniglio il precondizionamento con ozono aumenta HIF-1alfa e protegge; in ratti diabetici lo riduce con meno caspasi; in un modello esofageo nel topo ozono più radioterapia riduce HIF-1alfa nel sangue (letti da un sotto-agente).",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "35658224",
+       "verificata": false
+      },
+      "prova": "sperimentale",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "26614261",
+        "verificata": false
+       },
+       {
+        "tipo": "PMID",
+        "id": "38842109",
+        "verificata": false
+       }
+      ]
+     },
+     {
+      "testo": "Ozono contro ossigeno nel solo modello animale che li separa (coniglio VX2): sopravvivenza 7/14 con ozono e ossigeno, 3/13 con solo ossigeno, 1/14 sham, calcolo mio con test esatto di Fisher P circa 0,24; il contributo dell'ossigeno non è escluso, e nessun confronto analogo esiste nel seno o nell'osso.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "18224691",
+       "verificata": true
+      },
+      "prova": "sperimentale"
+     },
+     {
+      "testo": "Gli effetti protettivi sul tessuto sano sono un segnale a doppio taglio: l'ozono protegge cardiomiociti e fibroblasti dalla doxorubicina (stress ossidativo) e ha ridotto la cardiotossicità nel ratto; non è stato dimostrato che la protezione dei tessuti sani non protegga anche il tumore (inferenza mia).",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "31827546",
+       "verificata": false
+      },
+      "prova": "sperimentale",
+      "inferenza": true,
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "25097769",
+        "verificata": false
+       }
+      ]
+     },
+     {
+      "testo": "Rischio di stimolazione tumorale da ossigeno iperbarico: le rassegne lette concludono che non ci sono prove che l'HBOT stimoli la crescita o le recidive (rassegne narrative, senza numeri propri), con un'unica rassegna sul glioma che riporta 'diverse ricerche' favorevoli alla progressione senza dati; nessun RCT con recidiva o progressione come endpoint nel seno.",
+      "livello": "ipotesi",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "23054400",
+       "verificata": false
+      },
+      "prova": "rassegna narrativa",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "12841604",
+        "verificata": false
+       },
+       {
+        "tipo": "PMID",
+        "id": "34472495",
+        "verificata": false
+       }
+      ]
+     }
+    ]
+   },
+   "tentativi": [
+    {
+     "composto": "Ozono (insufflazione) per osteonecrosi della mandibola in pazienti con metastasi ossee in terapia con zoledronato",
+     "bersaglio": "osteonecrosi della mandibola (non il tumore osseo)",
+     "fase": "prospettico non controllato, 24 pazienti (11 con seno)",
+     "esito": "Risposta 75,0% ITT; 6 interruzioni per progressione oncologica",
+     "ragione": "Nessun controllo; endpoint di guarigione; nessun dato sul tumore",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "26909261",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno-ozono (insufflazione) prima di estrazioni in pazienti a rischio di osteonecrosi",
+     "bersaglio": "prevenzione osteonecrosi della mandibola",
+     "fase": "RCT di fase 1-2, 117 pazienti (NCT06072404); infiltrazione di ozono fase 1-2 con 50 pazienti, sospesa per la pandemia (NCT05036837)",
+     "esito": "Risultati registrati presenti per il primo, direzione del confronto non verificata da me",
+     "ragione": "Non sono studi sulle metastasi ossee",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38807567",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT06072404",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT05036837",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Ozono con sintomi del seno",
+     "bersaglio": "dolore e fatica da inibitori dell'aromatasi",
+     "fase": "serie di 6 pazienti",
+     "esito": "Dolore da 9,43 a 2,36",
+     "ragione": "Nessun controllo",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38095411",
+      "verificata": false
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico dopo radioterapia mammaria",
+     "bersaglio": "tossicità tardiva (dolore, fibrosi)",
+     "fase": "RCT pragmatico, 189 donne (NCT04193722)",
+     "esito": "Dolore ITT non significativo; fibrosi ridotta",
+     "ragione": "Solo il 25% ha accettato e completato; non riguarda il tumore",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38329746",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT04193722",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Ossigeno iperbarico acuto dopo radioterapia mammaria",
+     "bersaglio": "fibrosi",
+     "fase": "RCT fase 2 (NCT03916068)",
+     "esito": "Terminato: arruolamento insufficiente, 1 partecipante",
+     "ragione": "Non valutabile",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03916068",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico con terapia neoadiuvante nel carcinoma mammario",
+     "bersaglio": "risposta patologica completa",
+     "fase": "fase 1/2 a braccio singolo, 161 previsti (NCT06811870, in reclutamento)",
+     "esito": "Nessun risultato",
+     "ragione": "Primo trial di HBOT con endpoint tumorale nel seno trovato; nessun dato",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT06811870",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico in carcinoma mammario con metastasi polmonari",
+     "bersaglio": "risposta obiettiva",
+     "fase": "concept a braccio non controllato, 10 previsti (NCT07514728)",
+     "esito": "Nessun risultato",
+     "ragione": "Sono metastasi polmonari, non ossee",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT07514728",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico per prevenire l'osteoradionecrosi della mandibola",
+     "bersaglio": "osteoradionecrosi",
+     "fase": "RCT fase 3 (HOPON), 144 randomizzati",
+     "esito": "ORN 6,4% contro 5,7%; HBOT non necessario secondo gli autori",
+     "ragione": "Incidenza di ORN bassa, abbandoni maggiori nel braccio HBOT",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "30851351",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Carbogeno e nicotinamide con radioterapia accelerata (ARCON) nel carcinoma laringeo e carbogeno-nicotinamide nel carcinoma vescicale",
+     "bersaglio": "controllo locale",
+     "fase": "RCT fase 3 (NCT00147732, 345) e (NCT00033436, 330), completati",
+     "esito": "Nessun risultato nel registro; PMID non cercati",
+     "ragione": "Non riguardano il seno né l'osso",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT00147732",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT00033436",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Ozono in autoemotrasfusione, pilota di pO2",
+     "bersaglio": "ossigenazione tumorale",
+     "fase": "pilota non controllato, 18 pazienti",
+     "esito": "Nessuna variazione media; meno valori ipossici",
+     "ragione": "Senza controllo; tumori misti",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "15257330",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Terapia integrata con ozono, chemioterapia, radioterapia mirata e immunoterapia",
+     "bersaglio": "carcinoma mammario triplo negativo con metastasi polmonari",
+     "fase": "caso clinico singolo",
+     "esito": "Remissione completa a 5 anni",
+     "ragione": "Ozono non isolabile dagli altri trattamenti; non ossee",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "41718279",
+      "verificata": true
+     }
+    }
+   ],
+   "finestra": [
+    {
+     "testo": "Ozono, dosi in vitro: 5-20 µg/mL su MDA-MB-231; 30 µg/mL per 25 minuti con doxorubicina su MCF-7 e BT-474; nel ratto, 0,7 mg/kg per via intraperitoneale a giorni alterni sull'osso non tumorale e 4-25 µg/mL in irrigazioni; concentrazioni usate nell'uomo per l'autoemoterapia (35-40 µg/mL, da una mappa di studi su COVID-19, letta da un sotto-agente) e confronto con quelle in vitro è un calcolo mio senza base in una curva dose-risposta umana; una curva bifasica dell'ozono terapeutico nel tumore non è dimostrata.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35936665",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35649075",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "37933908",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Ossigeno iperbarico, dosi: nel topo 2,5 bar per 90 minuti ogni tre giorni; nell'uomo 30-40 sedute in 6-8 settimane nel seno irradiato e 30 immersioni a 2,4 ATA per 80-90 minuti nella mandibola irradiata; nel ratto la pO2 tumorale dopo la decompressione torna al basale in 5-10 minuti (letto da un sotto-agente), quindi la finestra temporale per la radioterapia è breve; nessuna dose è definita per metastasi ossee.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "30851351",
+      "verificata": true
+     },
+     "prova": "RCT",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38329746",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "28832662",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26501141",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Sicurezza dell'ossigeno iperbarico: riduzione dell'acuità visiva RR 4,03 (IC 95% 1,65-9,84; 5 RCT, 438 partecipanti) e barotrauma dell'orecchio RR 9,08 senza sham (4 RCT, 357 partecipanti); intensità del trattamento come principale motivo di rifiuto (75% non ha accettato nel RCT sul seno).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37585677",
+      "verificata": true
+     },
+     "prova": "revisione Cochrane",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38329746",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Sicurezza dell'ozono: una rassegna critica scrive che le terapie con ossigeno-ozono hanno causato eventi gravi e decessi (senza n nell'abstract); una rassegna narrativa scrive che non si sono osservati effetti collaterali acuti o cronici in milioni di pazienti trattati con autoemoterapia ozonizzata (senza dati quantitativi); nelle serie su osteonecrosi della mandibola nessun evento avverso su 24 pazienti.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "20043470",
+      "verificata": true
+     },
+     "prova": "rassegne",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "10795372",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26909261",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Interazioni con bifosfonati, denosumab, taxani, inibitori di CDK4/6, terapia endocrina e radioterapia (ozono) non sono state cercate in modo dedicato; per la doxorubicina esistono solo dati in vitro e nel ratto (potenziamento nel tumore in vitro, protezione del cuore e dei fibroblasti); fonte non reperita per le altre classi.",
+     "livello": "ipotesi",
+     "fonte": null,
+     "prova": "nessuna fonte"
+    }
+   ],
+   "buchi": [
+    {
+     "domanda": "Da verificare con agenti (passo 6): effetto di ozono o ossigeno su crescita tumorale e osteolisi in un modello di metastasi ossea del seno.",
+     "verifica": "Da verificare con agenti (passo 6).",
+     "disegno": "Da definire.",
+     "falsificazione": "Da definire."
+    },
+    {
+     "domanda": "Da verificare con agenti (passo 6): interazione con bifosfonati, denosumab, CDK4/6, taxani e radioterapia.",
+     "verifica": "Da verificare con agenti (passo 6).",
+     "disegno": "Da definire.",
+     "falsificazione": "Da definire."
+    },
+    {
+     "domanda": "Da verificare con agenti (passo 6): misura della pO2 nelle metastasi ossee e un biomarcatore di risposta.",
+     "verifica": "Da verificare con agenti (passo 6).",
+     "disegno": "Da definire.",
+     "falsificazione": "Da definire."
+    }
+   ],
+   "parametri": [
+    {
+     "nome": "Controllo locoregionale con modifica dell'ipossia più radioterapia",
+     "stato": "misurato",
+     "valore": "OR 0,77 (IC 95% 0,71-0,86); nessun effetto sulle metastasi a distanza",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "17827455",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "HBOT nel seno irradiato: dolore a 6 mesi in ITT",
+     "stato": "misurato",
+     "valore": "50% contro 62%; OR 0,63 (0,32-1,23); fibrosi OR 0,36",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38329746",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "HBOT, prevenzione dell'osteoradionecrosi della mandibola",
+     "stato": "misurato",
+     "valore": "6,4% contro 5,7% (OR 1,13)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "30851351",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Ozono su MDA-MB-231 in vitro",
+     "stato": "misurato",
+     "valore": "5-20 µg/mL, dose-dipendente",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35936665",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Sopravvivenza con ozono, ossigeno e sham nel coniglio VX2",
+     "stato": "misurato",
+     "valore": "7/14, 3/13, 1/14",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "18224691",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "pO2 nelle metastasi ossee umane",
+     "stato": "assente",
+     "valore": "fonte non reperita",
+     "fonte": null
+    },
+    {
+     "nome": "Trial di ozono con endpoint tumorale nel seno o nell'osso",
+     "stato": "assente",
+     "valore": "nessuno trovato nel registro dal sotto-agente",
+     "fonte": null
+    },
+    {
+     "nome": "Trial di ossigeno iperbarico con endpoint tumorale nel seno",
+     "stato": "in corso",
+     "valore": "fase 1/2 a braccio singolo, 161 previsti, senza risultati",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT06811870",
+      "verificata": true
+     }
+    }
+   ]
   }
  ]
 }
