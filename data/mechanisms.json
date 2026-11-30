@@ -13964,7 +13964,7 @@
   {
    "id": "cancro_parassita",
    "name": "Il cancro come parassita: agenti infettivi, tumori trasmissibili e antiparassitari (la tesi 'va trattato come un parassita' è supportata solo in senso ristretto)",
-   "note": "Bozza v0. Affermazione di partenza: la letteratura dice che alcuni tumori possono essere causati da virus o parassiti, e sta avanzando la teoria che il cancro sia un parassita e vada trattato come tale per essere debellato. Verifica: sono tre affermazioni diverse con evidenza molto diversa. (1) Agenti infettivi che causano tumori: dimostrato, con interventi di prevenzione su endpoint tumorale per HPV, HBV e H. pylori (quasi-sperimentali o con effetto modesto), mentre per gli elminti (opistorchi, schistosomi) l'evidenza è epidemiologica e non è stato trovato un intervento con endpoint tumorale. La quota di tumori attribuibile a infezioni è una minoranza (circa 2,2 milioni di casi nel 2018 secondo PMID 31862245; 16,1% nel 2008 secondo PMID 22575588, non riletto). (2) Tumori trasmissibili tra individui: esistono in animali (cane, diavolo della Tasmania, bivalvi) dove la cellula tumorale è letteralmente l'agente; nell'uomo l'unico equivalente naturale non è stato trovato, restano il tumore trasmesso da donatore in trapianto e la trasmissione materno-fetale; il caso di tumore di origine di tenia (Hymenolepis nana) è un singolo paziente con HIV (NEJM 2015, non 2022 come scritto in una bozza di partenza), senza repliche trovate. (3) 'Il cancro è un parassita': per i tumori umani non trasmissibili è un'analogia o un'ipotesi (evoluzione somatica, cheating, atavismo) senza test sperimentali; un confronto su 112 specie di mammiferi in zoo non ha trovato che la ricchezza di parassiti aumenti il rischio di cancro. 'Trattare come un parassita' con antielmintici: evidenza preclinica; nei pochi studi clinici trovati, un fase 2a con mebendazolo in tumori gastrointestinali refrattari ha avuto progressione rapida in tutti i pazienti (PMID 33903692) e un fase 1/2 registrato (NCT03628079) è terminato per 'lack of effect'; nessun RCT di efficacia letto. Convenzione: 'verificata' vuol dire riletta da me o confrontata con l'abstract nel giro 2 da un sotto-agente; le altre fonti sono lette solo da agenti (verificata false). Verifica: 16 PMID e 4 record del registro riletti da me; giri 2 e 3 in corso. Le affermazioni negative (nessun tumore umano contagioso naturale, nessun trial randomizzato di efficacia) valgono solo per le ricerche fatte. Nessuna informazione qui è una raccomandazione terapeutica né di dosi; fenbendazolo e ivermectina circolano come 'cure' a dosi non studiate e la scheda li tratta solo come dati di letteratura.",
+   "note": "Bozza v0. Affermazione di partenza: la letteratura dice che alcuni tumori possono essere causati da virus o parassiti, e sta avanzando la teoria che il cancro sia un parassita e vada trattato come tale per essere debellato. Verifica: sono tre affermazioni diverse con evidenza molto diversa. (1) Agenti infettivi che causano tumori: dimostrato, con interventi di prevenzione su endpoint tumorale per HPV, HBV e H. pylori (quasi-sperimentali o con effetto modesto), mentre per gli elminti (opistorchi, schistosomi) l'evidenza è epidemiologica e non è stato trovato un intervento con endpoint tumorale. La quota di tumori attribuibile a infezioni è una minoranza (circa 2,2 milioni di casi nel 2018 secondo PMID 31862245; 16,1% nel 2008 secondo PMID 22575588, non riletto). (2) Tumori trasmissibili tra individui: esistono in animali (cane, diavolo della Tasmania, bivalvi) dove la cellula tumorale è letteralmente l'agente; nell'uomo non è stato trovato un equivalente naturale (una review letta da un agente parla di rari casi sparsi di trasmissione persona-persona), restano il tumore trasmesso da donatore in trapianto e la trasmissione materno-fetale; il caso di tumore di origine di tenia (Hymenolepis nana) è un singolo paziente con HIV (NEJM 2015, non 2022 come scritto in una bozza di partenza), senza repliche trovate. (3) 'Il cancro è un parassita': per i tumori umani non trasmissibili è un'analogia o un'ipotesi (evoluzione somatica, cheating, atavismo) senza test sperimentali; un confronto su 112 specie di mammiferi in zoo non ha trovato che la ricchezza di parassiti aumenti il rischio di cancro. 'Trattare come un parassita' con antielmintici: evidenza preclinica; nei pochi studi clinici trovati, un fase 2a con mebendazolo in tumori gastrointestinali refrattari ha avuto progressione rapida in tutti i pazienti (PMID 33903692) e un fase 1/2 registrato (NCT03628079) è terminato per 'lack of effect'; nessun RCT di efficacia letto. Convenzione: 'verificata' vuol dire riletta da me o confrontata con l'abstract nel giro 2 da un sotto-agente; le altre fonti sono lette solo da agenti (verificata false). Verifica: 20 PMID e 4 record del registro riletti da me; 40 altri PMID confrontati con l'abstract nel giro 2; giro 3 su affermazioni negative e registro (7 record riletti da un agente) fatto, con correzioni applicate. Le affermazioni negative (nessun caso documentato di tumore umano contagioso per via naturale trovato, nessun RCT di efficacia trovato) valgono solo per le ricerche fatte, che hanno letto in genere i primi 10 risultati per query. Le dosi citate sono dosi di studio, non indicazioni, e i disegni proposti sono ipotesi di ricerca. Nessuna informazione qui è una raccomandazione terapeutica né di dosi; fenbendazolo e ivermectina circolano come 'cure' a dosi non studiate e la scheda li tratta solo come dati di letteratura.",
    "normale": [
     {
      "testo": "Verdetto sulla premessa: 'alcuni tumori sono causati da virus o parassiti' è dimostrato (IARC); 'il cancro è un parassita' è supportato in senso letterale solo per i tumori trasmissibili degli animali; per i tumori umani non trasmissibili è un'analogia senza test; 'va trattato come un parassita per essere debellato' non è supportato da dati clinici (vedi tentativi e finestra).",
@@ -13993,7 +13993,7 @@
       {
        "tipo": "PMID",
        "id": "22575588",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
@@ -14003,29 +14003,34 @@
      "fonte": {
       "tipo": "PMID",
       "id": "22575588",
-      "verificata": false
+      "verificata": true
      },
      "prova": "calcolo mio: 100% - 16,1%",
      "inferenza": true
     },
     {
-     "testo": "Tumori trasmissibili tra individui in animali: il tumore venereo trasmissibile del cane (CTVT) persiste come 'allotrapianto parassita', il tumore facciale del diavolo della Tasmania ha causato un calo di popolazione superiore al 60%, e neoplasie trasmissibili sono documentate nei bivalvi (cellule vitali in acqua di mare oltre 12 giorni a 10 °C).",
-     "livello": "clinico",
+     "testo": "Tumori trasmissibili tra individui in animali: il tumore venereo trasmissibile del cane (CTVT) persiste come 'allotrapianto parassita', il tumore facciale del diavolo della Tasmania ha causato un calo di popolazione superiore al 60%, e neoplasie trasmissibili sono documentate nei bivalvi (in esperimenti su cellule, il 50% sopravvive oltre 12 giorni in acqua di mare a 10 °C) e nel criceto siriano secondo una review letta da un agente.",
+     "livello": "animale",
      "fonte": {
       "tipo": "PMID",
       "id": "23981098",
-      "verificata": false
+      "verificata": true
      },
      "prova": "revisioni e studi ambientali",
      "altre_fonti": [
       {
        "tipo": "PMID",
        "id": "18715674",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "35335607",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34093847",
        "verificata": false
       }
      ]
@@ -14053,26 +14058,26 @@
       {
        "tipo": "PMID",
        "id": "32535833",
-       "verificata": false
+       "verificata": true
       }
      ]
     }
    ],
    "catena": [
     {
-     "testo": "HPV: E6 e E7 inattivano p53 e pRb; l'integrazione del genoma è descritta come evento precoce; le review dichiarano che p53 e pRb non spiegano da sole l'intera oncogenesi.",
+     "testo": "HPV: E6 e E7 inattivano p53 e pRb; l'integrazione del genoma è descritta come evento precoce; una review più recente (PMID 39378679) dichiara che p53 e pRb non spiegano da sole l'intera oncogenesi.",
      "livello": "in_vitro",
      "fonte": {
       "tipo": "PMID",
       "id": "31319555",
-      "verificata": false
+      "verificata": true
      },
-     "prova": "meccanicistico, review",
+     "prova": "review meccanicistica",
      "altre_fonti": [
       {
        "tipo": "PMID",
        "id": "39378679",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
@@ -14106,7 +14111,7 @@
       {
        "tipo": "PMID",
        "id": "36690297",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
@@ -14128,46 +14133,51 @@
      ]
     },
     {
-     "testo": "Schistosoma haematobium e cancro della vescica (circa 70% a cellule squamose nelle serie da schistosomiasi, review) e Opisthorchis/Clonorchis e colangiocarcinoma (IARC gruppo 1; meccanismi proposti: danno meccanico, infiammazione e stress ossidativo, proteine secrete mitogene, nitrosamine come cofattore; modello criceto): associazione forte; non è stato trovato un trial di intervento con endpoint tumorale; i metaboliti oxisterolo-simili e la granulina non sono verificati.",
+     "testo": "Schistosoma haematobium e cancro della vescica (circa 70% a cellule squamose nelle serie da schistosomiasi, review) e Opisthorchis/Clonorchis e colangiocarcinoma (IARC gruppo 1; meccanismi proposti: danno meccanico, infiammazione e stress ossidativo, proteine secrete mitogene, nitrosamine come cofattore; modello criceto): associazione forte; non è stato trovato un trial di intervento con endpoint tumorale (una review storica, PMID 31965953, afferma che dopo praziquantel e distribuzione di massa l'incidenza del carcinoma squamoso associato è diminuita: dato ecologico, non primario); i metaboliti oxisterolo-simili e la granulina non sono verificati.",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
       "id": "18815920",
-      "verificata": false
+      "verificata": true
      },
      "prova": "epidemiologia e animale",
      "altre_fonti": [
       {
        "tipo": "PMID",
        "id": "28105582",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "23772655",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "20085587",
-       "verificata": false
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "31965953",
+       "verificata": true
       }
      ]
     },
     {
-     "testo": "MCPyV nel carcinoma di Merkel: small T e imitazione del large T riprogrammano cellule murine SOX9+ in senso neuroendocrino solo in una parte delle cellule; il ciclo completo di trasformazione nell'uomo non è dimostrato. HTLV-1: il 3-5% degli infetti sviluppa leucemia a cellule T dopo decenni; Tax e HBZ sono i due oncogeni.",
+     "testo": "MCPyV nel carcinoma di Merkel: small T e imitazione del large T riprogrammano cellule murine SOX9+ in senso neuroendocrino solo in una parte delle cellule; il ciclo completo di trasformazione nell'uomo non è dimostrato. HTLV-1 (dato clinico): il 3-5% degli infetti sviluppa leucemia a cellule T dopo decenni; Tax e HBZ sono i due oncogeni.",
      "livello": "animale",
      "fonte": {
       "tipo": "PMID",
       "id": "37257637",
-      "verificata": false
+      "verificata": true
      },
      "prova": "ex vivo e modello murino",
      "altre_fonti": [
       {
        "tipo": "PMID",
        "id": "33200368",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
@@ -14177,29 +14187,29 @@
      "fonte": {
       "tipo": "PMID",
       "id": "32133709",
-      "verificata": false
+      "verificata": true
      },
      "prova": "epidemiologico, meccanismo non dimostrato"
     },
     {
-     "testo": "CTVT e DFTD eludono l'immunità con perdita di MHC e citochine immunosoppressive (TGF-beta, IL-10); contraddizione: in 22 cani con CTVT naturale MHC I e II erano più espressi nella fase di regressione senza prova immunologica della regressione.",
+     "testo": "CTVT e DFTD eludono l'immunità con perdita di MHC e citochine immunosoppressive; nel sarcoma venereo canino trapiantato le cellule progressive non esprimevano MHC e il 30-40% delle regressive sì; contraddizione: in 22 cani con CTVT naturale MHC I e II erano più espressi nella fase di regressione senza prova immunologica della regressione.",
      "livello": "animale",
      "fonte": {
       "tipo": "PMID",
       "id": "2949770",
-      "verificata": false
+      "verificata": true
      },
      "prova": "studi animali e veterinari; livello 'clinico veterinario' per la serie di cani",
      "altre_fonti": [
       {
        "tipo": "PMID",
        "id": "25187312",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "35240476",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
@@ -14209,14 +14219,14 @@
      "fonte": {
       "tipo": "PMID",
       "id": "15919162",
-      "verificata": false
+      "verificata": true
      },
      "prova": "concettuale",
      "altre_fonti": [
       {
        "tipo": "PMID",
        "id": "38338903",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
@@ -14230,12 +14240,12 @@
     "studiate": true,
     "voci": [
      {
-      "testo": "Teoria della mutazione somatica e correlazione tra rischio vita-intera del tumore e numero di divisioni delle cellule staminali (r=0,81): spiegazione senza agenti esterni; le critiche pubblicate a questo lavoro non sono state cercate.",
+      "testo": "Teoria della mutazione somatica e correlazione tra rischio vita-intera del tumore e numero di divisioni delle cellule staminali (r=0,81); gli autori attribuiscono circa un terzo della variazione tra tessuti a fattori ambientali o ereditari, quindi non è una spiegazione 'senza agenti esterni'; le critiche pubblicate a questo lavoro non sono state cercate.",
       "livello": "clinico",
       "fonte": {
        "tipo": "PMID",
        "id": "25554788",
-       "verificata": false
+       "verificata": true
       },
       "prova": "correlazionale"
      },
@@ -14245,31 +14255,31 @@
       "fonte": {
        "tipo": "PMID",
        "id": "21503935",
-       "verificata": false
+       "verificata": true
       },
       "prova": "teorica",
       "altre_fonti": [
        {
         "tipo": "PMID",
         "id": "33984158",
-        "verificata": false
+        "verificata": true
        },
        {
         "tipo": "PMID",
         "id": "26056363",
-        "verificata": false
+        "verificata": true
        }
       ]
      },
      {
-      "testo": "Infiammazione cronica del microambiente: sostiene proliferazione e instabilità genetica e spiega tumori non infettivi.",
-      "livello": "clinico",
+      "testo": "Infiammazione cronica del microambiente: contribuisce a proliferazione e sopravvivenza ed è proposta come settimo 'hallmark'; non spiega da sola i tumori non infettivi.",
+      "livello": "ipotesi",
       "fonte": {
        "tipo": "PMID",
        "id": "19468060",
-       "verificata": false
+       "verificata": true
       },
-      "prova": "review"
+      "prova": "review di meccanismi"
      },
      {
       "testo": "Microbioma intratumorale, dato contraddittorio: 1.526 tumori di 7 tipi con composizioni batteriche tipo-specifiche, in gran parte intracellulari (Science 2020); il lavoro di Poore su 18.116 campioni TCGA è marcato come pubblicazione ritrattata nei metadati; una rianalisi (mBio 2023) sostiene che la maggior parte dei microbi riportati non era presente nei campioni. Le risposte dei gruppi originali non sono state cercate.",
@@ -14294,18 +14304,35 @@
       ]
      },
      {
-      "testo": "Il micobioma nel pancreas: funghi circa 3.000 volte più abbondanti nel tumore e Malassezia, non Candida, accelera l'oncogenesi nel topo; il modello 'cancro = Candida' non è sostenuto, e uno studio sulla prevalenza di Candida salivare in 44 pazienti con carcinoma orale non lo supporta.",
+      "testo": "Il micobioma nel pancreas: funghi circa 3.000 volte più abbondanti nel tumore e Malassezia, non Candida, accelera l'oncogenesi nel topo; il modello 'cancro = Candida' non è sostenuto, e uno studio osservazionale su 44 pazienti con carcinoma orale (75% positivi per Candida; il trattamento non ha cambiato la prevalenza) non testa la causalità e non è una prova né a favore né contro.",
       "livello": "animale",
       "fonte": {
        "tipo": "PMID",
        "id": "31578522",
-       "verificata": false
+       "verificata": true
       },
       "prova": "modello murino con osservazione umana",
       "altre_fonti": [
        {
         "tipo": "PMID",
         "id": "33608227",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Contro-dati sul modello oncogeno dei parassiti: nel topo l'infezione da Hymenolepis nana riduce i tumori cutanei indotti da DMBA, in direzione opposta all'ipotesi oncogena (letto da un agente); forme aberranti di H. nana senza tumore sono descritte in immunosoppressi.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "31255915",
+       "verificata": false
+      },
+      "prova": "modello murino",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "12792874",
         "verificata": false
        }
       ]
@@ -14381,6 +14408,25 @@
      }
     },
     {
+     "composto": "Valganciclovir con gemcitabina e acido valproico (induzione del ciclo litico di EBV) nel carcinoma nasofaringeo refrattario",
+     "bersaglio": "EBV intratumorale",
+     "fase": "fase I/II non randomizzata, 8 pazienti",
+     "esito": "risposta parziale 2 su 8 (25%), stabilità 3 su 8 (37,5%), sopravvivenza mediana 9 mesi (IC 95% 7-17)",
+     "ragione": "combinazione, senza controllo; è un antivirale con endpoint tumorale, ma non randomizzato; un RCT di fase 3 registrato (NCT03656965, aciclovir con radio-chemioterapia, 50 previsti, UNKNOWN) ha come endpoint primario l'eliminazione del DNA EBV, un surrogato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "25920375",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03656965",
+       "verificata": false
+      }
+     ]
+    },
+    {
      "composto": "Mebendazolo con temozolomide, gliomi di alto grado di nuova diagnosi",
      "bersaglio": "tubulina; altri",
      "fase": "fase 1, 24 pazienti, NCT01729260 (completato, senza risultati nel registro)",
@@ -14404,7 +14450,7 @@
      "bersaglio": "tubulina; altri",
      "fase": "fase 2a, 11 pazienti (10 trattati)",
      "esito": "progressione in tutti; 4 con criteri di iperprogressione; solo 5 con concentrazione sierica bersaglio",
-     "ragione": "nessun effetto grave; il registro NCT03628079 è terminato per 'lack of effect' (11 arruolati)",
+     "ragione": "nessun effetto grave; NCT03628079 (11 arruolati, terminato per 'lack of effect', endpoint primari di sicurezza e non di efficacia) è probabilmente lo stesso studio, ma il PMID non cita l'NCT nell'abstract: identità non verificata",
      "fonte": {
       "tipo": "PMID",
       "id": "33903692",
@@ -14421,9 +14467,9 @@
     {
      "composto": "Mebendazolo adiuvante nel colon",
      "bersaglio": "tubulina; altri",
-     "fase": "fase 3, NCT03925662, 40 previsti, in reclutamento",
+     "fase": "fase 3, NCT03925662, 40 previsti, in reclutamento, randomizzato",
      "esito": "nessun risultato",
-     "ragione": "il registro non è stato aggiornato di recente secondo l'agente; la randomizzazione non è stata verificata",
+     "ragione": "il registro indica assegnazione randomizzata (FOLFOX e bevacizumab con o senza mebendazolo) ma l'ultimo aggiornamento risale al 2019-04-24 con stato RECRUITING",
      "fonte": {
       "tipo": "NCT",
       "id": "NCT03925662",
@@ -14445,7 +14491,7 @@
       {
        "tipo": "PMID",
        "id": "29544454",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
@@ -14462,40 +14508,52 @@
      }
     },
     {
-     "composto": "Fenbendazolo e ivermectina assunti autonomamente",
+     "composto": "Fenbendazolo (con o senza ivermectina) assunti autonomamente",
      "bersaglio": "tubulina; altri",
-     "fase": "casi clinici (3 pazienti in una serie; casi di danno epatico)",
-     "esito": "regressioni aneddotiche; epatotossicità grave in casi isolati",
-     "ragione": "nessun trial; non verificabile come efficacia",
+     "fase": "due casi singoli riletti (una serie di 3 pazienti è citata da un agente, non riletta)",
+     "esito": "epatotossicità grave in casi singoli; nessuna regressione documentata nei due record riletti",
+     "ragione": "nessun trial; efficacia non verificabile",
      "fonte": {
       "tipo": "PMID",
       "id": "42299164",
-      "verificata": false
+      "verificata": true
      },
      "altre_fonti": [
       {
        "tipo": "PMID",
        "id": "41608149",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
     {
-     "composto": "Praziquantel e controllo di opistorchiasi",
+     "composto": "Praziquantel e controllo di opistorchiasi (rischio di colangiocarcinoma)",
      "bersaglio": "trematodi epatici",
-     "fase": "review e coorte prospettica",
-     "esito": "nessun endpoint tumorale trovato; reinfezione annuale alta (63,7/100 anni-persona in una coorte)",
-     "ragione": "assenza di trial con endpoint colangiocarcinoma (affermazione negativa limitata alle ricerche fatte)",
+     "fase": "meta-analisi di studi osservazionali (3 studi, 637 pazienti; OR da 2 studi, 237 pazienti)",
+     "esito": "OR 1,8 (0,81-4,16) per trattamenti ripetuti e colangiocarcinoma, inconcludente; una meta-analisi di 18 studi sui fattori di rischio associa il trattamento con praziquantel a un rischio maggiore (osservazionale)",
+     "ragione": "nessun trial con endpoint colangiocarcinoma trovato; l'associazione può riflettere confondimento da indicazione (inferenza mia: chi si reinfetta e si cura più volte è più esposto); reinfezione di 63,7/100 anni-persona in una coorte (PMID 42406772, letta da un agente)",
      "fonte": {
       "tipo": "PMID",
       "id": "24377641",
-      "verificata": false
-     }
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29769113",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "42406772",
+       "verificata": false
+      }
+     ]
     }
    ],
    "finestra": [
     {
-     "testo": "Mebendazolo: biodisponibilità orale bassa; con dose individualizzata fino a 4 g/die e obiettivo di 300 ng/ml solo 5 pazienti su 10 trattati hanno raggiunto la concentrazione bersaglio; in topi con glioma il polimorfo C ha rapporto cervello/plasma AUC 0,82 e concentrazioni cerebrali 29 volte l'IC50 su GL261 (dato murino). Non esiste in questa scheda un confronto umano tra concentrazione intratumorale e IC50.",
+     "testo": "Mebendazolo: biodisponibilità orale bassa; con dose individualizzata fino a 4 g/die e obiettivo di 300 ng/ml solo 5 pazienti su 10 trattati hanno raggiunto la concentrazione bersaglio; in topi con glioma il polimorfo C ha rapporto cervello/plasma AUC 0,82 e i polimorfi B e C hanno raggiunto concentrazioni cerebrali fino a 29 volte l'IC50 su GL261 (dato murino). Non esiste in questa scheda un confronto umano tra concentrazione intratumorale e IC50. Le dosi citate in questa scheda sono dosi di studio, non indicazioni.",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
@@ -14507,7 +14565,7 @@
       {
        "tipo": "PMID",
        "id": "25862759",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
@@ -14517,7 +14575,7 @@
      ]
     },
     {
-     "testo": "Tossicità: transaminasi di grado 3 in 4 pazienti con mebendazolo a 200 mg/kg/die, reversibili; epatotossicità grave documentata in casi con fenbendazolo e ivermectina assunti in autonomia; nel topo il fenbendazolo aumenta il danno epatico da paracetamolo; ivermectina tollerata fino a 10 volte la dose approvata in sani, ma una review non trova RCT oncologici.",
+     "testo": "Tossicità: transaminasi di grado 3 in 4 pazienti con mebendazolo a 200 mg/kg/die, reversibili; epatotossicità grave in un caso con fenbendazolo e ivermectina (ALT 1764 U/L, un uomo di 65 anni) e in un caso con solo fenbendazolo; nel topo il fenbendazolo aumenta il danno epatico da paracetamolo; nessun segno di tossicità del sistema nervoso centrale fino a 10 volte la dose massima approvata di ivermectina in 68 soggetti sani; una review non trova RCT oncologici di larga scala.",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
@@ -14529,54 +14587,54 @@
       {
        "tipo": "PMID",
        "id": "42299164",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "41608149",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "22048645",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "12362927",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "40715995",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
     {
-     "testo": "Niclosamide: bassa biodisponibilità orale; formulazione riformulata con abiraterone in 9 pazienti ha raggiunto livelli sopra una soglia citata di 0,2 µM senza tossicità dose-limitante; efficacia non dimostrata.",
+     "testo": "Niclosamide: bassa biodisponibilità orale; formulazione riformulata con abiraterone in 9 pazienti ha raggiunto livelli sopra una soglia citata di 0,2 µM senza tossicità dose-limitante; efficacia non dimostrata (nello stesso abstract, risposte del PSA in 5 pazienti su 8 valutabili secondo l'agente, in carcinoma prostatico resistente alla castrazione).",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
       "id": "33737681",
-      "verificata": false
+      "verificata": true
      },
      "prova": "fase 1b, piccolo"
     },
     {
-     "testo": "Selettività: non sono stati trovati dati comparabili di selettività tumore/cellule sane; per l'ivermectina l'IC50 era 4,81 µM in HCT-116 contro 8,67 µM in fibroblasti normali (circa 1,8 volte). I meccanismi proposti (tubulina, Hedgehog, Wnt, disaccoppiamento mitocondriale) non sono dimostrati identici a quelli che agiscono sul parassita.",
+     "testo": "Selettività: non sono stati trovati dati comparabili di selettività tumore/cellule sane; per l'ivermectina l'IC50 era 4,81 µM in HCT-116 contro 8,67 µM in fibroblasti normali (circa 1,8 volte, calcolo mio). Per il mebendazolo sono descritti depolimerizzazione della tubulina e inibizione di Hedgehog (PMID 25376612, studio sul mebendazolo e non sull'ivermectina); non è dimostrato che coincidano con i meccanismi che agiscono sul parassita.",
      "livello": "in_vitro",
      "fonte": {
       "tipo": "PMID",
       "id": "40425329",
-      "verificata": false
+      "verificata": true
      },
      "prova": "selettività bassa in un solo studio",
      "altre_fonti": [
       {
        "tipo": "PMID",
        "id": "25376612",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
@@ -14605,7 +14663,7 @@
    "buchi": [
     {
      "domanda": "I tumori umani non trasmissibili portano un genoma distinguibile da quello dell'ospite, oppure esistono tumori umani contagiosi per via naturale? (Domanda corretta: 'genoma distinguibile' e 'trasmissione' non sono alternative, perché la trasmissione si accerta proprio confrontando il genotipo tumore-ospite-donatore; la riformulazione è: un tumore umano in un ricevente porta il genoma del donatore, per quali istotipi, con quale frequenza e con quale test.)",
-     "verifica": "Parzialmente fatto. Il confronto STR o SNP si usa già per accertare tumori derivati da donatore (esempio: linfoproliferazione cutanea di origine donatrice dopo trapianto con microsatelliti e FISH X/Y, PMID non riletto) e le serie di registro (Buell 2001 su 22 riceventi cardiotoraciche, Buell 2004 con circa 250 casi) non sono state rilette da me. Nessun tumore umano contagioso per via naturale orizzontale è stato trovato; trasmissione fra gemelli e per trasfusione non trovate (ricerche non esaustive: l'affermazione negativa è non verificata). Il caso H. nana non è un tumore umano trasmesso ma un tumore di origine parassitaria nell'ospite.",
+     "verifica": "Parzialmente fatto. Il confronto STR o SNP si usa già per accertare tumori derivati da donatore (esempio: linfoproliferazione cutanea di origine donatrice dopo trapianto con microsatelliti e FISH X/Y, PMID non riletto) e le serie di registro (Buell 2001 su 22 riceventi cardiotoraciche, Buell 2004 con circa 250 casi) non sono state rilette da me. Nessun caso documentato di tumore umano contagioso per via naturale orizzontale è stato trovato con queste ricerche; una review (PMID 21212437, letta da un agente) parla di rari casi sparsi di trasmissione persona-persona; trasmissione fra gemelli e per trasfusione non trovate (ricerche non esaustive: l'affermazione negativa è non verificata). Il caso H. nana non è un tumore umano trasmesso ma un tumore di origine parassitaria nell'ospite.",
      "disegno": "Studio di genotipizzazione STR (pannello di almeno 20 loci) o SNP su tumore, ricevente e donatore in tutti i casi segnalati dopo trapianto o gravidanza, con registro prospettico. Soglia proposta: concordanza completa con il donatore e discordanza con il ricevente a tutti i loci. La probabilità di corrispondenza casuale va calcolata con le frequenze alleliche (calcolo mio da fare).",
      "falsificazione": "Un tumore umano il cui genotipo corrisponde a un individuo senza contatto biologico diretto con il ricevente (contagio orizzontale) falsifica 'nessun tumore umano contagioso naturale'; l'assenza di tali casi dopo ricerche mirate non lo prova.",
      "altre_fonti": [
@@ -14617,7 +14675,7 @@
       {
        "tipo": "PMID",
        "id": "32535833",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
@@ -14628,7 +14686,7 @@
     },
     {
      "domanda": "Gli agenti oncogeni causano tumori in modo dimostrato da interventi e non solo da associazioni? (Domanda corretta in due punti: 'parassiti' mescola elminti, virus e batteri, che hanno evidenza diversa; 'dimostrato da interventi' richiede un endpoint tumorale e non un surrogato come infezione, fibrosi o DNA virale.)",
-     "verifica": "Già fatto per HPV, HBV e H. pylori, con limiti: HPV da coorti di registro (PMID 32997908 e 34741816), HBV da confronto fra coorti (PMID 9197213, con confondimento da antivirali dal 2003 secondo un'analisi letta solo da un agente), H. pylori da RCT con effetto modesto (PMID 32205420 e 39079993); un trial pragmatico a Taiwan avrebbe mostrato nessuna differenza significativa (letto da un agente, PMID non riletto). Non trovato per EBV (nessun antivirale con endpoint tumorale; un trial su carcinoma nasofaringeo ha un surrogato, il DNA EBV). Parzialmente fatto per KSHV (RCT su tumore esistente, PMID 37195970, non su prevenzione). Per gli elminti oncogeni nessun intervento con endpoint tumorale trovato; una meta-analisi di 3 studi (637 pazienti) su praziquantel e colangiocarcinoma era inconcludente (OR 1,8; IC 95% 0,81-4,16), e un lavoro riporta che il trattamento ripetuto potrebbe aumentare il rischio (non riletto).",
+     "verifica": "Già fatto per HPV, HBV e H. pylori, con limiti: HPV da coorti di registro (PMID 32997908 e 34741816), HBV da confronto fra coorti (PMID 9197213, con confondimento da antivirali dal 2003 secondo un'analisi letta solo da un agente), H. pylori da RCT con effetto modesto (PMID 32205420 e 39079993); un trial pragmatico a Taiwan avrebbe mostrato nessuna differenza significativa (letto da un agente, PMID non riletto). Per EBV nessun antivirale in prevenzione con endpoint tumorale; esiste una fase I/II non randomizzata su 8 pazienti con carcinoma nasofaringeo (PMID 25920375: risposta parziale 2/8) e un RCT registrato (NCT03656965) con surrogato (DNA EBV). Parzialmente fatto per KSHV (RCT su tumore esistente, PMID 37195970, non su prevenzione). Per gli elminti oncogeni nessun intervento con endpoint tumorale trovato; una meta-analisi di 3 studi (637 pazienti; OR da 2 studi, 237 pazienti) su praziquantel e colangiocarcinoma era inconcludente (OR 1,8; IC 95% 0,81-4,16), e una meta-analisi di 18 studi sui fattori di rischio associa il trattamento con praziquantel a un rischio maggiore (PMID 29769113, osservazionale e con possibile confondimento). Per la schistosomiasi esiste solo l'affermazione, in una review storica, di una riduzione del carcinoma squamoso dopo la distribuzione di massa di praziquantel (PMID 31965953).",
      "disegno": "Per gli elminti: trial a cluster in villaggi endemici con praziquantel periodico contro controllo, endpoint colangiocarcinoma a 5 anni. Calcolo mio con ipotesi non sourced: incidenza cumulativa a 5 anni 1% nel controllo, HR 0,5, alfa 0,05 bilaterale, potenza 80%: circa 65 eventi con la formula di Schoenfeld; con incidenza media 0,75% circa 8.700 persone (circa 4.350 per braccio) senza perdite. L'incidenza reale va sostituita.",
      "falsificazione": "Il trattamento non riduce il colangiocarcinoma se l'HR è almeno 1 o se il limite superiore dell'IC 95% supera 1,0 a fine follow-up; se la reinfezione annuale resta ai livelli osservati il beneficio atteso si annulla, quindi l'infezione va misurata come endpoint intermedio.",
      "altre_fonti": [
@@ -14665,13 +14723,28 @@
       {
        "tipo": "PMID",
        "id": "24377641",
-       "verificata": false
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "29769113",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "25920375",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "31965953",
+       "verificata": true
       }
      ]
     },
     {
      "domanda": "Gli antielmintici riposizionati raggiungono nei tumori umani concentrazioni pari alle IC50 efficaci in vitro, e agiscono sullo stesso bersaglio del parassita? (Domanda corretta: unisce due ipotesi distinte, concentrazione contro IC50 e identità del bersaglio, e confronta unità non omogenee: plasma, tessuto, IC50 a 72 ore, dosi in vivo.)",
-     "verifica": "Parzialmente fatto. Mebendazolo in glioma: IC50 circa 0,1-0,3 µM e legame con la polimerizzazione della tubulina (PMID 21764822, letto da un agente), dose-escalation umana con soli livelli plasmatici di valle variabili e nessun dato intratumorale nell'abstract (PMID 33506200, riletto da me); topo: concentrazione cerebrale 29 volte l'IC50 su GL261 (PMID 25862759). Una revisione sistematica del 2026 (22 studi, 5 clinici, PMID 42120351) concluderebbe efficacia 'modesta, inconsistente, non conclusiva' (letta da un agente). Test con tubulina mutante che annullano l'effetto: non trovato con più formulazioni di query (ricerca non esaustiva). Per l'ivermectina il bersaglio parassitario (canali del cloro attivati dal glutammato) non è presente nei mammiferi, ma questo non è stato verificato su PubMed qui.",
+     "verifica": "Parzialmente fatto. Mebendazolo in glioma: IC50 circa 0,1-0,3 µM e attività correlata a una ridotta polimerizzazione della tubulina (PMID 21764822: correlazione, non legame misurato), dose-escalation umana con soli livelli plasmatici di valle variabili e nessun dato intratumorale nell'abstract (PMID 33506200, riletto da me); topo: concentrazione cerebrale 29 volte l'IC50 su GL261 (PMID 25862759). Una revisione sistematica del 2026 (22 studi, 5 clinici, PMID 42120351) concluderebbe efficacia 'modesta, inconsistente, non conclusiva' (letta da un agente). Test con tubulina mutante che annullano l'effetto in cellule tumorali: non trovato con più formulazioni di query (ricerca non esaustiva); un test con tubulina mutante in lievito umanizzato e cellule endoteliali esiste (PMID 34849907, non riletto da me). Per l'ivermectina il bersaglio parassitario (canali del cloro attivati dal glutammato) non è presente nei mammiferi, ma questo non è stato verificato su PubMed qui.",
      "disegno": "Biopsie intraoperatorie appaiate in circa 20 pazienti (n proposto, non calcolato) con concentrazione libera intratumorale confrontata con la IC50 mediana delle linee derivate dal paziente a 72 ore; test di rescue con tubulina mutante in almeno 3 esperimenti indipendenti. Soglie proposte: concentrazione libera almeno pari alla IC50; spostamento della IC50 di almeno 3 volte nel mutante.",
      "falsificazione": "Concentrazione libera intratumorale inferiore alla IC50 in almeno il 50% dei casi respinge l'ipotesi di concentrazione efficace; se il mutante conserva l'effetto (IC50 entro 1,5 volte) l'ipotesi del bersaglio parassitario è respinta.",
      "altre_fonti": [
@@ -14688,17 +14761,17 @@
       {
        "tipo": "PMID",
        "id": "25862759",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "21764822",
-       "verificata": false
+       "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "42120351",
-       "verificata": false
+       "verificata": true
       }
      ]
     },
@@ -14710,7 +14783,7 @@
     },
     {
      "domanda": "Esiste un trial randomizzato che confronti una strategia antiparassitaria o ecologica, aggiunta allo standard di cura, con lo standard da solo in un tumore umano? (Domanda corretta: il confronto di interesse è standard più antiparassitario contro standard, con endpoint di sopravvivenza libera da progressione o globale.)",
-     "verifica": "Non trovato un RCT concluso con questo disegno. Il registro contiene studi con mebendazolo (fase 1 completato in glioma, fase 1/2 terminato in tumori gastrointestinali per 'lack of effect', fase 3 colon in reclutamento con record fermo), niclosamide (fase 2 con stato UNKNOWN, fase 1 terminato per scarso arruolamento secondo l'agente) e artesunato (fase 1 completato, due fase 2 con stato UNKNOWN, uno terminato per scarso reclutamento). La terapia adattativa di Gatenby è in un'altra scheda e non è una strategia antiparassitaria.",
+     "verifica": "Non trovato un RCT concluso con questo disegno. Il registro contiene studi con mebendazolo (fase 1 completato in glioma, fase 1/2 terminato in tumori gastrointestinali per 'lack of effect', fase 3 colon in reclutamento con record fermo), niclosamide (fase 2 NCT02519582 con stato UNKNOWN; fase 1 NCT02687009 terminato per scarso arruolamento con 1 partecipante, letto da un agente) e artesunato (fase 1 completato con 19 pazienti, due fase 2 con stato UNKNOWN; un altro studio nel carcinoma epatico risulta terminato per reclutamento lento secondo un agente, non riletto). La terapia adattativa di Gatenby è in un'altra scheda e non è una strategia antiparassitaria.",
      "disegno": "RCT di fase 3 con standard più antiparassitario contro standard; calcolo mio con HR PFS 0,75, alfa 0,05 bilaterale, potenza 80%: 4(z_alfa+z_beta)^2/(ln HR)^2 = circa 380 eventi; con 80% di eventi attesi circa 475 pazienti randomizzati 1:1. Prima va risolto il problema di farmacocinetica della domanda 3.",
      "falsificazione": "Un RCT con IC 95% dell'HR che esclude 0,75 e HR di almeno 1 respinge l'effetto proposto; un trial terminato per 'lack of effect' va letto nei dettagli prima di considerarlo un test negativo.",
      "altre_fonti": [
