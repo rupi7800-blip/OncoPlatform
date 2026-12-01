@@ -9815,7 +9815,7 @@
   {
    "id": "ozonoterapia",
    "name": "Ozonoterapia medica: terapia di supporto, remissione in un caso, osteonecrosi della mandibola",
-   "note": "Bozza v0. La frase di partenza ha tre parti e nessuna regge come formulata. (1) \"L'ozono medico viene talvolta utilizzato come terapia di supporto\": vero come descrizione dell'uso e della sperimentazione (trial registrati su neuropatia da chemioterapia, mucosite, dolore pelvico, osteonecrosi), ma non come descrizione di una terapia di supporto dimostrata: le rassegne cliniche dicono che mancano gli RCT e che i trial oncologici valutano soprattutto gli effetti collaterali, non l'attività antitumorale; una rassegna di Memorial Sloan Kettering del 2009 colloca l'autoemotrasfusione con ozono tra le 'terapie con ossigeno' non dimostrate, associate a eventi avversi gravi e a diversi decessi (attribuiti al gruppo di terapie nell'abstract). Non è stata verificata alcuna posizione di FDA, EMA o società scientifiche (fonte non reperita con PubMed). (2) \"In un caso di metastasi ossee e linfonodali, è stato incluso in un protocollo integrato che ha portato a una remissione completa\": un caso con metastasi ossee e linfonodali con ozono non è stato trovato. Il caso più vicino è un case report del 2026 su carcinoma mammario triplo negativo con metastasi polmonari e linfonodali mediastiniche (non ossee), trattato con chemioterapia, radioterapia stereotassica, immunoterapia e un protocollo con melatonina, cannabidiolo e ossigeno-ozono; gli autori stessi scrivono che la causalità non è stabilibile da un singolo caso. Un secondo caso (sopravvivenza di 20 anni con metastasi ossee ed epatiche) usava l'ozono per l'osteonecrosi della mandibola e attribuisce la risposta al trattamento multidisciplinare. In nessuno dei due la remissione è attribuibile all'ozono. (3) \"È anche impiegato per gestire l'osteonecrosi della mandibola in pazienti trattati con bifosfonati\": è studiato, ma con prove di certezza molto bassa: una meta-analisi di sei studi non controllati (178 pazienti) trova un successo del 71% (IC 55-84%), una scoping review di 14 studi non trova controlli randomizzati, un RCT di prevenzione dopo estrazione (117 pazienti, in aperto, senza placebo) usa come endpoint la guarigione della ferita e non l'incidenza di osteonecrosi, e la revisione Cochrane del 2022 su 13 RCT non nomina l'ozono e conclude che le prove sono insufficienti per qualsiasi intervento. Sul piano dei meccanismi, i dati antitumorali sono in vitro e animali; in un esperimento sul coniglio, la sola insufflazione di ossigeno ha prodotto remissioni complete in 2 dei 3 animali sopravvissuti (6 su 7 con ozono e ossigeno), quindi il contributo dell'ossigeno non è escluso. Giro 3 (controllo indipendente delle negative e del registro): nessun RCT con endpoint di controllo tumorale è stato trovato nelle query usate (le ricerche non sono esaustive); l'unico RCT oncologico con ozono come intervento attivo letto, 33118519 (olio ozonizzato topico, 91 analizzati), ha come endpoint la reazione mano-piede da sorafenib. Nel registro risultano RCT conclusi sulla mucosite (NCT07069153 e NCT07491536, 40 partecipanti ciascuno, senza risultati postati) e RCT in corso sulla neuropatia (NCT04299893, NCT06706544); NCT06072404 ha titolo 'Case-control' ma il campo di disegno indica randomizzato (discrepanza). La posizione regolatoria non è verificata alla fonte primaria: lo snippet di 21 CFR 801.415 riguarda i dispositivi che generano ozono e non è stato riletto su eCFR; Dichiarazione di Madrid e circolare ministeriale italiana non lette (fonte non reperita). Verifica: 38 PMID e 10 record del registro riletti direttamente su PubMed e ClinicalTrials.gov da chi compila la scheda; giro 2 (confronto con gli abstract) e giro 3 eseguiti da sotto-agenti; tutte le fonti con record nella scheda sono rilette; PMID 31329513, citato solo in prosa, non è stato riletto. Nessuna informazione qui è una raccomandazione terapeutica. Aggiunta successiva: il lavoro sull'olio ozonizzato (PMID 35267482, Cancers 2022) è stato analizzato su testo completo e sottoposto ai tre giri. Giro 1 (mio): testo completo letto per intero, record PubMed senza ritiro né errata, registro ClinicalTrials.gov (olio ozonizzato, ozonide, oleozon: nessun trial oncologico; solo HOO-COVID, ritirato), tre lavori indipendenti riletti. Giro 2 (confronto con il testo da parte di un sotto-agente): correzioni su dose e concentrazione (cheratinociti all'80% v/v, tumore al 10% o 97% v/v), glioblastoma con sola vitalità, tempistica del caso 4, assenza di dati di recidiva, assenza di approvazione etica nel testo letto. Giro 3 (controllo indipendente dei negativi): nessuna lettera o commento trovata in PubMed, nessun RCT con endpoint tumorale di olio ozonizzato, repliche in vitro di altri gruppi, stesso gruppo con un lavoro sul COVID-19 con 52 pazienti oncologici. La sede di pubblicazione non cambia questi limiti; le conclusioni dipendono dal disegno e dai dati nel testo. Nessuna informazione qui è una raccomandazione terapeutica.",
+   "note": "Bozza v0. La frase di partenza ha tre parti e nessuna regge come formulata. (1) \"L'ozono medico viene talvolta utilizzato come terapia di supporto\": vero come descrizione dell'uso e della sperimentazione (trial registrati su neuropatia da chemioterapia, mucosite, dolore pelvico, osteonecrosi), ma non come descrizione di una terapia di supporto dimostrata: le rassegne cliniche dicono che mancano gli RCT e che i trial oncologici valutano soprattutto gli effetti collaterali, non l'attività antitumorale; una rassegna di Memorial Sloan Kettering del 2009 colloca l'autoemotrasfusione con ozono tra le 'terapie con ossigeno' non dimostrate, associate a eventi avversi gravi e a diversi decessi (attribuiti al gruppo di terapie nell'abstract). Non è stata verificata alcuna posizione di FDA, EMA o società scientifiche (fonte non reperita con PubMed). (2) \"In un caso di metastasi ossee e linfonodali, è stato incluso in un protocollo integrato che ha portato a una remissione completa\": un caso con metastasi ossee e linfonodali con ozono non è stato trovato. Il caso più vicino è un case report del 2026 su carcinoma mammario triplo negativo con metastasi polmonari e linfonodali mediastiniche (non ossee), trattato con chemioterapia, radioterapia stereotassica, immunoterapia e un protocollo con melatonina, cannabidiolo e ossigeno-ozono; gli autori stessi scrivono che la causalità non è stabilibile da un singolo caso. Un secondo caso (sopravvivenza di 20 anni con metastasi ossee ed epatiche) usava l'ozono per l'osteonecrosi della mandibola e attribuisce la risposta al trattamento multidisciplinare. In nessuno dei due la remissione è attribuibile all'ozono. (3) \"È anche impiegato per gestire l'osteonecrosi della mandibola in pazienti trattati con bifosfonati\": è studiato, ma con prove di certezza molto bassa: una meta-analisi di sei studi non controllati (178 pazienti) trova un successo del 71% (IC 55-84%), una scoping review di 14 studi non trova controlli randomizzati, un RCT di prevenzione dopo estrazione (117 pazienti, in aperto, senza placebo) usa come endpoint la guarigione della ferita e non l'incidenza di osteonecrosi, e la revisione Cochrane del 2022 su 13 RCT non nomina l'ozono e conclude che le prove sono insufficienti per qualsiasi intervento. Sul piano dei meccanismi, i dati antitumorali sono in vitro e animali; in un esperimento sul coniglio, la sola insufflazione di ossigeno ha prodotto remissioni complete in 2 dei 3 animali sopravvissuti (6 su 7 con ozono e ossigeno), quindi il contributo dell'ossigeno non è escluso. Giro 3 (controllo indipendente delle negative e del registro): nessun RCT con endpoint di controllo tumorale è stato trovato nelle query usate (le ricerche non sono esaustive); l'unico RCT oncologico con ozono come intervento attivo letto, 33118519 (olio ozonizzato topico, 91 analizzati), ha come endpoint la reazione mano-piede da sorafenib. Nel registro risultano RCT conclusi sulla mucosite (NCT07069153 e NCT07491536, 40 partecipanti ciascuno, senza risultati postati) e RCT in corso sulla neuropatia (NCT04299893, NCT06706544); NCT06072404 ha titolo 'Case-control' ma il campo di disegno indica randomizzato (discrepanza). La posizione regolatoria non è verificata alla fonte primaria: lo snippet di 21 CFR 801.415 riguarda i dispositivi che generano ozono e non è stato riletto su eCFR; Dichiarazione di Madrid e circolare ministeriale italiana non lette (fonte non reperita). Verifica: 38 PMID e 10 record del registro riletti direttamente su PubMed e ClinicalTrials.gov da chi compila la scheda; giro 2 (confronto con gli abstract) e giro 3 eseguiti da sotto-agenti; tutte le fonti con record nella scheda sono rilette; PMID 31329513, citato solo in prosa, non è stato riletto. Nessuna informazione qui è una raccomandazione terapeutica. Aggiunta successiva: il lavoro sull'olio ozonizzato (PMID 35267482, Cancers 2022) è stato analizzato su testo completo e sottoposto ai tre giri. Giro 1 (mio): testo completo letto per intero, record PubMed senza ritiro né errata, registro ClinicalTrials.gov (olio ozonizzato, ozonide, oleozon: nessun trial oncologico; solo HOO-COVID, ritirato), tre lavori indipendenti riletti. Giro 2 (confronto con il testo da parte di un sotto-agente): correzioni su dose e concentrazione (cheratinociti all'80% v/v, tumore al 10% o 97% v/v), glioblastoma con sola vitalità, tempistica del caso 4, assenza di dati di recidiva, assenza di approvazione etica nel testo letto. Giro 3 (controllo indipendente dei negativi): nessuna lettera o commento trovata in PubMed, nessun RCT con endpoint tumorale di olio ozonizzato, repliche in vitro di altri gruppi, stesso gruppo con un lavoro sul COVID-19 con 52 pazienti oncologici. La sede di pubblicazione non cambia questi limiti; le conclusioni dipendono dal disegno e dai dati nel testo. Nessuna informazione qui è una raccomandazione terapeutica. Convenzione: 'verificata' vuol dire riletta da me o confrontata con l'abstract nel giro 2 da un sotto-agente.",
    "normale": [
     {
      "testo": "Cos'è e cosa si dice: le rassegne descrivono l'ozonoterapia come adiuvante proposto durante il trattamento oncologico, con meccanismi ipotizzati su emoglobina, 2,3-difosfoglicerato, flusso locoregionale e ipossia tumorale, sostenuti da studi in vitro e animali; gli autori (che riportano la propria esperienza) concludono che gli studi clinici sono pochi e che servono RCT.",
@@ -10713,8 +10713,8 @@
   },
   {
    "id": "rhodiola",
-   "name": "Rhodiola crenulata: apoptosi in cellule di carcinoma mammario con metastasi ossee, senza danno alle cellule ossee",
-   "note": "Bozza v0. Affermazione di partenza: un estratto di Rhodiola crenulata avrebbe dimostrato in laboratorio di indurre apoptosi in cellule di cancro al seno metastatiche all'osso senza apparentemente danneggiare le cellule ossee sane. Verifica sul testo completo dell'unico studio primario (PMID 40102501, Sci Rep 2025, in vitro): (1) 'studi' è troppo: è uno studio di un solo gruppo (North Dakota State University), seguito da due lavori dello stesso gruppo (carcinoma mammario da pazienti, 40168530; prostata, 42580190); nessuna replica indipendente è stata trovata nelle ricerche usate. (2) 'cellule metastatiche all'osso' è un modello: sono linee commerciali ATCC (MCF-7 e MDA-MB-231) fatte crescere su uno scaffold di polimero e nanoargilla con matrice prodotta da cellule staminali mesenchimali umane (hMSC) differenziate per 23 giorni; il testo non descrive linee isolate da metastasi ossee. (3) L'apoptosi è documentata con annessina V in citometria (frazione precoce 5,67% nelle colture con matrice ossea contro 8,46% in 2D per MDA-MB-231, 8,00% contro 17,3% per MCF-7, vedi catena) ma i dati molecolari sono di RNA messaggero e immunofluorescenza, senza saggio di attività delle caspasi, e in parte non coincidono con l'abstract (vedi catena). (4) 'cellule ossee sane' sono hMSC osteodifferenziate per 33 giorni, trattate per 24 ore, con vitalità misurata con alamarBlue; non sono stati testati osteoblasti maturi né osteoclasti, e la misura è su n=3 repliche tecniche. (5) Nelle colture ossee le cellule tumorali sono più resistenti che in 2D (IC50 316,2 e 524,7 ppm contro 100,2 e 291,4 ppm). (6) L'estratto è un prodotto commerciale non descritto per composizione, e la preparazione della soluzione madre nel testo non torna (calcolo mio, vedi finestra). (7) Nessun dato in vivo su metastasi ossee, nessun trial clinico con endpoint antitumorale; i soli RCT con Rhodiola in pazienti oncologici letti hanno endpoint di supporto. Giri di verifica: giro 1, 21 PMID riletti da me su PubMed (più il testo completo di 40102501) e il registro ClinicalTrials.gov riletto da me (ricerche Rhodiola, salidroside, rosavina: 50 record, 2 su R. crenulata, nessuno oncologico); giro 2, confronto di ogni PMID con titolo e abstract da parte di un sotto-agente (tre PMID in più, 31456182, 40749014 e 42375548, verificati a livello di abstract); giro 3, controllo indipendente dei negativi da parte di un altro sotto-agente (senza accesso al registro): nessuna replica indipendente in modello osseo (con la riserva che Shetty K è tra gli autori sia del lavoro del 2008 sul seno sia dei tre lavori NDSU), nessuno studio in vivo su metastasi ossee o osteolisi da tumore mammario, nessun trial pubblicato con endpoint antitumorale; sono invece parzialmente smentiti 'nessun dato di interazione' (esistono dati CYP umani e in vitro, nessuno sui farmaci oncologici nominati) e 'nessuna segnalazione di epatotossicità' (un caso con Rhodiola come possibile concausa insieme ad ashwagandha). Le ricerche non sono esaustive e i negativi valgono per le query usate. Le fonti con verificata false sono lette solo dagli agenti. Nessuna informazione qui è una raccomandazione terapeutica.",
+   "name": "Rhodiola crenulata: apoptosi in cellule di carcinoma mammario con metastasi ossee, senza danno alle cellule ossee (affermazione da verificare)",
+   "note": "Bozza v0. Affermazione di partenza: un estratto di Rhodiola crenulata avrebbe dimostrato in laboratorio di indurre apoptosi in cellule di cancro al seno metastatiche all'osso senza apparentemente danneggiare le cellule ossee sane. Verifica sul testo completo dell'unico studio primario (PMID 40102501, Sci Rep 2025, in vitro): (1) 'studi' è troppo: è uno studio di un solo gruppo (North Dakota State University), seguito da due lavori dello stesso gruppo (carcinoma mammario da pazienti, 40168530; prostata, 42580190); nessuna replica indipendente è stata trovata nelle ricerche usate. (2) 'cellule metastatiche all'osso' è un modello: sono linee commerciali ATCC (MCF-7 e MDA-MB-231) fatte crescere su uno scaffold di polimero e nanoargilla con matrice prodotta da cellule staminali mesenchimali umane (hMSC) differenziate per 23 giorni; il testo non descrive linee isolate da metastasi ossee. (3) L'apoptosi è documentata con annessina V in citometria (frazione precoce 5,67% nelle colture con matrice ossea contro 8,46% in 2D per MDA-MB-231, 8,00% contro 17,3% per MCF-7, vedi catena) ma i dati molecolari sono di RNA messaggero e immunofluorescenza, senza saggio di attività delle caspasi, e in parte non coincidono con l'abstract (vedi catena). (4) 'cellule ossee sane' sono hMSC osteodifferenziate per 33 giorni, trattate per 24 ore, con vitalità misurata con alamarBlue; non sono stati testati osteoblasti maturi né osteoclasti, e la misura è su n=3 repliche tecniche. (5) Nelle colture ossee le cellule tumorali sono più resistenti che in 2D (IC50 316,2 e 524,7 ppm contro 100,2 e 291,4 ppm). (6) L'estratto è un prodotto commerciale non descritto per composizione, e la preparazione della soluzione madre nel testo non torna (calcolo mio, vedi finestra). (7) Nessun dato in vivo su metastasi ossee, nessun trial clinico con endpoint antitumorale; i soli RCT con Rhodiola in pazienti oncologici letti hanno endpoint di supporto. Giri di verifica: giro 1, 21 PMID riletti da me su PubMed (più il testo completo di 40102501) e il registro ClinicalTrials.gov riletto da me (ricerche Rhodiola, salidroside, rosavina: 50 record, 2 su R. crenulata, nessuno oncologico); giro 2, confronto di ogni PMID con titolo e abstract da parte di un sotto-agente (tre PMID in più, 31456182, 40749014 e 42375548, verificati a livello di abstract); giro 3, controllo indipendente dei negativi da parte di un altro sotto-agente (senza accesso al registro): nessuna replica indipendente in modello osseo (con la riserva che Shetty K è tra gli autori sia del lavoro del 2008 sul seno sia dei tre lavori NDSU), nessuno studio in vivo su metastasi ossee o osteolisi da tumore mammario, nessun trial pubblicato con endpoint antitumorale; sono invece parzialmente smentiti 'nessun dato di interazione' (esistono dati CYP umani e in vitro, nessuno sui farmaci oncologici nominati) e 'nessuna segnalazione di epatotossicità' (un caso con Rhodiola come possibile concausa insieme ad ashwagandha). Le ricerche non sono esaustive e i negativi valgono per le query usate. Le fonti con verificata false sono lette solo dagli agenti. Nessuna informazione qui è una raccomandazione terapeutica. Convenzione: 'verificata' vuol dire riletta da me o confrontata con l'abstract nel giro 2 da un sotto-agente.",
    "normale": [
     {
      "testo": "Rimodellamento osseo normale: il riassorbimento da parte degli osteoclasti è accoppiato alla formazione da parte degli osteoblasti in cinque fasi (attivazione, riassorbimento, inversione, formazione, terminazione); le vie principali sono RANK/RANKL/osteoprotegerina e Wnt canonica.",
@@ -11125,7 +11125,7 @@
      ]
     },
     {
-     "testo": "Identità del prodotto: su 100 campioni di decotto venduti come R. crenulata, solo 36 erano R. crenulata autentica al codice a barre del DNA; 35 erano R. serrata 9 R. rosea e 20 di altre tre specie. L'estratto commerciale dello studio principale non è identificato con un marcatore nel testo.",
+     "testo": "Identità del prodotto: su 100 campioni di decotto venduti come R. crenulata, solo 36 erano R. crenulata autentica al codice a barre del DNA; 35 erano R. serrata, 9 R. rosea e 20 di altre tre specie. L'estratto commerciale dello studio principale non è identificato con un marcatore nel testo.",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
@@ -11373,7 +11373,7 @@
   {
    "id": "attivita_fisica",
    "name": "Attività fisica e carico meccanico nel carcinoma mammario con metastasi ossee",
-   "note": "Bozza v0. Nessuna affermazione di partenza fornita: ho trattato come ipotesi implicita da verificare che l'attività fisica sia sicura e benefica in questa condizione. Esito: (1) benefici su fatica e qualità di vita sono sostenuti da un RCT multicentrico nel carcinoma mammario metastatico (PMID 39054374, 357 pazienti), che però esclude le metastasi ossee instabili e non misura progressione né eventi scheletrici; (2) la sicurezza in pazienti con metastasi ossee è sostenuta da revisioni e piccoli studi supervisionati con eventi gravi rari e denominatori poco chiari (PMID 34358650), non da dati di dose; la dose sicura non è definita; (3) l'effetto sul tumore osseo è documentato solo in modelli murini, in gran parte con carico meccanico localizzato e non con esercizio generale, con una relazione a J (un carico alto accelera la distruzione, PMID 34246808) e risultati contraddittori in altri modelli di esercizio (più metastasi polmonari in un modello 4T1, PMID 28979814); (4) nell'uomo non esiste un RCT con sopravvivenza o progressione come endpoint primario: l'unico RCT con la sopravvivenza ossea come scopo dichiarato in pubblicazione (60 pazienti con metastasi spinali di tumori diversi; nel registro l'endpoint primario è la fattibilità) è negativo su sopravvivenza ma mostra meno progressione ossea locale e una densità ossea maggiore nel braccio con esercizio (PMID 27464793, 25012645), e una coorte osservazionale ha un segnale solo in un'analisi di sottogruppo HER2+ (PMID 32612272). Giri: giro 1 (mio) 25 PMID e 8 record del registro riletti più i tre del giro 3; giro 2 (confronto con gli abstract da parte di un sotto-agente, 33 PMID e 8 NCT): correzioni su sclerostina (terza fonte), linee cellulari non dichiarate, classificazione di NCT03979118 (osservazionale) e di NCT02715856, durata del carico; giro 3 (negativi): smentito che non esistano RCT con la sopravvivenza ossea come scopo (DISPO) e che non esistano dati umani sul turnover osseo (PMID 26983672); smentito che nel topo il carico sia stato studiato solo con Py8119 (MDA-MB-231 in PMID 23649605); confermati, con i limiti delle query usate, l'assenza di fratture attribuite all'esercizio nei casi trovati, di studi con inibitori dell'aromatasi, CDK4/6 o denosumab più esercizio con endpoint scheletrici nel metastatico e di analisi per sottotipo oltre a StoRM. Le fonti con verificata false sono lette solo dagli agenti. Nessuna informazione qui è una raccomandazione terapeutica o di esercizio per singole pazienti.",
+   "note": "Bozza v0. Nessuna affermazione di partenza fornita: ho trattato come ipotesi implicita da verificare che l'attività fisica sia sicura e benefica in questa condizione. Esito: (1) benefici su fatica e qualità di vita sono sostenuti da un RCT multicentrico nel carcinoma mammario metastatico (PMID 39054374, 357 pazienti), che però esclude le metastasi ossee instabili e non misura progressione né eventi scheletrici; (2) la sicurezza in pazienti con metastasi ossee è sostenuta da revisioni e piccoli studi supervisionati con eventi gravi rari e denominatori poco chiari (PMID 34358650), non da dati di dose; la dose sicura non è definita; (3) l'effetto sul tumore osseo è documentato solo in modelli murini, in gran parte con carico meccanico localizzato e non con esercizio generale, con una relazione a J (un carico alto accelera la distruzione, PMID 34246808) e risultati contraddittori in altri modelli di esercizio (più metastasi polmonari in un modello 4T1, PMID 28979814); (4) nell'uomo non esiste un RCT con sopravvivenza o progressione come endpoint primario: l'unico RCT con la sopravvivenza ossea come scopo dichiarato in pubblicazione (60 pazienti con metastasi spinali di tumori diversi; nel registro l'endpoint primario è la fattibilità) è negativo su sopravvivenza ma mostra meno progressione ossea locale e una densità ossea maggiore nel braccio con esercizio (PMID 27464793, 25012645), e una coorte osservazionale ha un segnale solo in un'analisi di sottogruppo HER2+ (PMID 32612272). Giri: giro 1 (mio) 25 PMID e 8 record del registro riletti più i tre del giro 3; giro 2 (confronto con gli abstract da parte di un sotto-agente, 33 PMID e 8 NCT): correzioni su sclerostina (terza fonte), linee cellulari non dichiarate, classificazione di NCT03979118 (osservazionale) e di NCT02715856, durata del carico; giro 3 (negativi): smentito che non esistano RCT con la sopravvivenza ossea come scopo (DISPO) e che non esistano dati umani sul turnover osseo (PMID 26983672); smentito che nel topo il carico sia stato studiato solo con Py8119 (MDA-MB-231 in PMID 23649605); confermati, con i limiti delle query usate, l'assenza di fratture attribuite all'esercizio nei casi trovati, di studi con inibitori dell'aromatasi, CDK4/6 o denosumab più esercizio con endpoint scheletrici nel metastatico e di analisi per sottotipo oltre a StoRM. Le fonti con verificata false sono lette solo dagli agenti. Nessuna informazione qui è una raccomandazione terapeutica o di esercizio per singole pazienti. Convenzione: 'verificata' vuol dire riletta da me o confrontata con l'abstract nel giro 2 da un sotto-agente.",
    "normale": [
     {
      "testo": "Rimodellamento osseo e carico: in tessuto sano, l'aumento delle deformazioni riduce l'espressione di sclerostina negli osteociti, mentre la riduzione del carico la aumenta con perdita ossea; topi che non riducono la sclerostina non guadagnano osso con il carico (rassegna, dati citati).",
@@ -11927,7 +11927,7 @@
      "prova": "revisione sistematica"
     },
     {
-     "testo": "Consenso internazionale di esperti: il rischio di complicanze scheletriche da esercizio dipende da fattori legati alla lesione, al cancro e al trattamento e alla persona; il consenso raccomanda valutazione prima dell'esercizio, prescrizione tarata sulla sede e sulla presentazione delle lesioni, e gestione da parte di professionisti qualificati; nell'abstract non compaiono soglie numeriche.",
+     "testo": "Consenso internazionale di esperti: il rischio di complicanze scheletriche da esercizio dipende da fattori legati alla lesione, al cancro e al trattamento e alla persona; il consenso descrive come elementi la valutazione prima dell'esercizio, la prescrizione tarata sulla sede e sulla presentazione delle lesioni e la gestione da parte di professionisti qualificati; nell'abstract non compaiono soglie numeriche.",
      "livello": "ipotesi",
      "fonte": {
       "tipo": "PMID",
@@ -12187,7 +12187,7 @@
   {
    "id": "terapia_adattativa",
    "name": "Oncologia evolutiva e terapia adattativa (Gatenby): gestire la competizione tra i cloni",
-   "note": "Bozza v0. Affermazione di partenza: invece di cercare di eliminare il tumore, si gestisce la competizione tra i cloni. Verifica: è una semplificazione. Nel lavoro fondativo (PMID 19487300, modello matematico più xenotrapianti ovarici) la proposta è di sostituire 'trattare per guarire' con 'trattare per stabilità' nei tumori disseminati, modulando la terapia per mantenere una popolazione di cellule sensibili che sopprima le resistenti, il cui costo di fitness è un'ipotesi; non è un abbandono dell'eliminazione del tumore in generale, e le stesse fonti includono strategie evolutive alternative (doppio vincolo, terapie combinate simultanee). Stato dell'evidenza: (1) i modelli matematici sono coerenti ma il costo della resistenza non è sempre necessario (PMID 33172930) e i risultati dipendono da ambiente e plasticità; (2) in modelli animali la modulazione della dose ha prolungato il controllo (carboplatino nell'ovaio, paclitaxel nel seno, capecitabina/gemcitabina alternate nel seno endocrino-resistente), ma un modello di polmone con alectinib ha dato risultati peggiori della terapia continua (PMID 43019097); (3) nell'uomo l'evidenza viene quasi tutta da un gruppo (Moffitt), su piccoli studi non randomizzati nel carcinoma prostatico metastatico resistente alla castrazione, con confronti storici o contemporanei non randomizzati (11 pazienti nel 2017, 17 contro 16 nel 2022; numeri del registro e delle pubblicazioni non coincidono) e una validazione retrospettiva non significativa (13 pazienti, HR 0,41, IC 95% 0,16-1,07); (4) il primo RCT di fase 2 (ANZadapt, 168 previsti) e un RCT ovarico (ACTOv, 80 previsti) sono in corso e non hanno risultati; nel carcinoma mammario è registrato un solo pilota di fattibilità di terapia sequenziale su basi evolutive (NCT06409390, 15 previsti) e nessun trial di pausa e ripresa guidata da un marcatore. Il termine 'adattativo' compare anche in studi con altro significato (per esempio dose di radioligando guidata dalla PET) che non vanno usati come prova. Giri: giro 1 (mio) 19 PMID e 16 record del registro riletti; giro 2 (confronto con gli abstract da parte di un sotto-agente, 28 PMID, più i testi completi di due lavori e 7 record del registro): correzioni su dose cumulativa nel modello del seno (maggiore con l'adattativo), collocazione di una fonte sulla radioterapia, attribuzione di criteri di candidabilità e del doppio vincolo, endpoint secondari del RCT con testosterone ciclico e motivo di chiusura del trial tiroideo; giro 3 (negativi): smentito che non esistano trial evolutivi nel seno (un pilota di fattibilità in corso), che non esistano analisi indipendenti (un'analisi su modello di Penn State) e che non ci siano dati di sicurezza con denominatore (11 pazienti, un solo criterio); confermati, con i limiti delle query, l'assenza di RCT adattativi con risultati pubblicati, di repliche cliniche indipendenti e di una misura diretta del costo di fitness nei tumori umani. La nota di ritiro del 2020 (PMID 33139406) non è leggibile e il motivo non è noto. Le fonti sono verificate a livello di abstract. Nessuna informazione qui è una raccomandazione terapeutica.",
+   "note": "Bozza v0. Affermazione di partenza: invece di cercare di eliminare il tumore, si gestisce la competizione tra i cloni. Verifica: è una semplificazione. Nel lavoro fondativo (PMID 19487300, modello matematico più xenotrapianti ovarici) la proposta è di sostituire 'trattare per guarire' con 'trattare per stabilità' nei tumori disseminati, modulando la terapia per mantenere una popolazione di cellule sensibili che sopprima le resistenti, il cui costo di fitness è un'ipotesi; non è un abbandono dell'eliminazione del tumore in generale, e le stesse fonti includono strategie evolutive alternative (doppio vincolo, terapie combinate simultanee). Stato dell'evidenza: (1) i modelli matematici sono coerenti ma il costo della resistenza non è sempre necessario (PMID 33172930) e i risultati dipendono da ambiente e plasticità; (2) in modelli animali la modulazione della dose ha prolungato il controllo (carboplatino nell'ovaio, paclitaxel nel seno, capecitabina/gemcitabina alternate nel seno endocrino-resistente), ma un modello di polmone con alectinib ha dato risultati peggiori della terapia continua (PMID 43019097); (3) nell'uomo l'evidenza viene quasi tutta da un gruppo (Moffitt), su piccoli studi non randomizzati nel carcinoma prostatico metastatico resistente alla castrazione, con confronti storici o contemporanei non randomizzati (11 pazienti nel 2017, 17 contro 16 nel 2022; numeri del registro e delle pubblicazioni non coincidono) e una validazione retrospettiva non significativa (13 pazienti, HR 0,41, IC 95% 0,16-1,07); (4) il primo RCT di fase 2 (ANZadapt, 168 previsti) e un RCT ovarico (ACTOv, 80 previsti) sono in corso e non hanno risultati; nel carcinoma mammario è registrato un solo pilota di fattibilità di terapia sequenziale su basi evolutive (NCT06409390, 15 previsti) e nessun trial di pausa e ripresa guidata da un marcatore. Il termine 'adattativo' compare anche in studi con altro significato (per esempio dose di radioligando guidata dalla PET) che non vanno usati come prova. Giri: giro 1 (mio) 19 PMID e 16 record del registro riletti; giro 2 (confronto con gli abstract da parte di un sotto-agente, 28 PMID, più i testi completi di due lavori e 7 record del registro): correzioni su dose cumulativa nel modello del seno (maggiore con l'adattativo), collocazione di una fonte sulla radioterapia, attribuzione di criteri di candidabilità e del doppio vincolo, endpoint secondari del RCT con testosterone ciclico e motivo di chiusura del trial tiroideo; giro 3 (negativi): smentito che non esistano trial evolutivi nel seno (un pilota di fattibilità in corso), che non esistano analisi indipendenti (un'analisi su modello di Penn State) e che non ci siano dati di sicurezza con denominatore (11 pazienti, un solo criterio); confermati, con i limiti delle query, l'assenza di RCT adattativi con risultati pubblicati, di repliche cliniche indipendenti e di una misura diretta del costo di fitness nei tumori umani. La nota di ritiro del 2020 (PMID 33139406) non è leggibile e il motivo non è noto. Le fonti sono verificate a livello di abstract. Nessuna informazione qui è una raccomandazione terapeutica. Convenzione: 'verificata' vuol dire riletta da me o confrontata con l'abstract nel giro 2 da un sotto-agente; i due 'HR 0,41' sono distinti (sopravvivenza globale 2022, IC 95% 0,20-0,83; validazione retrospettiva del tempo alla progressione, IC 95% 0,16-1,07).",
    "normale": [
     {
      "testo": "Teoria di partenza: nei tumori disseminati la risposta è spesso transitoria per la comparsa di popolazioni resistenti; secondo i modelli iniziali le cellule resistenti, presenti in piccolo numero prima della terapia perché meno fit delle sensibili (costo fenotipico della resistenza, per esempio energia e substrato spesi per la resistenza), vengono liberate dal trattamento a dose massima che elimina le sensibili ('rilascio competitivo'); la proposta alternativa è modulare la terapia per mantenere un carico tumorale stabile con una popolazione sensibile che sopprima le resistenti.",
@@ -12232,7 +12232,7 @@
      "prova": "sperimentale"
     },
     {
-     "testo": "Il record PubMed di una revisione di Gatenby e Brown del 2018 sull'evoluzione e l'ecologia della resistenza è marcato 'Retracted Publication', e una nota di ritiro dello stesso titolo è del 2 novembre 2020 (PMID 33139406); il testo della nota non è leggibile e il motivo è fonte non reperita; il DOI della nota non coincide con quello della revisione 2018 né con quello della versione 2020 (PMID 33139405), che non porta tag di ritiro: non si può stabilire quale versione la nota ritiri. Nessuna delle due revisioni è usata come prova.",
+     "testo": "Il record PubMed di una revisione di Gatenby e Brown del 2018 sull'evoluzione e l'ecologia della resistenza è marcato 'Retracted Publication', e una nota di ritiro dello stesso titolo è del 2 novembre 2020 (PMID 33139406); il testo della nota non è leggibile (il flag indica che il record PubMed è stato riletto) e il motivo è fonte non reperita; il DOI della nota non coincide con quello della revisione 2018 né con quello della versione 2020 (PMID 33139405), che non porta tag di ritiro: non si può stabilire quale versione la nota ritiri. Nessuna delle due revisioni è usata come prova.",
      "livello": "ipotesi",
      "fonte": {
       "tipo": "PMID",
@@ -13038,6 +13038,1938 @@
      "fonte": {
       "tipo": "NCT",
       "id": "NCT06409390",
+      "verificata": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "ozono_ossigeno_osso_mammella",
+   "name": "Ozonoterapia e ossigenoterapia come adiuvanti nel carcinoma mammario con metastasi ossee (ipotesi non supportata da dati diretti)",
+   "note": "Bozza v0. Nessuna affermazione di partenza fornita: ho trattato come ipotesi implicita da verificare che ossigenare il microambiente (con ozono o con ossigeno, iperbarico o normobarico) aiuti il controllo del tumore osseo da carcinoma mammario; 'ossigenoterapia' è inteso come ossigeno iperbarico (HBOT), normobarico e carbogeno, distinto dall'ozono. Esito: l'ipotesi non è supportata da dati diretti. (1) L'ipossia come meccanismo di progressione ossea (LOX, HIF, osteolisi, nicchia premetastatica) è sostenuta da dati preclinici, ma non da misure di pO2 nelle metastasi ossee umane, e il suo ruolo sugli osteoclasti è contraddittorio. (2) Ozono: nessuno studio su metastasi ossee del seno, né animale né clinico; in vitro effetti pro-apoptotici su MDA-MB-231 (5-20 µg/mL) e potenziamento della doxorubicina in MCF-7 e BT-474, con effetto opposto (protettivo) sui fibroblasti; nessuna iperattivazione di NRF2 in MCF-7; un solo pilota non controllato sulla pO2 tumorale; i dati clinici sull'osso riguardano l'osteonecrosi della mandibola (serie non controllate) e il dolore da inibitori dell'aromatasi (6 pazienti). (3) Ossigeno: nei tumori di testa-collo la modifica dell'ipossia con radioterapia migliora il controllo locoregionale in 32 RCT (OR 0,71) e i dati sulle metastasi a distanza non sono significativi (OR 0,87; IC 95% 0,69-1,09); per le metastasi ossee c'è un solo studio con ossigeno iperbarico e radionuclide su 39 pazienti con endpoint di dolore; nel topo l'HBOT ha ridotto crescita e metastasi di xenotrapianti mammari; nell'uomo l'unico RCT nel seno con risultati pubblicati riguarda la tossicità tardiva da radioterapia (nessun vantaggio sul dolore in ITT, vantaggio sulla fibrosi) e un altro RCT sulla fibrosi è stato terminato con 1 partecipante (NCT03916068), e la modifica dell'ipossia con radioterapia migliora il controllo locoregionale ma non l'incidenza di metastasi a distanza (revisione di 86 RCT). (4) Sicurezza: effetti avversi noti dell'HBOT (acuità visiva, barotrauma); per l'ozono segnalazioni opposte (rassegna con eventi gravi e decessi contro rassegna di assenza di effetti); interazioni con bifosfonati, denosumab, taxani, CDK4/6 e terapia endocrina non cercate. Verifica: 33 PMID e 8 record del registro riletti da me (sono 8 gli NCT segnati verificati) nella sessione, più il confronto di 43 PMID con gli abstract da parte di un sotto-agente (giro 2), che ha corretto numeri sulle interruzioni nell'osteonecrosi, la categoria di un trial (trattamento e non prevenzione), la lettura dell'analisi CACE, l'attribuzione di dosi e rassegne e ha segnalato una discrepanza tra pubblicazione e registro sul segno del risultato a 3-5 giorni di un RCT di ozono sulla guarigione post-estrazione; giro 3 (controllo indipendente dei negativi): smentiti, con i limiti delle query, i negativi 'nessun RCT di ossigeno iperbarico con endpoint di recidiva o progressione in oncologia' (esistono in testa-collo), 'nessun dato di ossigeno iperbarico su metastasi ossee come bersaglio' (un solo studio sul dolore) e 'nessuna serie con ozono oltre ai casi noti' (una serie su 115 pazienti con tumori diversi); confermati l'assenza di trial registrati di ozono con endpoint tumorale nel seno, scansionando 307 record di ozono, e di misure di pO2 nelle metastasi ossee umane; l'ozono con CDK4/6 e con taxani resta senza dati clinici. Nessuna informazione qui è una raccomandazione terapeutica. Convenzione: 'verificata' vuol dire riletta da me o confrontata con l'abstract nel giro 2 da un sotto-agente; le fonti lette solo da agenti e non confrontate sono 'non verificata' (32651718, 37077114, 32992648, 34003380, 42746725 e NCT03843671).",
+   "normale": [
+    {
+     "testo": "Ossigenazione del midollo osseo nel topo: la pO2 misurata con microscopia a fosforescenza in vivo è sotto 32 mmHg con un minimo di circa 9,9 mmHg nelle regioni perisinusoidali profonde e valori meno bassi nella regione endostale; cambia dopo radioterapia e chemioterapia. Non sono state trovate misure di pO2 nel midollo di pazienti con metastasi ossee.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "24590072",
+      "verificata": true
+     },
+     "prova": "sperimentale"
+    },
+    {
+     "testo": "Ipossia e osteoclasti: una revisione sistematica di 20 studi (4 in vivo, 16 in vitro) trova più riassorbimento in ipossia in 12 di 14 studi sull'attività e più osteoclasti in 14, ma meno osteoclasti in 5; il campo è descritto come discusso, con più studi a favore di maggiore attività osteoclastica in ipossia.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "34576310",
+      "verificata": true
+     },
+     "prova": "revisione sistematica"
+    },
+    {
+     "testo": "pO2 intraossea umana misurata direttamente con spettrometro di massa in 15 pazienti con artrosi dell'anca (osso non tumorale): 62 mmHg nella testa del femore e 51 mmHg nel gran trocantere, valori molto più alti di quelli della microscopia nel midollo di topo (sotto 32 mmHg); non esistono misure analoghe in metastasi ossee umane.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "3085432",
+      "verificata": true
+     },
+     "prova": "misura diretta in osso non tumorale"
+    }
+   ],
+   "catena": [
+    {
+     "testo": "Ipossia e metastasi ossee del seno, anello 1: l'ipossia induce LOX nei tumori primari, che favorisce lesioni osteolitiche premetastatiche; il bersaglio di LOX riduce il carico metastatico in modelli (rassegne); in condizioni ipossiche la perdita di ULK1 riduce la mitofagia, aumenta le specie reattive mitocondriali, attiva NLRP3 e promuove differenziazione osteoclastica e metastasi ossea osteolitica in un modello animale (specie non dichiarata nell'abstract).",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "26732355",
+      "verificata": true
+     },
+     "prova": "rassegna e sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29098360",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33213267",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ipossia, anello 2: la modifica dell'ipossia in generale (ossigeno normobarico o iperbarico, carbogeno, nitroimidazoli: la revisione non separa l'ossigeno) associata a radioterapia curativa, in 86 RCT con 10.108 pazienti, migliora il controllo locoregionale (OR 0,77; IC 95% 0,71-0,86) e la sopravvivenza globale (OR 0,87; IC 95% 0,80-0,95) ma non ha effetto significativo sull'incidenza di metastasi a distanza né sulle complicanze da radiazioni. È il dato clinico più solido: il beneficio della modifica dell'ipossia riguarda il tumore irradiato localmente, non le metastasi a distanza.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "17827455",
+      "verificata": true
+     },
+     "prova": "revisione sistematica di RCT"
+    },
+    {
+     "testo": "Modifica dell'ipossia in un solo tumore, testa-collo: una meta-analisi di 32 RCT con 4805 pazienti (5 con ossigeno normobarico o carbogeno, 9 con ossigeno iperbarico, 17 con radiosensibilizzanti) trova controllo locoregionale migliore (OR 0,71; IC 95% 0,63-0,80), sopravvivenza specifica per malattia OR 0,73, globale OR 0,87 (IC 95% 0,77-0,98) e metastasi a distanza OR 0,87 (IC 95% 0,69-1,09; P=0,22, non significativo), indipendentemente dal tipo di modifica; un RCT del 1977 di radioterapia in ossigeno iperbarico contro aria nel testa-collo (rapporto intermedio) riporta più sopravvivenza e più assenza di recidiva locale con l'ossigeno, con dosi e frazionamenti diversi nei due bracci.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21511351",
+      "verificata": true
+     },
+     "prova": "meta-analisi di RCT",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "69192",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Il ruolo dell'ipossia nell'osso non è lo stesso del tumore primario: in sottolinee di MDA-MB-231 l'angiogenesi indotta dall'ipossia favorisce crescita primaria e metastasi polmonari ma non è essenziale per la metastasi ossea, e una firma di 45 geni dell'ipossia stratifica il rischio di metastasi polmonari e non quello di metastasi ossee; inibire HIF-1alfa riduce comunque le metastasi sia polmonari sia ossee. Al contrario, in un modello intratibiale di seno l'aumento di HIF-1alfa guidato dal recettore della transferrina promuove la ferroptosi e sopprime la metastasi ossea, e un inibitore di HIF-1alfa attenua questo effetto.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "20442288",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41987313",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ossigeno, anello 3, animale: in topi NOD/SCID con xenotrapianti di MDA-MB-231 (triplo negativo) e BT-474, l'ossigeno iperbarico a 2,5 bar per 90 minuti ogni tre giorni ha ridotto la crescita tumorale e la proliferazione in entrambi i modelli e ridotto numero e area delle metastasi in MDA-MB-231, con calo di N-caderina, Axl e collagene I; non ha cambiato angiogenesi né efficacia del 5-fluorouracile. Un esperimento analogo con ossigeno iperbarico in topi SCID con cellule A549 (polmone) ha migliorato l'ipossia tumorale e ridotto la crescita con più apoptosi.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28832662",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34103583",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono, anello 3, in vitro: su MDA-MB-231 l'ozono tra 5 e 20 µg/mL riduce la sopravvivenza in modo dose-dipendente e a 10 µg/mL aumenta i geni pro-apoptotici (con HUVEC come altra linea); in MCF-7 con tamoxifene, basse concentrazioni non sovrastimolano NRF2 né cambiano viabilità e migrazione, quindi non si ricava un effetto protettivo del tumore.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35936665",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39252536",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono con doxorubicina in vitro, direzioni opposte tra tumore e tessuto sano: dopo doxorubicina 1-50 µM, 30 µg/mL di ozono per 25 minuti riducono la vitalità e aumentano l'apoptosi in MCF-7 (luminale A) e in BT-474 (luminale B) e aumentano la vitalità dei fibroblasti L929; il lavoro su BT-474 discute che le cellule possano sviluppare resistenza tramite TNF-alfa, TGF-beta, MMP-2 e MMP-9 (speculazione degli autori); l'abstract su MCF-7 usa una formulazione opposta ('acquisire sensibilità') incoerente con i suoi dati sulle MMP, da verificare sul testo completo.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35649075",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37866151",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono e ossigenazione tumorale nell'uomo: in uno studio pilota non controllato su 18 pazienti con autoemotrasfusione con ozono in tre sedute non c'è variazione media significativa della pO2 tumorale, ma calano i valori ipossici (≤10 e ≤5 mmHg), con correlazione inversa (rho -0,725) tra aumento di ossigenazione e pO2 iniziale; in topi con tumore al colon l'acqua ozonizzata ha aumentato la pO2 intratumorale e l'effetto del cisplatino (senza gruppo di ossigeno nell'abstract).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "15257330",
+      "verificata": true
+     },
+     "prova": "pilota non controllato",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30186377",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono e osso, nell'animale (osso non tumorale): in ratti con osteoporosi da ovariectomia e zoledronato, ozono intraperitoneale 0,7 mg/kg a giorni alterni ha aumentato volume osseo e osteociti con sinergia con zoledronato; altri modelli (cranio di ratti diabetici, sutura intermascellare, alveolo) mostrano più osso neoformato con più osteoclasti nei gruppi trattati (massimo a 25 µg/mL nella sutura) o nessuna differenza nel numero di osteoclasti TRAP positivi nell'alveolo; nessun modello di osteolisi tumorale (letti da un sotto-agente, non riletti da me). In ratti con zoledronato, l'ozono prima o dopo l'estrazione ha dato più osso neoformato (PMID 38360985, nell'alveolo, osso non tumorale).",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37933908",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26991488",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "38747807",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26136437",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono e osso nell'uomo con metastasi: nell'osteonecrosi della mandibola da zoledronato (24 pazienti, metastasi ossee da seno in 11, senza controllo) risposta 75,0% (IC 95% 53,3-90,2) per intenzione di trattare e 100% nei completatori, 6 interruzioni totali (5 per progressione oncologica e 1 per timore di una terapia sperimentale) e 11 su 12 lesioni profonde con chirurgia; meta-analisi di 6 studi (178 pazienti) con successo 71% e certezza molto bassa; sono endpoint di guarigione della mandibola e non di controllo del tumore osseo.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "26909261",
+      "verificata": true
+     },
+     "prova": "serie non controllata",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41379333",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ozono e dolore nel seno: in 6 pazienti con carcinoma mammario in terapia con anastrozolo, autoemoterapia ossigeno-ozono ha ridotto il dolore da 9,43 a 2,36 (P<0,001) e la fatica del 66%, senza controllo e senza dati sulla malattia ossea o sul tumore (letto da un sotto-agente).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38095411",
+      "verificata": true
+     },
+     "prova": "serie di 6 pazienti"
+    },
+    {
+     "testo": "Ossigeno iperbarico nel seno dopo radioterapia (RCT nel registro NCT04193722): in 189 donne con tossicità tardiva (30-40 sedute in 6-8 settimane), dolore a 6 mesi non significativamente diverso in ITT (50% contro 62%; OR 0,63; IC 95% 0,32-1,23; P=0,18), fibrosi ridotta (33% contro 51%; OR 0,36; P=0,02); solo 31 delle 125 offerte hanno accettato e completato (25%); tra i completatori dolore 32% contro 75% (analisi CACE basata sulla randomizzazione; OR aggiustato 0,34, IC 95% 0,15-0,80; P=0,01).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38329746",
+      "verificata": true
+     },
+     "prova": "RCT pragmatico",
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT04193722",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "36587606",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ossigeno iperbarico e osso irradiato: una revisione Cochrane di 18 studi (1071 partecipanti) sul danno tardivo da radiazioni trova risoluzione o miglioramento più probabile con HBOT (RR 1,39), nessun effetto sulla morte a un anno (RR 0,93), più dolore ridotto nell'osteoradionecrosi a 12 mesi (differenza -10,72) e più riduzione dell'acuità visiva (RR 4,03) e barotrauma dell'orecchio senza sham (RR 9,08); nel RCT HOPON (144 randomizzati, 100 analizzati) l'HBOT non ha ridotto l'osteoradionecrosi alla mandibola irradiata dopo estrazioni (6,4% contro 5,7%; OR 1,13; IC 95% 0,14-8,92), con più abbandoni nel braccio HBOT.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37585677",
+      "verificata": true
+     },
+     "prova": "revisione Cochrane",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30851351",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ossigeno iperbarico su bersaglio osseo metastatico, solo come analgesia: in 39 pazienti con metastasi ossee trattati con una seduta di radionuclide (177Lu-DOTA-IBA) con o senza un ciclo di ossigeno iperbarico (assegnazione non descritta come randomizzata nell'abstract), il dolore al settimo giorno era più basso con l'ossigeno e la riduzione degli analgesici a 24 ore era 72,2% contro 42,9%, (denominatori per gruppo non riportati nell'abstract) senza differenze nella soppressione midollare o nella funzione renale; non è un endpoint di controllo tumorale né di osteolisi, ed è un solo studio con un gruppo di piccole dimensioni.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42481667",
+      "verificata": true
+     },
+     "prova": "due gruppi di pazienti, assegnazione non descritta nell'abstract"
+    },
+    {
+     "testo": "Serie clinica con ozono ad alte concentrazioni di ozonidi in olio (non nel seno specificamente): 115 pazienti con tumori diversi, di cui 24 con carcinoma mammario ER+ nella tabella dei metodi, in parallelo a chemioterapia e radioterapia, con tabella di esiti a 4 anni (50 guarigioni complete, 40 riduzioni di stadio) e confronto con un gruppo di sola terapia standard non descritto; incongruenze interne e assenza di dati etici per i pazienti nel testo letto; non è un endpoint specifico del seno né delle metastasi ossee.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35267482",
+      "verificata": true
+     },
+     "prova": "serie senza controllo descritto"
+    }
+   ],
+   "ridondanze": {
+    "studiate": true,
+    "voci": [
+     {
+      "testo": "Vie di adattamento all'ipossia non toccate dall'ossigeno: in cellule di seno (MCF7, T47D) l'HIF-2alfa e non l'HIF-1alfa induce staminalità in ipossia tramite specie reattive mitocondriali e stress del reticolo; UBE3B stabilizza HIF-2alfa; non è stato testato se ossigeno o ozono agiscano su queste vie (letti da un sotto-agente).",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "35301432",
+       "verificata": true
+      },
+      "prova": "sperimentale",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "37783786",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "L'ossigenazione può avere effetti opposti sull'osso: in un modello di artrosi gli osteoclasti attivati aumentano l'ossigeno nell'osso subcondrale e mantenere l'ipossia rallenta la degenerazione; l'ipossia aumenta il riassorbimento in 12 studi su 14 e riduce gli osteoclasti in 5; quindi 'più ossigeno' non è automaticamente protettivo per l'osso.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "37018403",
+       "verificata": true
+      },
+      "prova": "sperimentale",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "34576310",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "L'ozono agisce su HIF-1alfa in direzioni opposte secondo il modello: nel cuore di coniglio il precondizionamento con ozono aumenta HIF-1alfa e protegge; in ratti diabetici lo riduce con meno caspasi; in un modello esofageo nel topo ozono più radioterapia riduce HIF-1alfa nel sangue (letti da un sotto-agente).",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "35658224",
+       "verificata": true
+      },
+      "prova": "sperimentale",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "26614261",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "38842109",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Ozono contro ossigeno nel solo modello animale che li separa (coniglio VX2): sopravvivenza 7/14 con ozono e ossigeno, 3/13 con solo ossigeno, 1/14 sham, calcolo mio con test esatto di Fisher P circa 0,24; il contributo dell'ossigeno non è escluso, e nessun confronto analogo esiste nel seno o nell'osso.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "18224691",
+       "verificata": true
+      },
+      "prova": "sperimentale"
+     },
+     {
+      "testo": "Gli effetti protettivi sul tessuto sano sono un segnale a doppio taglio: l'ozono riduce in vitro il danno da doxorubicina nei cardiomiociti H9c2 e nei fibroblasti con meccanismi antinfiammatori (interleuchine, TLR4/NF-kB) e ha ridotto la cardiotossicità nel ratto; non è stato dimostrato che la protezione dei tessuti sani non protegga anche il tumore (inferenza mia).",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "31827546",
+       "verificata": true
+      },
+      "prova": "sperimentale",
+      "inferenza": true,
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "25097769",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "33929391",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Rischio di stimolazione tumorale da ossigeno iperbarico: le rassegne lette concludono che non ci sono prove che l'HBOT stimoli la crescita o le recidive (rassegne narrative, senza numeri propri), con un'unica rassegna sul glioma che riporta 'diverse ricerche' favorevoli alla progressione senza dati; nessun RCT con recidiva o progressione come endpoint nel seno.",
+      "livello": "ipotesi",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "23054400",
+       "verificata": true
+      },
+      "prova": "rassegna narrativa",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "12841604",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "34472495",
+        "verificata": true
+       }
+      ]
+     }
+    ]
+   },
+   "tentativi": [
+    {
+     "composto": "Ozono (insufflazione) per osteonecrosi della mandibola in pazienti con metastasi ossee in terapia con zoledronato",
+     "bersaglio": "osteonecrosi della mandibola (non il tumore osseo)",
+     "fase": "prospettico non controllato, 24 pazienti (11 con seno)",
+     "esito": "Risposta 75,0% ITT; 6 interruzioni totali (5 per progressione oncologica, 1 per timore di una terapia sperimentale)",
+     "ragione": "Nessun controllo; endpoint di guarigione; nessun dato sul tumore",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "26909261",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno-ozono in iniezioni perialveolari e insufflazione nel sito post-estrattivo, prima di estrazioni in pazienti a rischio di osteonecrosi",
+     "bersaglio": "guarigione della ferita post-estrattiva (non l'incidenza di osteonecrosi)",
+     "fase": "RCT di fase 2 in aperto, 117 pazienti, 38 contro 79 (NCT06072404, completato)",
+     "esito": "L'abstract riporta un miglioramento della scala IPR a 3-5 giorni (P=0,006) e a 14 giorni (P<0,001) con ozono; il registro riporta per la fase infiammatoria (scala 0-8, successo 5-8) 2,00 con ozono contro 2,49 senza ozono, cioè una media più bassa con ozono, in direzione opposta all'abstract, e per la fase proliferativa 4,24 contro 3,70; a 6 settimane totale 9,37 contro 9,15",
+     "ragione": "Discrepanza tra pubblicazione e registro sul segno del risultato a 3-5 giorni, da chiarire sul testo completo; il titolo parla di riduzione del rischio di osteonecrosi ma l'endpoint è la guarigione; bracci di dimensioni diverse (38 e 79)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38807567",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT06072404",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT05036837",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Infiltrazione di ozono medico per osteonecrosi della mandibola già presente",
+     "bersaglio": "trattamento dell'osteonecrosi",
+     "fase": "fase 1-2, 50 pazienti (NCT05036837)",
+     "esito": "Sospeso per le condizioni della pandemia; nessun risultato",
+     "ragione": "Endpoint guarigione mucosa e ossea; non è un'indicazione di prevenzione",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT05036837",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ozono con sintomi del seno",
+     "bersaglio": "dolore e fatica da inibitori dell'aromatasi",
+     "fase": "serie di 6 pazienti",
+     "esito": "Dolore da 9,43 a 2,36",
+     "ragione": "Nessun controllo",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38095411",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico dopo radioterapia mammaria",
+     "bersaglio": "tossicità tardiva (dolore, fibrosi)",
+     "fase": "RCT pragmatico, 189 donne (NCT04193722)",
+     "esito": "Dolore ITT non significativo; fibrosi ridotta",
+     "ragione": "Solo il 25% ha accettato e completato; non riguarda il tumore",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38329746",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT04193722",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Ossigeno iperbarico acuto dopo radioterapia mammaria",
+     "bersaglio": "fibrosi",
+     "fase": "RCT fase 2 (NCT03916068)",
+     "esito": "Terminato: arruolamento insufficiente, 1 partecipante",
+     "ragione": "Non valutabile",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03916068",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico con terapia neoadiuvante nel carcinoma mammario",
+     "bersaglio": "risposta patologica completa",
+     "fase": "fase 1/2 a braccio singolo, 161 previsti (NCT06811870, in reclutamento)",
+     "esito": "Nessun risultato",
+     "ragione": "Primo trial di HBOT con endpoint tumorale nel seno trovato; nessun dato",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT06811870",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico in carcinoma mammario con metastasi polmonari",
+     "bersaglio": "risposta obiettiva",
+     "fase": "concept a braccio non controllato, 10 previsti (NCT07514728)",
+     "esito": "Nessun risultato",
+     "ragione": "Sono metastasi polmonari, non ossee",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT07514728",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico per prevenire l'osteoradionecrosi della mandibola",
+     "bersaglio": "osteoradionecrosi",
+     "fase": "RCT fase 3 (HOPON), 144 randomizzati",
+     "esito": "ORN 6,4% contro 5,7%; HBOT non necessario secondo gli autori",
+     "ragione": "Incidenza di ORN bassa, abbandoni maggiori nel braccio HBOT",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "30851351",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Carbogeno e nicotinamide con radioterapia accelerata (ARCON) nel carcinoma laringeo e carbogeno-nicotinamide nel carcinoma vescicale",
+     "bersaglio": "controllo locale",
+     "fase": "RCT fase 3 (NCT00147732, 345 arruolati) e (NCT00033436, 330 stimati), completati",
+     "esito": "Nessun risultato nel registro; PMID non cercati",
+     "ragione": "Non riguardano il seno né l'osso",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT00147732",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT00033436",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Ozono in autoemotrasfusione, pilota di pO2",
+     "bersaglio": "ossigenazione tumorale",
+     "fase": "pilota non controllato, 18 pazienti",
+     "esito": "Nessuna variazione media; meno valori ipossici",
+     "ragione": "Pre-post senza controllo",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "15257330",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Protocollo integrato con ozono, melatonina e cannabidiolo più chemioterapia, radioterapia mirata e immunoterapia",
+     "bersaglio": "carcinoma mammario triplo negativo con metastasi polmonari",
+     "fase": "caso clinico singolo",
+     "esito": "Remissione completa a 5 anni",
+     "ragione": "Ozono, melatonina e cannabidiolo non isolabili dagli altri trattamenti; metastasi polmonari e mediastiniche, non ossee",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "41718279",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico con radionuclide per dolore da metastasi ossee",
+     "bersaglio": "dolore osseo",
+     "fase": "studio su 39 pazienti con metastasi ossee, due gruppi (assegnazione non descritta)",
+     "esito": "Dolore più basso al giorno 7 con l'ossigeno; analgesici ridotti nel 72,2% contro 42,9%",
+     "ragione": "Endpoint sintomatico; non controllo tumorale; unico studio trovato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42481667",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ozono ad alte concentrazioni di ozonidi in olio, per via orale, come terapia integrativa",
+     "bersaglio": "tumori vari, incluso il seno",
+     "fase": "serie di 115 pazienti",
+     "esito": "Tabella a 4 anni con 44% di guarigioni complete secondo gli autori",
+     "ragione": "Gruppo di confronto non descritto, definizioni degli esiti assenti, incongruenze interne; non specifico per seno e osso",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35267482",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ossigeno iperbarico prima della radioterapia nel carcinoma squamoso testa-collo",
+     "bersaglio": "controllo locale",
+     "fase": "RCT fase 2 con sham, 400 previsti (NCT03843671), stato sconosciuto dal 2019",
+     "esito": "Nessun risultato trovato",
+     "ragione": "Non riguarda il seno",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03843671",
+      "verificata": false
+     }
+    }
+   ],
+   "finestra": [
+    {
+     "testo": "Ozono, dosi in vitro: 5-20 µg/mL su MDA-MB-231; 30 µg/mL per 25 minuti con doxorubicina su MCF-7 e BT-474; nel ratto 0,7 mg/kg per via intraperitoneale a giorni alterni sull'osso non tumorale, e nell'osso non tumorale 10, 25 e 40 µg/mL iniettati nella sutura intermascellare; per l'uomo, le concentrazioni più usate in una mappa di studi su COVID-19 sarebbero 40 µg/mL (autoemoterapia maggiore) e 35 µg/mL (insufflazione rettale) (letto da un sotto-agente, non riletto da me); il confronto tra dosi in vitro e dosi umane è un calcolo mio senza una curva dose-risposta umana e una curva bifasica dell'ozono terapeutico nel tumore non è dimostrata.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35936665",
+      "verificata": true
+     },
+     "prova": "sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35649075",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "37933908",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26136437",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "37077114",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Ossigeno iperbarico, dosi: nel topo 2,5 bar per 90 minuti ogni tre giorni; nell'uomo 30-40 sedute in 6-8 settimane nel seno irradiato e 30 immersioni a 2,4 ATA per 80-90 minuti nella mandibola irradiata; nel ratto la pO2 tumorale dopo la decompressione torna al basale in 5-10 minuti (letto da un sotto-agente), quindi la finestra temporale per la radioterapia è breve; nessuna dose è definita per metastasi ossee.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "30851351",
+      "verificata": true
+     },
+     "prova": "RCT",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38329746",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "28832662",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26501141",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Sicurezza dell'ossigeno iperbarico: riduzione dell'acuità visiva RR 4,03 (IC 95% 1,65-9,84; 5 RCT, 438 partecipanti) e barotrauma dell'orecchio RR 9,08 senza sham (4 RCT, 357 partecipanti); intensità del trattamento come principale motivo di rifiuto (75% non ha accettato nel RCT sul seno).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37585677",
+      "verificata": true
+     },
+     "prova": "revisione Cochrane",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38329746",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Sicurezza dell'ozono: una rassegna critica sulle terapie con ossigeno (perossido di idrogeno, autoemoterapia con ozono) scrive che hanno dato eventi gravi e decessi, senza attribuirli all'ozono in particolare e senza n, e che non c'è evidenza scientifica a sostegno delle loro affermazioni; una rassegna narrativa scrive che non si sono osservati effetti collaterali acuti o cronici in milioni di pazienti trattati con autoemoterapia ozonizzata (senza dati quantitativi); nelle serie su osteonecrosi della mandibola nessun evento avverso su 24 pazienti.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "20043470",
+      "verificata": true
+     },
+     "prova": "rassegne",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "10795372",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26909261",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Interazioni: la co-esposizione con bifosfonati e denosumab esiste (osteonecrosi della mandibola), ma non è stato trovato nessuno studio di interazione farmacologica; ozono con CDK4/6: nessun risultato; taxani: solo un lavoro in vitro su linee di carcinoma pancreatico con ossigeno-ozono più cannabidiolo e paclitaxel e uno nel ratto con ossigeno iperbarico simultaneo a paclitaxel sulla neuropatia (non letti da me), e trial clinici di ossigeno iperbarico dopo paclitaxel per la neuropatia (NCT07410169, NCT06819501) non concomitanti; doxorubicina: dati in vitro e nel ratto (potenziamento nel tumore in vitro, protezione del cuore); altre classi: fonte non reperita.",
+     "livello": "ipotesi",
+     "fonte": null,
+     "prova": "fonti parziali in vitro e animale, nessun dato clinico",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32992648",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "34003380",
+       "verificata": false
+      }
+     ]
+    }
+   ],
+   "buchi": [
+    {
+     "domanda": "In un modello murino ortotopico intratibiale di metastasi ossee del seno (MDA-MB-231 con luciferasi o 4T1), l'ossigeno iperbarico, l'ossigeno normobarico o l'ozono gassoso, ciascuno testato come intervento separato rispetto a un controllo appropriato, riducono carico tumorale e osteolisi? (Domanda corretta: riuniva quattro interventi non sostituibili, per meccanismo, dose e via; il controllo dell'ossigeno iperbarico è l'aria alla stessa pressione e non l'ossigeno a parità di flusso; il segno dell'effetto non è noto, perché l'ipossia non è essenziale per la metastasi ossea nei modelli MDA-MB-231 e perché l'ozono ha aumentato gli osteoclasti nell'osso sano; 'osteolisi' va definita con micro-CT e osteoclasti TRAP positivi; ozono in olio e gas non sono confrontabili.)",
+     "verifica": "Parzialmente fatto, per parti. Nessun esperimento confronta ozono o ossigeno iperbarico con aria o sham in un modello intratibiale di metastasi ossea del seno con luminescenza, micro-CT e TRAP. Esistono: HBOT in xenotrapianti sottocutanei di MDA-MB-231 e BT-474 con riduzione di crescita e metastasi (PMID 28832662) e in xenotrapianti polmonari (PMID 34103583); ozono su osso non tumorale con aumento degli osteoclasti in alcuni modelli (PMID 26991488, 38747807, 26136437, 23702933, 34428846); ozono in modelli tumorali non ossei con aumento della pO2 e potenziamento del cisplatino (PMID 30186377) e nanogoccioline con ozono con soppressione della crescita (PMID 42746725, citato solo in questa voce e non riletto da me: fonte non verificata); inibizione di HIF-1alfa che riduce metastasi polmonari e ossee in MDA-MB-231 (PMID 20442288) ma anche HIF-1alfa che sopprime la metastasi ossea via ferroptosi nel modello intratibiale (PMID 41987313). Non trovato: pO2 misurata nelle metastasi ossee in modelli; dose-risposta dell'ozono su osteoclasti tumorali; un modello di metastasi ossea con LOX come controllo positivo.",
+     "disegno": "Esperimenti separati. Esperimento A (ossigeno): topi femmina immunodepressi con MDA-MB-231-luc intratibiale (o BALB/c con 4T1-luc), randomizzati dopo attecchimento misurato per luminescenza a: aria alla pressione ambiente, ossigeno normobarico a pari flusso, aria iperbarica a pari pressione, ossigeno iperbarico, più controllo positivo anti-osteoclastico (zoledronato); esperimento B (ozono gas): ozono a dose unica prespecificata contro aria e sham con lo stesso posizionamento; ozono in olio come esperimento a parte con olio senza ozono come veicolo; endpoint primario area sotto la curva di luminescenza fino a un giorno prefissato; secondari BV/TV da micro-CT nella stessa regione, osteoclasti TRAP positivi per perimetro osseo, pO2 con sonda nell'osso e nel tumore nello stesso punto, HIF-1alfa in immunoistochimica; randomizzazione a blocchi con occultamento e letture in cieco; numerosità, calcolo mio con un effetto standardizzato di 1,5 (ipotesi), alfa 0,05 bilaterale e potenza 80%: circa 7-8 per gruppo, 10 con il 15% di perdite; modello misto per la luminescenza.",
+     "falsificazione": "Soglie proposte, non derivate dalla letteratura: effetto sul carico tumorale falsificato se l'intervallo di confidenza al 95% della differenza sull'area sotto la curva rispetto al controllo include 0 o la riduzione stimata è inferiore al 15%; effetto sull'osteolisi falsificato se il BV/TV non differisce dal controllo o se gli osteoclasti TRAP positivi aumentano; il test non è informativo sul meccanismo (e non va letto come falsificazione) se la pO2 nell'osso non sale di almeno 10 mmHg (soglia proposta) rispetto al controllo; un effetto che scompare con un inibitore di HIF-1alfa indica dipendenza da HIF, ma la direzione dell'effetto di HIF è controversa.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "28832662",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34103583",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "20442288",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "41987313",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "30186377",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26136437",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "domanda": "Q2a: l'ossigeno iperbarico aggiunto alla radioterapia e alla terapia sistemica standard nel carcinoma mammario è non inferiore, entro un margine prespecificato, per il controllo locale a 2 anni (con fibrosi tardiva e dolore come esiti secondari)? Q2b: l'ozono aggiunto a doxorubicina riduce il danno ai tessuti sani senza ridurre l'effetto sul tumore, in linee tumorali e normali appaiate? (Domanda corretta: la formulazione di partenza riuniva due interventi, sette classi di farmaci, tessuto sano e tumore, efficacia e tossicità senza comparatore né endpoint primario.)",
+     "verifica": "Parzialmente fatto. Ozono con doxorubicina: in vitro potenziamento dell'apoptosi in MCF-7 e BT-474 e protezione dei fibroblasti (PMID 35649075, 37866151) e dei cardiomiociti (PMID 33929391); nessun dato clinico. Ozono con tamoxifene: in MCF-7 nessuna iperattivazione di NRF2 (PMID 39252536); nessun dato clinico. Ozono con CDK4/6 e con taxani: non trovato. Ozono e bifosfonati o denosumab: solo animale (ratti con zoledronato, PMID 38360985, 37933908) e serie non controllate di osteonecrosi della mandibola (PMID 26909261, 41379333); per denosumab specifico non trovato. Ossigeno iperbarico con radioterapia nel seno: RCT sulla tossicità tardiva (PMID 38329746) senza misura del controllo tumorale; trial neoadiuvanti con HBOT in corso senza esiti (NCT06811870, NCT06825949, NCT06825975); HBOT con denosumab: non trovato. Non cercato in modo dedicato: radioterapia con ozono nel seno.",
+     "disegno": "Q2a: RCT di non inferiorità, HBOT contro nessun HBOT con la stessa radioterapia e la stessa terapia sistemica; endpoint primario controllo locale a 2 anni; margine di 10 punti percentuali (proposto); secondari fibrosi e dolore con questionari prespecificati; numerosità, calcolo mio: con proporzione di controllo 0,60 in entrambi i bracci, alfa unilaterale 0,025, potenza 80%, circa 376 per braccio. Q2b: coppie di linee tumorali e normali (cardiomiociti, fibroblasti) con doxorubicina, con e senza ozono a concentrazione misurata, con vitalità, apoptosi e marcatori di danno, e un controllo di solo ossigeno.",
+     "falsificazione": "Soglie proposte, non derivate dalla letteratura: Q2a la non inferiorità è dimostrata solo se il limite inferiore dell'IC al 95% della differenza di controllo locale (HBOT meno controllo) resta sopra -10 punti percentuali; Q2b l'ipotesi di protezione selettiva è falsificata se la protezione del tessuto sano si accompagna a una perdita di effetto sul tumore entro un margine prespecificato (per esempio un aumento dell'IC50 tumorale superiore al 20%).",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35649075",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "37866151",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33929391",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "39252536",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "38360985",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "38329746",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT06811870",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "domanda": "Nelle metastasi ossee del seno, la ritenzione di un tracciante PET dell'ipossia (FMISO o FAZA) prima del trattamento differisce tra pazienti e predice una variazione dopo una somministrazione standardizzata di ossigeno iperbarico? (Domanda corretta: FMISO e FAZA non misurano la pO2 continua ma la ritenzione a una soglia; 'predice la risposta' non ha endpoint né comparatore; 'strategia di ossigenazione' non è definita.)",
+     "verifica": "Parzialmente fatto nel seno primario e non fatto nell'osso. PET-FMISO in 29 donne con tumore mammario primario (32 lesioni): frazione ipossica sopra l'1% in 6 su 32 (19%), assente in 18 su 32 (56%), correlata con le dimensioni (r=0,63) (PMID 32725330); i traccianti ipossici captano solo sotto circa 1 mmHg, mentre la radioresistenza inizia a 2,5-10 mmHg (PMID 35468342, in vitro). Per FAZA in lesioni ossee umane: un lavoro in carcinoma tiroideo con basso uptake nelle ossee (letto da un sotto-agente, PMID 32651718). Non trovato: PET dell'ipossia nelle metastasi ossee del seno, pO2 nel midollo umano, sonde BOLD o biomarcatori ematici validati, e studi che stratifichino l'effetto di HBOT o ozono per ipossia prima del trattamento.",
+     "disegno": "Studio prospettico di imaging con PET-FMISO o FAZA a baseline e dopo una somministrazione standardizzata di ossigeno iperbarico in pazienti con metastasi ossee del seno; soglia di ipossia alta prespecificata (per esempio rapporto tumore/muscolo oltre 1,4, valore proposto); endpoint primario riduzione del SUV di almeno il 30% (proposta); numerosità, calcolo mio con risposta 60% contro 30%, alfa 0,05 bilaterale e potenza 80%: circa 40 per gruppo.",
+     "falsificazione": "Soglie proposte, non derivate dalla letteratura: falsificata se il limite inferiore dell'IC al 95% dell'AUC del SUV basale per la risposta è 0,60 o meno, o se la differenza di risposta tra ipossia alta e bassa include 0 o è sotto 15 punti percentuali.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32725330",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "35468342",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "32651718",
+       "verificata": false
+      }
+     ]
+    }
+   ],
+   "parametri": [
+    {
+     "nome": "Controllo locoregionale con modifica dell'ipossia più radioterapia",
+     "stato": "misurato",
+     "valore": "OR 0,77 (IC 95% 0,71-0,86); nessun effetto sulle metastasi a distanza",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "17827455",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "HBOT nel seno irradiato: dolore a 6 mesi in ITT",
+     "stato": "misurato",
+     "valore": "50% contro 62%; OR 0,63 (0,32-1,23); fibrosi OR 0,36",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38329746",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "HBOT, prevenzione dell'osteoradionecrosi della mandibola",
+     "stato": "misurato",
+     "valore": "6,4% contro 5,7% (OR 1,13)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "30851351",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Ozono su MDA-MB-231 in vitro",
+     "stato": "misurato",
+     "valore": "5-20 µg/mL, dose-dipendente",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35936665",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Sopravvivenza con ozono, ossigeno e sham nel coniglio VX2",
+     "stato": "misurato",
+     "valore": "7/14, 3/13, 1/14",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "18224691",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "pO2 nelle metastasi ossee umane",
+     "stato": "assente",
+     "valore": "fonte non reperita",
+     "fonte": null
+    },
+    {
+     "nome": "Trial di ozono con endpoint tumorale nel seno o nell'osso",
+     "stato": "assente",
+     "valore": "nessuno trovato nel registro dal sotto-agente",
+     "fonte": null
+    },
+    {
+     "nome": "Trial di ossigeno iperbarico con endpoint tumorale nel seno",
+     "stato": "in corso",
+     "valore": "fase 1/2 a braccio singolo, 161 previsti, senza risultati",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT06811870",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "RCT di ossigeno iperbarico con recidiva o controllo locale come endpoint",
+     "stato": "misurato",
+     "valore": "nel testa-collo: controllo locoregionale OR 0,71 (32 RCT); nessun RCT trovato nel seno",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21511351",
+      "verificata": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "cancro_parassita",
+   "name": "Il cancro come parassita: agenti infettivi, tumori trasmissibili e antiparassitari (la tesi 'va trattato come un parassita' è supportata solo in senso ristretto)",
+   "note": "Bozza v0. Affermazione di partenza: la letteratura dice che alcuni tumori possono essere causati da virus o parassiti, e sta avanzando la teoria che il cancro sia un parassita e vada trattato come tale per essere debellato. Verifica: sono tre affermazioni diverse con evidenza molto diversa. (1) Agenti infettivi che causano tumori: dimostrato, con interventi di prevenzione su endpoint tumorale per HPV, HBV e H. pylori (quasi-sperimentali o con effetto modesto), mentre per gli elminti (opistorchi, schistosomi) l'evidenza è epidemiologica e non è stato trovato un intervento con endpoint tumorale. La quota di tumori attribuibile a infezioni è una minoranza (circa 2,2 milioni di casi nel 2018 secondo PMID 31862245; 16,1% nel 2008 secondo PMID 22575588, non riletto). (2) Tumori trasmissibili tra individui: esistono in animali (cane, diavolo della Tasmania, bivalvi) dove la cellula tumorale è letteralmente l'agente; nell'uomo non è stato trovato un equivalente naturale (una review letta da un agente parla di rari casi sparsi di trasmissione persona-persona), restano il tumore trasmesso da donatore in trapianto e la trasmissione materno-fetale; il caso di tumore di origine di tenia (Hymenolepis nana) è un singolo paziente con HIV (NEJM 2015, non 2022 come scritto in una bozza di partenza), senza repliche trovate. (3) 'Il cancro è un parassita': per i tumori umani non trasmissibili è un'analogia o un'ipotesi (evoluzione somatica, cheating, atavismo) senza test sperimentali; un confronto su 112 specie di mammiferi in zoo non ha trovato che la ricchezza di parassiti aumenti il rischio di cancro. 'Trattare come un parassita' con antielmintici: evidenza preclinica; nei pochi studi clinici trovati, un fase 2a con mebendazolo in tumori gastrointestinali refrattari (11 pazienti, 10 trattati) ha avuto progressione rapida in tutti i 10 trattati (PMID 33903692) (probabilmente lo stesso studio del fase 1/2 registrato NCT03628079, terminato per 'lack of effect'; identità non verificata); nessun RCT di efficacia letto. Convenzione: 'verificata' vuol dire riletta da me o confrontata con l'abstract nel giro 2 da un sotto-agente; le altre fonti sono lette solo da agenti (verificata false). Verifica: 59 PMID e 4 record NCT segnati verificati (20 PMID e 4 NCT riletti da me; gli altri PMID confrontati con l'abstract nel giro 2); giro 3 su affermazioni negative e registro fatto (7 record NCT riletti da un agente; nella scheda compaiono come fonti solo quelli citati). Le fonti segnate non verificate sono lette solo da agenti. Opus ha firmato con riserve: bloccanti chiuse, alcune non bloccanti applicate; restano non applicati un marcatore per-fonte che distingua rilettura del revisore da giro 2, la ricerca delle critiche a Tomasetti-Vogelstein e una fonte per la descrizione della sorveglianza immunitaria normale. Le affermazioni negative (nessun caso documentato di tumore umano contagioso per via naturale trovato, nessun RCT di efficacia trovato) valgono solo per le ricerche fatte, che hanno letto in genere i primi 10 risultati per query. Le dosi citate sono dosi di studio, non indicazioni, e i disegni proposti sono ipotesi di ricerca. Nessuna informazione qui è una raccomandazione terapeutica né di dosi; fenbendazolo e ivermectina circolano come 'cure' a dosi non studiate e la scheda li tratta solo come dati di letteratura.",
+   "normale": [
+    {
+     "testo": "Verdetto sulla premessa: 'alcuni tumori sono causati da virus o parassiti' è dimostrato (IARC); 'il cancro è un parassita' è supportato in senso letterale solo per i tumori trasmissibili degli animali; per i tumori umani non trasmissibili è un'analogia senza test; 'va trattato come un parassita per essere debellato' non è supportato da dati clinici (vedi tentativi e finestra).",
+     "livello": "ipotesi",
+     "fonte": null,
+     "prova": "verdetto mio dopo lettura delle fonti sotto",
+     "inferenza": true
+    },
+    {
+     "testo": "Stato normale: l'ospite controlla infezioni croniche e cellule trasformate con sorveglianza immunitaria e controllo tissutale; fonte dedicata per questo dettaglio meccanistico non reperita in questa scheda.",
+     "livello": "ipotesi",
+     "fonte": null,
+     "prova": "fonte non reperita",
+     "inferenza": true
+    },
+    {
+     "testo": "Quota infettiva: nel 2018 circa 2,2 milioni di casi di cancro attribuibili a infezioni (H. pylori 810.000, HPV 690.000, HBV 360.000, HCV 160.000); il denominatore (circa 18 milioni di casi GLOBOCAN) e la percentuale non sono nell'abstract e non sono stati riletti. Nel 2008 la frazione attribuibile era 16,1% su 12,7 milioni di casi (22,9% nei paesi meno sviluppati, 7,4% nei più sviluppati), da PMID 22575588 letto da un agente.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "31862245",
+      "verificata": true
+     },
+     "prova": "stima di modello su GLOBOCAN 2018",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "22575588",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Quindi la maggior parte dei tumori non ha un agente infettivo noto (circa 84% se la frazione 2008 è valida): conclusione derivata dal numero, non da una frase esplicita degli autori.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "22575588",
+      "verificata": true
+     },
+     "prova": "calcolo mio: 100% - 16,1%",
+     "inferenza": true
+    },
+    {
+     "testo": "Tumori trasmissibili tra individui in animali: il tumore venereo trasmissibile del cane (CTVT) persiste come 'allotrapianto parassita', il tumore facciale del diavolo della Tasmania ha causato un calo di popolazione superiore al 60%, e neoplasie trasmissibili sono documentate nei bivalvi (in esperimenti su cellule, il 50% sopravvive oltre 12 giorni in acqua di mare a 10 °C) e nel criceto siriano secondo una review letta da un agente.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "23981098",
+      "verificata": true
+     },
+     "prova": "revisioni e studi ambientali",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "18715674",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "35335607",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34093847",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Nell'uomo il caso di Hymenolepis nana è un solo paziente con HIV: cellule indifferenziate invasive in linfonodo e polmone, DNA di H. nana, varianti genomiche compatibili con mutazioni tumorali; la proposta degli autori è un meccanismo che lega infezione e cancro. Non sono state trovate repliche indipendenti. Data corretta: 2015.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "26535513",
+      "verificata": true
+     },
+     "prova": "caso singolo, abstract riletto da me"
+    },
+    {
+     "testo": "Trasmissione umana oltre il caso della tenia: tumore trasmesso dal donatore in trapianto (73 casi in trapianti ortotopici, mortalità 75%, sopravvivenza mediana 7 mesi) e casi transplacentari; non è un tumore contagioso naturale ma una cellula del donatore inoculata nell'ospite immunosoppresso.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35185366",
+      "verificata": true
+     },
+     "prova": "revisione sistematica, qualità variabile",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32535833",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "catena": [
+    {
+     "testo": "HPV: E6 e E7 inattivano p53 e pRb; l'integrazione del genoma è descritta come evento precoce; una review più recente (PMID 39378679) dichiara che p53 e pRb non spiegano da sole l'intera oncogenesi.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "31319555",
+      "verificata": true
+     },
+     "prova": "review meccanicistica",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39378679",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "HPV, intervento: nella coorte svedese di 1.672.983 donne il rapporto di incidenza del cancro cervicale invasivo era 0,37 (IC 95% 0,21-0,57) nelle vaccinate contro le non vaccinate, 0,12 (0,00-0,34) se vaccinate prima dei 17 anni; in Inghilterra la riduzione era 34%, 62% e 87% secondo l'età di offerta (16-18, 14-16, 12-13 anni). Disegno osservazionale su registri, non randomizzato sull'endpoint cancro.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32997908",
+      "verificata": true
+     },
+     "prova": "quasi-sperimentale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34741816",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "HBV: l'integrazione virale compare nel genoma di circa il 90% degli HCC correlati (percentuale dichiarata da una review, non ricontrollata su studi primari), con hotspot come TERT; la vaccinazione universale a Taiwan ha ridotto l'incidenza di HCC nei bambini di 6-9 anni da 0,52 a 0,13 per 100.000 tra coorti nate nel 1974-84 e nel 1984-86.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "9197213",
+      "verificata": true
+     },
+     "prova": "confronto fra coorti di nascita, senza controllo concorrente; trend secolari e antivirali (dal 2003) sono confondenti per le analisi successive",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36690297",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "H. pylori: la meta-analisi di RCT mostra RR 0,54 (0,40-0,72) per il cancro gastrico in adulti sani dopo eradicazione, NNT 72, effetto mostrato in Asia orientale; il trial a cluster di Linqu (180.284 partecipanti) ha dato HR 0,86 (0,74-0,99) in ITT, HR 0,81 (0,69-0,96) per eradicazione riuscita (analisi non randomizzata). Effetto reale ma modesto e variabile.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32205420",
+      "verificata": true
+     },
+     "prova": "meta-analisi RCT",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39079993",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Schistosoma haematobium e cancro della vescica (circa 70% a cellule squamose nelle serie da schistosomiasi, review) e Opisthorchis/Clonorchis e colangiocarcinoma (IARC gruppo 1; meccanismi proposti: danno meccanico, infiammazione e stress ossidativo, proteine secrete mitogene, nitrosamine come cofattore; modello criceto): associazione forte; non è stato trovato un trial di intervento con endpoint tumorale (una review storica, PMID 31965953, afferma che dopo praziquantel e distribuzione di massa l'incidenza del carcinoma squamoso associato è diminuita: dato ecologico, non primario); i metaboliti oxisterolo-simili e la granulina non sono verificati.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "18815920",
+      "verificata": true
+     },
+     "prova": "epidemiologia e animale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "28105582",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "23772655",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "20085587",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "31965953",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "MCPyV nel carcinoma di Merkel: small T e imitazione del large T riprogrammano cellule murine SOX9+ in senso neuroendocrino solo in una parte delle cellule; il ciclo completo di trasformazione nell'uomo non è dimostrato. HTLV-1 (dato clinico): il 3-5% degli infetti sviluppa leucemia a cellule T dopo decenni; Tax e HBZ sono i due oncogeni.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37257637",
+      "verificata": true
+     },
+     "prova": "ex vivo e modello murino",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33200368",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Plasmodium e linfoma di Burkitt endemico: associazione geografica forte; EBV in oltre il 90% dei casi endemici; il parassita è un cofattore e i dettagli molecolari sono 'non risolti' secondo la review.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32133709",
+      "verificata": true
+     },
+     "prova": "epidemiologico, meccanismo non dimostrato"
+    },
+    {
+     "testo": "CTVT e DFTD eludono l'immunità con perdita di MHC e citochine immunosoppressive; nel sarcoma venereo canino trapiantato le cellule progressive non esprimevano MHC e il 30-40% delle regressive sì; contraddizione: in 22 cani con CTVT naturale MHC I e II erano più espressi nella fase di regressione senza prova immunologica della regressione.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "2949770",
+      "verificata": true
+     },
+     "prova": "studi animali e veterinari; livello 'clinico veterinario' per la serie di cani",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25187312",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "35240476",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "La tesi 'il cancro è un parassita' per i tumori non trasmissibili: ipotesi di ritorno a forme primitive (Medical Hypotheses), cornice eco-evo-devo del cancro al seno e analogia con la cachessia come difesa dell'ospite sono modelli concettuali senza test clinici; un'analisi comparativa su 112 specie di mammiferi in zoo non ha trovato forte evidenza che la ricchezza di parassiti aumenti il rischio di cancro.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "15919162",
+      "verificata": true
+     },
+     "prova": "concettuale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38338903",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "37745791",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "ridondanze": {
+    "studiate": true,
+    "voci": [
+     {
+      "testo": "Teoria della mutazione somatica e correlazione tra rischio vita-intera del tumore e numero di divisioni delle cellule staminali (r=0,81); gli autori attribuiscono circa un terzo della variazione tra tessuti a fattori ambientali o ereditari, quindi non è una spiegazione 'senza agenti esterni'; le critiche pubblicate a questo lavoro non sono state cercate.",
+      "livello": "clinico",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "25554788",
+       "verificata": true
+      },
+      "prova": "correlazionale"
+     },
+     {
+      "testo": "Teoria del campo tissutale (TOFT): la proliferazione come stato di default e la carcinogenesi come patologia tissutale; ipotesi teorica senza dati sperimentali nell'abstract. Atavismo: progressione come sequenza di riversioni a uno stato quasi unicellulare, con predizioni genomiche testabili. Cheating nella multicellularità: il frame più vicino a 'clone interno' senza parassita.",
+      "livello": "ipotesi",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "21503935",
+       "verificata": true
+      },
+      "prova": "teorica",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "33984158",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "26056363",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Infiammazione cronica del microambiente: contribuisce a proliferazione e sopravvivenza ed è proposta come settimo 'hallmark'; non spiega da sola i tumori non infettivi.",
+      "livello": "ipotesi",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "19468060",
+       "verificata": true
+      },
+      "prova": "review di meccanismi"
+     },
+     {
+      "testo": "Microbioma intratumorale, dato contraddittorio: 1.526 tumori di 7 tipi con composizioni batteriche tipo-specifiche, in gran parte intracellulari (Science 2020); il lavoro di Poore su 18.116 campioni TCGA è marcato come pubblicazione ritrattata nei metadati; una rianalisi (mBio 2023) sostiene che la maggior parte dei microbi riportati non era presente nei campioni. Le risposte dei gruppi originali non sono state cercate.",
+      "livello": "ex_vivo",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "32467386",
+       "verificata": true
+      },
+      "prova": "osservazionale, rischio di contaminazione per bassa biomassa",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "32214244",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "37811944",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Il micobioma nel pancreas: funghi circa 3.000 volte più abbondanti nel tumore e Malassezia, non Candida, accelera l'oncogenesi nel topo; il modello 'cancro = Candida' non è sostenuto, e uno studio osservazionale su 44 pazienti con carcinoma orale (75% positivi per Candida; il trattamento non ha cambiato la prevalenza) non testa la causalità e non è una prova né a favore né contro.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "31578522",
+       "verificata": true
+      },
+      "prova": "modello murino con osservazione umana",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "33608227",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Contro-dati sul modello oncogeno dei parassiti: nel topo l'infezione da Hymenolepis nana riduce i tumori cutanei indotti da DMBA, in direzione opposta all'ipotesi oncogena (letto da un agente); forme aberranti di H. nana senza tumore sono descritte in immunosoppressi.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "31255915",
+       "verificata": false
+      },
+      "prova": "modello murino",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "12792874",
+        "verificata": false
+       }
+      ]
+     }
+    ]
+   },
+   "tentativi": [
+    {
+     "composto": "Vaccino HPV quadrivalente (Svezia)",
+     "bersaglio": "HPV 6/11/16/18",
+     "fase": "coorte nazionale, 1.672.983 donne",
+     "esito": "IRR 0,37 (0,21-0,57); 0,12 se prima dei 17 anni",
+     "ragione": "19 contro 538 casi; non randomizzato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32997908",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Vaccino HPV bivalente (Inghilterra)",
+     "bersaglio": "HPV 16/18",
+     "fase": "registro, modello età-periodo-coorte",
+     "esito": "riduzione del cancro cervicale 34%, 62%, 87% secondo l'età",
+     "ragione": "dati di coorte non randomizzati",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "34741816",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Vaccinazione universale HBV (Taiwan)",
+     "bersaglio": "HBV",
+     "fase": "coorti di nascita",
+     "esito": "HCC in bambini 6-9 anni da 0,52 a 0,13 per 100.000",
+     "ragione": "senza controllo concorrente; confondimento con trend e antivirali",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "9197213",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Eradicazione di H. pylori",
+     "bersaglio": "H. pylori",
+     "fase": "RCT e trial a cluster",
+     "esito": "RR 0,54 (meta-analisi); HR 0,86 ITT a Linqu",
+     "ragione": "effetto modesto, eterogeneo, soprattutto in Asia orientale; un trial pragmatico a Taiwan non ha mostrato differenza significativa secondo l'agente (non riletto)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32205420",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39079993",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Valganciclovir per HHV-8 nel sarcoma di Kaposi disseminato con IRIS",
+     "bersaglio": "KSHV",
+     "fase": "RCT aperto, 40 pazienti",
+     "esito": "mortalità totale 3/20 contro 3/20; mortalità attribuibile a IRIS-KS 0/20 contro 3/20 (p=0,09)",
+     "ragione": "non è prevenzione ma trattamento di tumore esistente; sottodimensionato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37195970",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Valganciclovir con gemcitabina e acido valproico (induzione del ciclo litico di EBV) nel carcinoma nasofaringeo refrattario",
+     "bersaglio": "EBV intratumorale",
+     "fase": "fase I/II non randomizzata, 8 pazienti",
+     "esito": "risposta parziale 2 su 8 (25%), stabilità 3 su 8 (37,5%), sopravvivenza mediana 9 mesi (IC 95% 7-17)",
+     "ragione": "combinazione, senza controllo; è un antivirale con endpoint tumorale, ma non randomizzato; un RCT di fase 3 registrato (NCT03656965, aciclovir con radio-chemioterapia, 50 previsti, UNKNOWN) ha come endpoint primario l'eliminazione del DNA EBV, un surrogato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "25920375",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03656965",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "composto": "Mebendazolo con temozolomide, gliomi di alto grado di nuova diagnosi",
+     "bersaglio": "tubulina; altri",
+     "fase": "fase 1, 24 pazienti, NCT01729260 (completato, senza risultati nel registro)",
+     "esito": "mediana di sopravvivenza globale 21 mesi; PFS 13,1 contro 9,2 mesi in chi prendeva il farmaco più o meno di 1 mese; 4 pazienti con transaminasi di grado 3 a 200 mg/kg/die",
+     "ragione": "non randomizzato; il confronto sulla durata del farmaco è esposto a distorsione (chi vive più a lungo assume il farmaco più a lungo); livelli plasmatici variabili",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT01729260",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Mebendazolo in tumori gastrointestinali refrattari",
+     "bersaglio": "tubulina; altri",
+     "fase": "fase 2a, 11 pazienti (10 trattati)",
+     "esito": "progressione in tutti; 4 con criteri di iperprogressione; solo 5 con concentrazione sierica bersaglio",
+     "ragione": "nessun effetto grave; NCT03628079 (11 arruolati, terminato per 'lack of effect', endpoint primari di sicurezza e non di efficacia) è probabilmente lo stesso studio, ma il PMID non cita l'NCT nell'abstract: identità non verificata",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33903692",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03628079",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Mebendazolo adiuvante nel colon",
+     "bersaglio": "tubulina; altri",
+     "fase": "fase 3, NCT03925662, 40 previsti, in reclutamento, randomizzato",
+     "esito": "nessun risultato",
+     "ragione": "il registro indica assegnazione randomizzata (FOLFOX e bevacizumab con o senza mebendazolo) ma l'ultimo aggiornamento risale al 2019-04-24 con stato RECRUITING",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03925662",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Niclosamide nel carcinoma colorettale metastatico (NIKOLO)",
+     "bersaglio": "Wnt, S100A4",
+     "fase": "fase 2, NCT02519582, stato UNKNOWN, 37 previsti",
+     "esito": "esito non reperito",
+     "ragione": "stato del registro non aggiornato; nessun articolo sui risultati trovato",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT02519582",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29544454",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Artesunato endovenoso, tumori solidi avanzati",
+     "bersaglio": "ROS, apoptosi; altri",
+     "fase": "fase 1, NCT02353026, 19 pazienti",
+     "esito": "dose massima tollerata 18 mg/kg; nessuna risposta; 4 stabilità di malattia",
+     "ragione": "tossicità dose-limitanti (neutropenia febbrile, ipersensibilità, funzione epatica)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29392450",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Fenbendazolo (con o senza ivermectina) assunti autonomamente",
+     "bersaglio": "tubulina; altri",
+     "fase": "due casi singoli riletti (una serie di 3 pazienti è citata da un agente, non riletta)",
+     "esito": "epatotossicità grave in casi singoli; nessuna regressione documentata nei due record riletti",
+     "ragione": "nessun trial; efficacia non verificabile",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42299164",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41608149",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Praziquantel e controllo di opistorchiasi (rischio di colangiocarcinoma)",
+     "bersaglio": "trematodi epatici",
+     "fase": "meta-analisi di studi osservazionali (3 studi, 637 pazienti; OR da 2 studi, 237 pazienti)",
+     "esito": "OR 1,8 (0,81-4,16) per trattamenti ripetuti e colangiocarcinoma, inconcludente; una meta-analisi di 18 studi sui fattori di rischio associa il trattamento con praziquantel a un rischio maggiore (osservazionale)",
+     "ragione": "nessun trial con endpoint colangiocarcinoma trovato; l'associazione può riflettere confondimento da indicazione (inferenza mia: chi si reinfetta e si cura più volte è più esposto); reinfezione di 63,7/100 anni-persona in una coorte (PMID 42406772, letta da un agente)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "24377641",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29769113",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "42406772",
+       "verificata": false
+      }
+     ]
+    }
+   ],
+   "finestra": [
+    {
+     "testo": "Mebendazolo: biodisponibilità orale bassa; con dose individualizzata fino a 4 g/die e obiettivo di 300 ng/ml solo 5 pazienti su 10 trattati hanno raggiunto la concentrazione bersaglio; in topi con glioma il polimorfo C ha rapporto cervello/plasma AUC 0,82 e i polimorfi B e C hanno raggiunto concentrazioni cerebrali fino a 29 volte l'IC50 su GL261 (dato murino). Non esiste in questa scheda un confronto umano tra concentrazione intratumorale e IC50. Le dosi citate in questa scheda sono dosi di studio, non indicazioni.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33903692",
+      "verificata": true
+     },
+     "prova": "fase 2a; PK umana intratumorale non reperita",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25862759",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33506200",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Tossicità: transaminasi di grado 3 in 4 pazienti con mebendazolo a 200 mg/kg/die, reversibili; epatotossicità grave in un caso con fenbendazolo e ivermectina (ALT 1764 U/L, un uomo di 65 anni) e in un caso con solo fenbendazolo; nel topo il fenbendazolo aumenta il danno epatico da paracetamolo; nessun segno di tossicità del sistema nervoso centrale fino a 10 volte la dose massima approvata di ivermectina in 68 soggetti sani (sicurezza in volontari sani, non esposizione oncologica prolungata); una review non trova RCT oncologici di larga scala.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     },
+     "prova": "casi e fase 1",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42299164",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "41608149",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "22048645",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "12362927",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "40715995",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Niclosamide: bassa biodisponibilità orale; formulazione riformulata con abiraterone in 9 pazienti ha raggiunto livelli sopra una soglia citata di 0,2 µM senza tossicità dose-limitante; efficacia non dimostrata (nello stesso abstract, risposte del PSA in 5 pazienti su 8 valutabili secondo l'agente, in carcinoma prostatico resistente alla castrazione).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33737681",
+      "verificata": true
+     },
+     "prova": "fase 1b, piccolo"
+    },
+    {
+     "testo": "Selettività: non sono stati trovati dati comparabili di selettività tumore/cellule sane; per l'ivermectina l'IC50 era 4,81 µM in HCT-116 contro 8,67 µM in fibroblasti normali (circa 1,8 volte, calcolo mio). Per il mebendazolo sono descritti depolimerizzazione della tubulina e inibizione di Hedgehog (PMID 25376612, studio sul mebendazolo e non sull'ivermectina); non è dimostrato che coincidano con i meccanismi che agiscono sul parassita.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "40425329",
+      "verificata": true
+     },
+     "prova": "selettività bassa in un solo studio",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25376612",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Finestra di prevenzione per HPV: la riduzione del rischio dipende dall'età di vaccinazione (34%, 62%, 87% per cancro; 39%, 75%, 97% per CIN3 a 16-18, 14-16, 12-13 anni); la latenza dall'infezione al cancro e la reversibilità dopo l'eradicazione non sono state riportate da fonti rilette.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "34741816",
+      "verificata": true
+     },
+     "prova": "registro"
+    },
+    {
+     "testo": "Sicurezza e finestra degli antiparassitari come antitumorali: nessun RCT oncologico, nessun dato di selettività quantificato, nessuna finestra terapeutica stimabile dalle fonti lette; il bisogno di un prodotto in forma di profarmaco o in combinazione è dichiarato dagli autori del fase 2a.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33903692",
+      "verificata": true
+     },
+     "prova": "sintesi mia",
+     "inferenza": true
+    }
+   ],
+   "buchi": [
+    {
+     "domanda": "I tumori umani non trasmissibili portano un genoma distinguibile da quello dell'ospite, oppure esistono tumori umani contagiosi per via naturale? (Domanda corretta: 'genoma distinguibile' e 'trasmissione' non sono alternative, perché la trasmissione si accerta proprio confrontando il genotipo tumore-ospite-donatore; la riformulazione è: un tumore umano in un ricevente porta il genoma del donatore, per quali istotipi, con quale frequenza e con quale test.)",
+     "verifica": "Parzialmente fatto. Il confronto STR o SNP si usa già per accertare tumori derivati da donatore (esempio: linfoproliferazione cutanea di origine donatrice dopo trapianto con microsatelliti e FISH X/Y, PMID non riletto) e le serie di registro (Buell 2001 su 22 riceventi cardiotoraciche, Buell 2004 con circa 250 casi) non sono state rilette da me. Nessun caso documentato di tumore umano contagioso per via naturale orizzontale è stato trovato con queste ricerche; una review (PMID 21212437, letta da un agente) parla di rari casi sparsi di trasmissione persona-persona; trasmissione fra gemelli e per trasfusione non trovate (ricerche non esaustive: l'affermazione negativa è non verificata). Il caso H. nana non è un tumore umano trasmesso ma un tumore di origine parassitaria nell'ospite.",
+     "disegno": "Studio di genotipizzazione STR (pannello di almeno 20 loci) o SNP su tumore, ricevente e donatore in tutti i casi segnalati dopo trapianto o gravidanza, con registro prospettico. Soglia proposta: concordanza completa con il donatore e discordanza con il ricevente a tutti i loci. La probabilità di corrispondenza casuale va calcolata con le frequenze alleliche (calcolo mio da fare). Secondo braccio, necessario per la domanda sul contagio orizzontale: genotipizzazione sistematica STR o SNP di tumori con presentazione o istotipo anomalo o in cluster di contatti stretti in persone immunocompetenti, confrontata con il genotipo dei contatti.",
+     "falsificazione": "Nel primo braccio (trapianto e gravidanza) il disegno misura la trasmissione da donatore o madre, non il contagio orizzontale. Per il contagio orizzontale: un tumore umano il cui genotipo corrisponde a un individuo senza contatto biologico con il ricevente nel secondo braccio falsifica l'affermazione 'nessun tumore umano è contagioso per via naturale'; l'assenza di tali casi dopo ricerche mirate non lo prova.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35185366",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "32535833",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26535513",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "21212437",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "domanda": "Gli agenti oncogeni causano tumori in modo dimostrato da interventi e non solo da associazioni? (Domanda corretta in due punti: 'parassiti' mescola elminti, virus e batteri, che hanno evidenza diversa; 'dimostrato da interventi' richiede un endpoint tumorale e non un surrogato come infezione, fibrosi o DNA virale.)",
+     "verifica": "Già fatto per HPV, HBV e H. pylori, con limiti: HPV da coorti di registro (PMID 32997908 e 34741816), HBV da confronto fra coorti (PMID 9197213, con confondimento da antivirali dal 2003 secondo un'analisi letta solo da un agente), H. pylori da RCT con effetto modesto (PMID 32205420 e 39079993); un trial pragmatico a Taiwan avrebbe mostrato nessuna differenza significativa (letto da un agente, PMID non riletto). Per EBV nessun antivirale in prevenzione con endpoint tumorale; esiste una fase I/II non randomizzata su 8 pazienti con carcinoma nasofaringeo (PMID 25920375: risposta parziale 2/8) e un RCT registrato (NCT03656965) con surrogato (DNA EBV). Parzialmente fatto per KSHV (RCT su tumore esistente, PMID 37195970, non su prevenzione). Per gli elminti oncogeni nessun intervento con endpoint tumorale trovato; una meta-analisi di 3 studi (637 pazienti; OR da 2 studi, 237 pazienti) su praziquantel e colangiocarcinoma era inconcludente (OR 1,8; IC 95% 0,81-4,16), e una meta-analisi di 18 studi sui fattori di rischio associa il trattamento con praziquantel a un rischio maggiore (PMID 29769113, osservazionale e con possibile confondimento). Per la schistosomiasi esiste solo l'affermazione, in una review storica, di una riduzione del carcinoma squamoso dopo la distribuzione di massa di praziquantel (PMID 31965953).",
+     "disegno": "Per gli elminti: trial a cluster in villaggi endemici con praziquantel periodico contro controllo, endpoint colangiocarcinoma a 5 anni. Calcolo mio con ipotesi non sourced: incidenza cumulativa a 5 anni 1% nel controllo, HR 0,5, alfa 0,05 bilaterale, potenza 80%: circa 65 eventi con la formula di Schoenfeld; con incidenza media 0,75% circa 8.700 persone (circa 4.350 per braccio) senza perdite. L'incidenza reale va sostituita. La formula di Schoenfeld è per randomizzazione individuale: per un disegno a cluster di villaggi la numerosità va moltiplicata per il design effect 1+(m-1)·ICC, qui non calcolato (assunzione aperta). Il danno va monitorato come esito, perché i soli dati umani disponibili (OR 1,8 non significativo e una meta-analisi osservazionale di 18 studi) puntano nella direzione opposta all'HR atteso; un braccio senza trattamento periodico pone un problema etico dove la distribuzione di massa è raccomandata dalle autorità sanitarie internazionali.",
+     "falsificazione": "L'effetto atteso (HR 0,5) è respinto se il limite inferiore dell'IC 95% supera 0,5; un IC 95% che include 1 senza escludere 0,5 è non conclusivo e non falsifica; un HR sopra 1 con IC che esclude 1 indica danno. Se la reinfezione annuale resta ai livelli osservati il beneficio atteso si annulla, quindi l'infezione va misurata come endpoint intermedio.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32997908",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34741816",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "9197213",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "32205420",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "39079993",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "37195970",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "24377641",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "29769113",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "25920375",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "31965953",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "domanda": "Gli antielmintici riposizionati raggiungono nei tumori umani concentrazioni pari alle IC50 efficaci in vitro, e agiscono sullo stesso bersaglio del parassita? (Domanda corretta: unisce due ipotesi distinte, concentrazione contro IC50 e identità del bersaglio, e confronta unità non omogenee: plasma, tessuto, IC50 a 72 ore, dosi in vivo.)",
+     "verifica": "Parzialmente fatto. Mebendazolo in glioma: IC50 circa 0,1-0,3 µM e attività correlata a una ridotta polimerizzazione della tubulina (PMID 21764822: correlazione, non legame misurato), dose-escalation umana con soli livelli plasmatici di valle variabili e nessun dato intratumorale nell'abstract (PMID 33506200, riletto da me); topo: concentrazione cerebrale 29 volte l'IC50 su GL261 (PMID 25862759). Una revisione sistematica del 2026 (22 studi, 5 clinici, PMID 42120351) concluderebbe efficacia 'modesta, inconsistente, non conclusiva' (letta da un agente). Test con tubulina mutante che annullano l'effetto in cellule tumorali: non trovato con più formulazioni di query (ricerca non esaustiva); un test con tubulina mutante in lievito umanizzato e cellule endoteliali esiste (PMID 34849907, non riletto da me). Per l'ivermectina il bersaglio parassitario (canali del cloro attivati dal glutammato) non è presente nei mammiferi, ma questo non è stato verificato su PubMed qui.",
+     "disegno": "Biopsie intraoperatorie appaiate in circa 20 pazienti (n proposto, non calcolato) con concentrazione libera intratumorale confrontata con la IC50 mediana delle linee derivate dal paziente a 72 ore; test di rescue con tubulina mutante in almeno 3 esperimenti indipendenti. Soglie proposte: concentrazione libera almeno pari alla IC50; spostamento della IC50 di almeno 3 volte nel mutante.",
+     "falsificazione": "Concentrazione libera intratumorale inferiore alla IC50 in almeno il 50% dei casi respinge l'ipotesi di concentrazione efficace; se il mutante conserva l'effetto (IC50 entro 1,5 volte) l'ipotesi del bersaglio parassitario è respinta. Spostamenti dell'IC50 del mutante tra 1,5 e 3 volte sono non conclusivi.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33903692",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33506200",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "25862759",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "21764822",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "42120351",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34849907",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "domanda": "Il tumore evolve come un parassita, con un compromesso (trade-off) fra virulenza e trasmissibilità? (Domanda corretta per i tumori non trasmissibili: la 'trasmissibilità' non ha un significato diretto dentro l'ospite; riformulazione: nei tumori umani esiste un trade-off misurato fra proliferazione e invasività da un lato, e disseminazione e sopravvivenza dell'ospite dall'altro.)",
+     "verifica": "Parzialmente fatto per i tumori trasmissibili degli animali: nel diavolo della Tasmania selezione genomica rapida e parallela su geni immunitari e risposta poligenica dell'ospite (letti da un agente), senza test diretto del trade-off; nel CTVT origine stimata di circa 11.000 anni da un singolo individuo (da una revisione, non riletta). Non trovato nei tumori umani: un'analogia proposta senza test e un modello teorico per HPV, non per tumori. Hamede 2013 sul declino di virulenza non è stato letto.",
+     "disegno": "Correlazione tra tasso di crescita e disseminazione in almeno 29 linee o modelli murini; calcolo mio con r=0,5, alfa 0,05 bilaterale, potenza 80%, trasformazione di Fisher: 29 unità. Soglia proposta per un trade-off: correlazione negativa.",
+     "falsificazione": "Una correlazione non significativa o positiva (virulenza e disseminazione crescono insieme) respinge il trade-off.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27575253",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "34034517",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "39340219",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "37492149",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "36259378",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "29805696",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "domanda": "Esiste un trial randomizzato che confronti una strategia antiparassitaria o ecologica, aggiunta allo standard di cura, con lo standard da solo in un tumore umano? (Domanda corretta: il confronto di interesse è standard più antiparassitario contro standard, con endpoint di sopravvivenza libera da progressione o globale.)",
+     "verifica": "Non trovato un RCT concluso con questo disegno. Il registro contiene studi con mebendazolo (fase 1 completato in glioma, fase 1/2 terminato in tumori gastrointestinali per 'lack of effect', fase 3 colon in reclutamento con record fermo), niclosamide (fase 2 NCT02519582 con stato UNKNOWN; fase 1 NCT02687009 terminato per scarso arruolamento con 1 partecipante, letto da un agente) e artesunato (fase 1 completato con 19 pazienti, due fase 2 con stato UNKNOWN; un altro studio nel carcinoma epatico risulta terminato per reclutamento lento secondo un agente, non riletto). La terapia adattativa di Gatenby è in un'altra scheda e non è una strategia antiparassitaria.",
+     "disegno": "RCT di fase 3 con standard più antiparassitario contro standard; calcolo mio con HR PFS 0,75, alfa 0,05 bilaterale, potenza 80%: 4(z_alfa+z_beta)^2/(ln HR)^2 = circa 380 eventi; con 80% di eventi attesi circa 475 pazienti randomizzati 1:1. Prima va risolto il problema di farmacocinetica della domanda 3.",
+     "falsificazione": "Un RCT con IC 95% dell'HR che esclude 0,75 e HR di almeno 1 respinge l'effetto proposto; un trial terminato per 'lack of effect' va letto nei dettagli prima di considerarlo un test negativo.",
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03628079",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT03925662",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT01729260",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02519582",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "29392450",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02687009",
+       "verificata": false
+      }
+     ]
+    }
+   ],
+   "parametri": [
+    {
+     "nome": "Casi di cancro attribuibili a infezioni, 2018",
+     "stato": "misurato",
+     "valore": "circa 2,2 milioni; ASIR 25,0 per 100.000 (stima di modello, non conteggio osservato)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "31862245",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Rapporto di incidenza del cancro cervicale, vaccinate contro non vaccinate (Svezia)",
+     "stato": "misurato",
+     "valore": "0,37 (0,21-0,57); 0,12 (0,00-0,34) se prima dei 17 anni",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32997908",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "RR del cancro gastrico dopo eradicazione di H. pylori (meta-analisi RCT)",
+     "stato": "misurato",
+     "valore": "0,54 (0,40-0,72); NNT 72",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32205420",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "HR del cancro gastrico nel trial a cluster di Linqu",
+     "stato": "misurato",
+     "valore": "0,86 (0,74-0,99) in ITT",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39079993",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Pazienti con concentrazione di mebendazolo al bersaglio",
+     "stato": "misurato",
+     "valore": "5 su 10 trattati",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33903692",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Pazienti con progressione nel fase 2a di mebendazolo",
+     "stato": "misurato",
+     "valore": "tutti i 10 trattati; 4 con criteri di iperprogressione",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33903692",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Mortalità dei tumori trasmessi da donatore",
+     "stato": "misurato",
+     "valore": "75%; sopravvivenza mediana 7 mesi (73 casi)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35185366",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Dose massima tollerata dell'artesunato endovenoso",
+     "stato": "misurato",
+     "valore": "18 mg/kg (fase 1, 19 pazienti)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29392450",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Concentrazione intratumorale umana di mebendazolo (biopsie appaiate)",
+     "stato": "assente",
+     "valore": "solo livelli plasmatici di valle variabili; nessun dato intratumorale trovato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Indice di selettività tumore/cellule sane degli antielmintici",
+     "stato": "assente",
+     "valore": "un solo confronto trovato (ivermectina, circa 1,8 volte, in linee cellulari)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "40425329",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "HR di sopravvivenza da RCT di un antielmintico aggiunto allo standard",
+     "stato": "assente",
+     "valore": "nessun RCT concluso trovato",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03628079",
       "verificata": true
      }
     }
