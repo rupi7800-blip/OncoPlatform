@@ -1,0 +1,20 @@
+{
+  "name": "OncoPlatform",
+  "short_name": "OncoPlatform",
+  "description": "Revisione sistematica dell'evidenza in oncologia molecolare. Solo per ricerca e discussione scientifica: nessuna indicazione terapeutica.",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5fa5",
+  "categories": ["medical", "education", "science"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

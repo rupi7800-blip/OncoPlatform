@@ -27,6 +27,8 @@ th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-alig
 .fav{background:none;border:0;cursor:pointer;color:var(--mut);font-size:1.15rem;line-height:1;padding:6px 8px;margin:-4px 0;vertical-align:middle}
 .fav[aria-pressed="true"]{color:var(--star)}
 .fav:focus-visible,#favbtn:focus-visible,.acts button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#instbtn{margin:10px 0 0 8px;font-size:.9rem;padding:8px 12px;border:1px solid var(--acc);border-radius:16px;background:var(--bg);color:var(--acc);cursor:pointer}
+#instbtn:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 #favbtn{margin-top:10px;font-size:.9rem;padding:8px 12px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--fg);cursor:pointer}
 #favpanel{padding-top:12px}
 .acts{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
