@@ -4,6 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OncoPlatform</title>
+<meta name="theme-color" content="#0b5fa5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14171a" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="OncoPlatform">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,13 +21,16 @@
   <label for="sel">Meccanismo</label>
   <select id="sel"></select>
   <button type="button" id="favbtn" aria-expanded="false" aria-controls="favpanel">★ Preferiti (<span id="favn">0</span>)</button>
+  <button type="button" id="instbtn" hidden>Installa app</button>
 </header>
 <section id="favpanel" hidden aria-live="polite"></section>
 <nav id="nav" aria-label="Sezioni"></nav>
 <main id="main"></main>
 <footer>
   <p><strong>Legenda fonti:</strong> <span class="b ok">verificata</span> controllata su PubMed o registro trial in sessione · <span class="b ko">non verificata</span> identificativo non riletto in sessione, oppure fonte non reperita. Gli identificativi non vengono mai inventati.</p>
+  <p><strong>Installazione:</strong> su Android o computer usa il pulsante "Installa app" (o il menu del browser). Su iPhone e iPad: Condividi, poi "Aggiungi a Home". Dopo la prima visita le schede si aprono anche senza connessione; i link alle fonti richiedono la rete.</p>
 </footer>
 <script src="app.js"></script>
+<script src="pwa.js"></script>
 </body>
 </html>

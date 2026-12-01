@@ -11,3 +11,7 @@ Anteprima locale: `python3 -m http.server` nella radice.
 
 Indirizzo pubblico (GitHub Pages, dopo l'attivazione in Settings → Pages, ramo `main`, cartella `/ (root)`):
 https://rupi7800-blip.github.io/OncoPlatform/
+
+## App installabile (PWA)
+
+Il sito si può installare come app (Android, computer, iPhone/iPad con "Aggiungi a Home") e, dopo la prima visita, le schede si aprono anche senza connessione. File: `manifest.webmanifest`, `sw.js` (service worker), `pwa.js` (registrazione e pulsante "Installa app"), icone `icon-*.png`, `icon-maskable-*.png`, `apple-touch-icon.png`, `favicon-32.png`. I dati delle schede (`data/mechanisms.json`) si scaricano dalla rete quando disponibile, altrimenti si usa l'ultima copia salvata. Quando cambiano `index.html`, `app.js`, `style.css` o `pwa.js`, aumentare `VERSIONE` in `sw.js` per forzare l'aggiornamento della copia salvata. I preferiti restano nel browser (`localStorage`), separati dalla cache dell'app.
