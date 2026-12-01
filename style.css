@@ -21,5 +21,15 @@ h2{font-size:1.15rem;margin:0 0 8px}
 table{border-collapse:collapse;width:100%;font-size:.85rem;min-width:640px}
 th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 .note{border-left:4px solid var(--ko);padding:6px 10px;margin:8px 0;background:var(--card)}
+:root{--star:#b36b00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--star:#f0b429}}
+:root[data-theme="dark"]{--star:#f0b429}
+.fav{background:none;border:0;cursor:pointer;color:var(--mut);font-size:1.15rem;line-height:1;padding:6px 8px;margin:-4px 0;vertical-align:middle}
+.fav[aria-pressed="true"]{color:var(--star)}
+.fav:focus-visible,#favbtn:focus-visible,.acts button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+#favbtn{margin-top:10px;font-size:.9rem;padding:8px 12px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--fg);cursor:pointer}
+#favpanel{padding-top:12px}
+.acts{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.acts button{font-size:.85rem;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--acc);cursor:pointer}
 footer{margin-top:32px;font-size:.82rem;color:var(--mut)}
 
