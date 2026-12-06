@@ -14974,6 +14974,828 @@
      }
     }
    ]
+  },
+  {
+   "id": "metabolismo_parassita_tumore",
+   "name": "Metabolismo energetico condiviso tra parassiti e cellule tumorali: la premessa è supportata solo in parte (classi di enzimi sì, bersagli e selettività no)",
+   "note": "Bozza v0. Affermazione di partenza (tre parti): (1) parassiti e cellule tumorali condividono alcune vie metaboliche; (2) alcuni farmaci interferiscono con glucosio, funzione mitocondriale e crescita tumorale in modelli sperimentali; (3) studi di laboratorio e su animali hanno esplorato se la combinazione renda le cellule tumorali più vulnerabili. Verifica: (1) è vera solo a livello di classe di enzimi o di via, non di bersaglio molecolare: per l'atovaquone il complesso III è bersaglio sia nel parassita sia nelle cellule tumorali, ma la selettività dipende da differenze strutturali; per niclosamide, mebendazolo, pirvinio, ivermectina e artesunato non è stata trovata una coincidenza verificata tra meccanismo antiparassitario e antitumorale; (2) è supportata per la funzione mitocondriale in vitro e in animale, più debolmente per il glucosio; (3) la combinazione di inibitori della glicolisi e dell'OXPHOS è efficace in modelli preclinici (2-deossiglucosio più metformina), senza tollerabilità combinata misurata né trial clinici di combinazione. Gli inibitori diretti dell'OXPHOS hanno una finestra terapeutica stretta nell'uomo (IACS-010759) e gli studi con metformina e devimistat sono stati negativi. L'unico dato clinico di riduzione dell'ipossia con atovaquone viene da uno studio non randomizzato di 30 pazienti valutabili. Nessuna indicazione terapeutica: la scheda riassume l'evidenza e non suggerisce usi o dosi. Fonti marcate verificata=true solo se riletta (PubMed o registro); le altre sono state lette solo da agenti e restano non verificate.",
+   "normale": [
+    {
+     "testo": "Verdetto sulla premessa (1): 'condividono alcune vie' è vero solo in parte. Per Plasmodium e Toxoplasma il complesso III della catena respiratoria è conservato come classe di enzimi, ma la selettività dei farmaci dipende da differenze strutturali; i tripanosomi compartimentano la glicolisi nei glicosomi, assenti nelle cellule tumorali; negli elminti la fumarato-respirazione con rodochinone è stata descritta anche in alcune cellule tumorali umane, ma da un solo gruppo e senza base molecolare chiarita. Condividere una via non equivale a condividere un bersaglio farmacologico.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "22226661",
+      "verificata": true
+     },
+     "prova": "sintesi mia; il rodochinone è assente nell'uomo secondo una review non riletta (PMID 42644359)",
+     "inferenza": true,
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42644359",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Stato normale: le cellule sane ossidative usano soprattutto la fosforilazione ossidativa (OXPHOS) per l'ATP. I tessuti molto ossidativi operano a un flusso respiratorio molto più alto di molti tumori (review del 2026 che confronta tessuti normali e tumori); fonte primaria per questo confronto non riletta.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42132094",
+      "verificata": true
+     },
+     "prova": "review"
+    },
+    {
+     "testo": "Alterazione nei tumori: la glicolisi aerobica (effetto Warburg) è diffusa, ma molte cellule tumorali conservano un'OXPHOS funzionante e in alcuni sottotipi è aumentata (leucemie, linfomi, adenocarcinoma duttale pancreatico, melanoma ad alta OXPHOS, carcinoma endometriale). In tre linee di melanoma su quattro glicolisi e OXPHOS erano entrambe elevate ma con mitocondri disfunzionali.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29420223",
+      "verificata": true
+     },
+     "prova": "review; dato di melanoma da PMID 33007949",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33007949",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "19460998",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "La dipendenza dall'OXPHOS non è uniforme: nelle cellule staminali del glioblastoma coesistono sottopopolazioni ossidative e glicolitiche, e quella più ossidativa è la più resistente a metformina, dicloroacetato, ossamato e DON; la dicotomia glicolisi/OXPHOS è considerata troppo semplice nel colon-retto.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33498369",
+      "verificata": false
+     },
+     "prova": "studio e review non riletti",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37661922",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Nel parassita: la struttura crio-EM del supercomplesso III2-IV di Toxoplasma mostra che il complesso III è essenziale per la fitness del parassita ed è inibito dall'atovaquone, con interazioni che spiegano la specificità di specie; è il bersaglio parassitario meglio verificato per questa scheda.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "40389671",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Nel parassita: altre fonti (non riletta) sul complesso III di Plasmodium (struttura con CK-2-68, essenzialità negli stadi asessuati) e sui glicosomi dei tripanosomi (essenziali, bersaglio di inibitori dell'importazione in topi infetti).",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37236355",
+      "verificata": false
+     },
+     "prova": "letti solo da un agente",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39273187",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "12386344",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "28706938",
+       "verificata": false
+      }
+     ]
+    }
+   ],
+   "catena": [
+    {
+     "testo": "Atovaquone, tumore: in cellule staminali di mammella (MCF7) riduce il consumo di ossigeno e induce glicolisi aerobica; IC50 sulla propagazione delle cellule staminali circa 1 µM; nessun effetto sul consumo di ossigeno di fibroblasti normali (un solo tipo cellulare). L'affermazione 'più di 50 volte inferiore alla concentrazione sierica umana' è degli autori, senza fonte nell'abstract.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27136895",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Atovaquone, bersaglio: inibisce il complesso III e non gli altri in cellule di cervice, con sensibilità variabile secondo la biogenesi mitocondriale e un effetto in xenotrapianto; in carcinoma tiroideo l'effetto su crescita e fosforilazione di STAT3 scompare nelle cellule ρ0 (senza mitocondri funzionanti); in carcinoma epatico resistente alla chemioterapia le ρ0 non rispondono e la crescita in topi si riduce con aumento dello stress ossidativo.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29630860",
+      "verificata": true
+     },
+     "prova": "ρ0 in due studi dello stesso tipo, di gruppi cinesi",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29687367",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "30522865",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Atovaquone, ovaio e rinofaringe: a concentrazioni clinicamente raggiungibili inibisce crescita e colonie e agisce riducendo il complesso III; le cellule normali sono colpite meno o non colpite (un solo confronto nell'abstract); in rinofaringe resistente alla chemioterapia, atovaquone e tigeciclina allungano la sopravvivenza dei topi.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "34174549",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38215016",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Genetica del bersaglio: la perdita del complesso III riduce la crescita tumorale in vivo e l'ossidasi alternativa (AOX) la ripristina; la sola rigenerazione di NAD+ non basta; la perdita di DHODH (sintesi di pirimidine) la riduce ulteriormente. Il dato è genetico e non riguarda atovaquone.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32641834",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Pirvinio (antielmintico): in cellule di mieloma ed eritroleucemia riduce ATP e consumo di ossigeno e inibisce i complessi I+III (in mitocondri di rene di topo); nella linea eritroleucemica ρ0 l'effetto è assente (una sola linea). In melanoma inibisce la respirazione anche dei fibroblasti normali, quindi non è selettivo. Altri lavori attribuiscono l'effetto a Wnt (non riletti).",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "22210382",
+      "verificata": true
+     },
+     "prova": "contraddizione con i lavori su Wnt (PMID 36096200, 41413567, non riletti)",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33007949",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "36096200",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "41413567",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Mebendazolo: il meccanismo antitumorale principale documentato è la depolimerizzazione della tubulina (non riletto). In cellule gastriche modifica l'mRNA di trasportatore del glucosio, esochinasi, GAPDH e LDHA, la captazione di glucosio e l'ATP, ma con docking e senza misure di respirazione. Contro: nel fibrosarcoma di criceto il mebendazolo annulla l'effetto di disulfiram più metformina.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37473966",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34536762",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "18667591",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Niclosamide: in cellule gastriche e vescicali agisce come disaccoppiante mitocondriale (depolarizzazione, aumento del consumo di ossigeno, calo di ATP); il disaccoppiamento nel parassita è sostenuto solo da review (non rilette). Nel tumore compaiono anche bersagli non metabolici (Wnt, STAT3, mTOR), non separati sperimentalmente dal disaccoppiamento.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "41407052",
+      "verificata": true
+     },
+     "prova": "review non rilette: PMID 28389414, 26848771",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "28389414",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "26848771",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "36720985",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Ivermectina e artesunato: per l'ivermectina un solo studio mitocondriale (consumo di ossigeno ridotto, formulazione micellare), non riletto; per l'artesunato il meccanismo tumorale descritto è ferroptosi e ROS dipendenti dal ferro, senza misure dirette di respirazione o di captazione del glucosio. Coincidenza con il meccanismo antiparassitario: non verificata.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37209961",
+      "verificata": false
+     },
+     "prova": "letto solo da un agente; nessuna misura Seahorse o 2-NBDG trovata per artesunato",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26794443",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Combinazione: 2-deossiglucosio da solo non basta; con metformina causa morte cellulare con calo di ATP e attivazione prolungata di AMPK, e la morte è revertita dal piruvato di metile (prova che la deprivazione energetica è causale); inibisce la crescita di xenotrapianti. In glioblastoma, tumorosfere e modello ortotopico (sopravvivenza prolungata).",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21992792",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27571886",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ipossia: nei pazienti con NSCLC resecabile, atovaquone 750 mg due volte al giorno per una mediana di 12 giorni ha ridotto il volume ipossico alla PET (-28% contro +15,5% nel gruppo non trattato; differenza media aggiustata -55%, IC 95% 24-74), con geni ipossici ridotti; coorti reclutate in sequenza, non randomizzate. In animale: consumo di ossigeno ridotto di oltre l'80% a concentrazioni farmacologiche, sferoidi e xenotrapianti meno ipossici, ritardo di crescita con radioterapia.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33597271",
+      "verificata": true
+     },
+     "prova": "non randomizzato; 15 pazienti per coorte",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27453292",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "La review del 2022 sul tema (Kalyanaraman) chiede di validare l'effetto antiipossico degli inibitori mitocondriali con imaging; il lavoro clinico di Skwarski (2021) fornisce una prima validazione in un solo studio non randomizzato, non una conferma randomizzata.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35233843",
+      "verificata": true
+     },
+     "prova": "review"
+    }
+   ],
+   "ridondanze": {
+    "studiate": true,
+    "voci": [
+     {
+      "testo": "Compenso glicolitico: atovaquone induce glicolisi aerobica nelle cellule staminali di mammella; nell'uomo l'inibitore del complesso I IACS-010759 ha causato lattato ematico elevato; una review attribuisce al complesso I lo spostamento del metabolismo verso la glicolisi e lattato elevato.",
+      "livello": "clinico",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "36658425",
+       "verificata": true
+      },
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "27136895",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "38214418",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Compenso tra vie: nei tumori del fegato indotti da MYC nel topo la deplezione di glutaminasi è compensata dalla glicolisi e la doppia inibizione (glutaminasi più esochinasi 2) riduce la formazione tumorale; macropinocitosi di albumina e glutammina nell'adenocarcinoma pancreatico (studi non riletti).",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "32694609",
+       "verificata": false
+      },
+      "prova": "letto solo da un agente",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "25644265",
+        "verificata": false
+       },
+       {
+        "tipo": "PMID",
+        "id": "39627191",
+        "verificata": false
+       }
+      ]
+     },
+     {
+      "testo": "Via pirimidinica: la crescita tumorale richiede la rigenerazione di ubichinone come accettore per la DHODH, oltre alla rigenerazione di NAD+; separa un effetto ETC energetico da uno sulle pirimidine.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "32641834",
+       "verificata": true
+      }
+     },
+     {
+      "testo": "Trasferimento mitocondriale: cellule ρ0 acquisiscono mtDNA dai fibroblasti associati al tumore e recuperano la funzione mitocondriale (studio non riletto); la resistenza delle ρ0 ai farmaci può quindi non essere permanente.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "38825680",
+       "verificata": false
+      },
+      "prova": "letto solo da un agente"
+     },
+     {
+      "testo": "Eterogeneità e terreno di coltura: il terreno a concentrazioni plasmatiche (Plasmax) cambia respirazione e metabolismo rispetto ai terreni standard, e in terreni ricchi di glucosio la dipendenza OXPHOS può essere mascherata; esperimenti di risposta a questi farmaci in terreno fisiologico: non trovati.",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "36878843",
+       "verificata": false
+      },
+      "prova": "studio su cellule non tumorali; non riletto"
+     }
+    ]
+   },
+   "tentativi": [
+    {
+     "composto": "Lonidamina",
+     "bersaglio": "esochinasi II, trasportatori del lattato, complesso mitocondriale",
+     "fase": "Fase III NSCLC (1996) e FONICAP (1999); altri trial degli anni 1987-1991",
+     "esito": "Contraddittorio: nel trial del 1996 (con cisplatino, epirubicina e vindesina) risposta 43% contro 24%, tempo alla progressione 8 contro 5 mesi e sopravvivenza mediana 11 contro 7,6 mesi a favore del braccio con lonidamina; nell'anziano (FONICAP, 1999) 3 risposte parziali su 104 valutabili e nessun effetto sulla sopravvivenza (mediana 170 giorni), con scarsa compliance",
+     "ragione": "Non riportata; nel registro nessun trial oncologico di lonidamina; i trial pre-registro non verificabili",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "8646728",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "10426128",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Dicloroacetato (DCA)",
+     "bersaglio": "piruvato deidrogenasi chinasi (PDK)",
+     "fase": "Fase II NCT01029925 (mammella e NSCLC metastatici); altri fase I/II registrati",
+     "esito": "Fase II terminata con 7 pazienti; risultati nel registro, esito non riletto",
+     "ragione": "Il comitato di monitoraggio dei dati ha chiuso lo studio per rischio di sicurezza superiore all'atteso",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT01029925",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Metformina",
+     "bersaglio": "complesso I (debole)",
+     "fase": "Fase III MA.32 (3649 pazienti, adiuvante mammella)",
+     "esito": "Negativa: sopravvivenza libera da malattia invasiva HR 1,01 (0,84-1,21) in ER/PgR+; futilità in ER/PgR-; tossicità non ematologica grado 3 21,5% contro 17,5%",
+     "ragione": "Studio completato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35608580",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Fenformina",
+     "bersaglio": "complesso I",
+     "fase": "Fase Ib/I NCT03026517 (melanoma BRAF mutato con dabrafenib e trametinib)",
+     "esito": "Registro: fase I completata con 18 pazienti; l'articolo (non riletto) riporta 2 casi di acidosi lattica reversibile",
+     "ragione": "Fenformina ritirata da molti paesi per tossicità (review non riletta)",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03026517",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37930123",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "composto": "IACS-010759",
+     "bersaglio": "complesso I",
+     "fase": "Due fase I: AML NCT02882321 (17) e tumori solidi NCT03291938 (23 nell'articolo, 29 nel registro)",
+     "esito": "Nessuna dose raccomandata, inibizione modesta del bersaglio, attività limitata; lattato elevato e neurotossicità; neuropatia periferica nel topo attenuata da un inibitore di HDAC6",
+     "ragione": "Articolo: entrambi i trial interrotti per indice terapeutico stretto; registro: NCT02882321 'terminato per apparente mancanza di efficacia', NCT03291938 'completato'",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "36658425",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT02882321",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT03291938",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Devimistat (CPI-613)",
+     "bersaglio": "piruvato deidrogenasi e alfa-chetoglutarato deidrogenasi",
+     "fase": "Fase III AVENGER 500 (pancreas, 528 pazienti); fase III ARMADA 2000 (AML, non riletta)",
+     "esito": "AVENGER 500 negativo: sopravvivenza globale 11,10 contro 11,73 mesi (HR 0,95; 0,77-1,18), PFS 7,8 contro 8,0 mesi",
+     "ragione": "Fallimento dell'endpoint primario; studio completato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39088774",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03504423",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "40454396",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "composto": "Atovaquone",
+     "bersaglio": "complesso III",
+     "fase": "Studio ATOM NCT02628080 (finestra di opportunità, NSCLC, non randomizzato, 46 arruolati nel registro, 30 valutabili); fase I NCT04648033 con chemioradioterapia (21 arruolati)",
+     "esito": "ATOM: volume ipossico ridotto (vedi catena); NCT04648033: fase I completata con risultati nel registro, non riletti; nessun dato di efficacia clinica (controllo locale, sopravvivenza) trovato",
+     "ragione": "Nessuna interruzione; esiti di efficacia non pubblicati nelle fonti lette",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33597271",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT02628080",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT04648033",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Niclosamide",
+     "bersaglio": "disaccoppiante mitocondriale (Wnt, STAT3, mTOR non separati)",
+     "fase": "Fase II NCT02519582 (colon-retto); altri fase I",
+     "esito": "Fase II con stato non aggiornato nel registro (sconosciuto, 37 arruolati)",
+     "ragione": "Non riportata",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT02519582",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Mebendazolo",
+     "bersaglio": "tubulina (effetto metabolico non dimostrato)",
+     "fase": "Fase I/II NCT03628079 (tumori gastrointestinali); fase I NCT01729260 (glioma)",
+     "esito": "NCT03628079 terminato; NCT01729260 completato",
+     "ragione": "NCT03628079: 'lack of effect' (11 arruolati)",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03628079",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT01729260",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "2-deossiglucosio più metformina",
+     "bersaglio": "esochinasi più complesso I",
+     "fase": "Solo preclinico (xenotrapianti, modello ortotopico)",
+     "esito": "Efficace nei modelli; tollerabilità combinata (lattato, peso, mortalità) non riportata negli abstract; trial clinico di combinazione: non trovato (il registro contiene solo NCT02285855, metformina con radioterapia stereotassica, senza 2-deossiglucosio, terminato per scarso arruolamento con 27 pazienti)",
+     "ragione": "Non applicabile",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21992792",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27571886",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02285855",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "finestra": [
+    {
+     "testo": "Inibitori diretti dell'OXPHOS: IACS-010759 ha mostrato indice terapeutico stretto, con lattato elevato e neurotossicità dose-limitanti, nessuna dose raccomandata, inibizione del bersaglio solo modesta ai dosaggi tollerati, entrambi i trial chiusi; neuropatia periferica anche nel topo.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "36658425",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Argomento di principio: i tessuti altamente ossidativi operano a un flusso respiratorio più alto di molti tumori, quindi la dipendenza dall'OXPHOS non è di per sé una finestra terapeutica; l'inibizione sistemica della catena respiratoria 'prevedibilmente' collide con la tossicità; le review sugli inibitori clinici (metformina, atovaquone, IACS-010759) concordano che colpiscono anche cellule sane e propongono la coniugazione con trifenilfosfonio per allargare la finestra.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42132094",
+      "verificata": true
+     },
+     "prova": "review; si veda anche PMID 39898881 e 29420223",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39898881",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "29420223",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Atovaquone, tollerabilità: nello studio ATOM nessun evento avverso correlato al farmaco in 12 giorni con 750 mg due volte al giorno (15 pazienti); non estrapolabile a trattamenti prolungati o a combinazioni.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33597271",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Atovaquone, concentrazioni: in 33 pazienti immunocompromessi trattati con 750 mg due volte al giorno la concentrazione plasmatica di valle mediana è 11,3 µg/mL (IQR 6,2-27,8), con 58% sotto 15 µg/mL e forte variabilità individuale. Calcolo mio: 11,3 µg/mL equivalgono a circa 31 µM (peso molecolare 366,8 da mia conoscenza), cioè circa 31 volte l'IC50 di 1 µM, non 'più di 50 volte'; la frazione libera non è stata verificata: se il legame alle proteine fosse del 99% (dato non riletto) la concentrazione libera sarebbe circa 0,3 µM, sotto l'IC50.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28651341",
+      "verificata": true
+     },
+     "prova": "calcolo mio con peso molecolare e legame proteico non riletti",
+     "inferenza": true,
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27136895",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Selettività: il pirvinio inibisce la respirazione di fibroblasti normali come quella del melanoma; per l'atovaquone un solo tipo di cellula normale (fibroblasti) senza effetto sul consumo di ossigeno e un solo confronto in ovaio; non misurata in terreno fisiologico, con ossigeno fisiologico o in organoidi sani.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33007949",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27136895",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34174549",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Non trovato: dati su bambini o su tessuti pediatrici sani, tossicità cardiaca o neuronale di atovaquone o niclosamide a dosaggi rilevanti, e livelli intratumorali umani di atovaquone (il registro ATOM non riporta risultati).",
+     "livello": "ipotesi",
+     "fonte": null,
+     "prova": "fonte non reperita",
+     "inferenza": true
+    }
+   ],
+   "buchi": [
+    {
+     "domanda": "L'effetto antitumorale di atovaquone e niclosamide richiede il flusso attraverso il complesso III (o il potenziale mitocondriale), oppure passa da altri bersagli (pirimidine, Wnt, STAT3)? (Domanda corretta: l'alternativa 'metabolismo contro altri bersagli' non è esclusiva e le cellule ρ0 perdono l'intera catena e cambiano anche redox e sintesi di pirimidine, quindi la resistenza delle ρ0 non distingue bersaglio diretto da effetto indiretto.)",
+     "verifica": "Parzialmente fatto. Atovaquone senza effetto nelle cellule ρ0 in due tumori (PMID 30522865, 29687367, letti); pirvinio senza effetto nelle ρ0 di una sola linea (PMID 22210382); lo studio genetico di rescue con AOX non riguarda i farmaci (PMID 32641834). Uridina o AOX come rescue di atovaquone: non trovato (ricerca senza risultati). Per il mebendazolo il meccanismo noto è la tubulina e non esiste un controllo indipendente dalla tubulina; per la niclosamide nessun esperimento separa il disaccoppiamento da Wnt o STAT3.",
+     "disegno": "Linee parentali, ρ0 (cresciute con uridina) e con AOX espressa; curve dose-risposta a 8 concentrazioni con e senza uridina 100 µM, consumo di ossigeno verificato; rapporto tra le EC50. Calcolo dell'agente, ricontrollato da me: test t a due campioni, alfa 0,05 bilaterale, potenza 80%, deviazione standard 0,5 su log2 EC50; per uno spostamento di 2 volte servono circa 4 esperimenti indipendenti per braccio (5 con correzione t), per 1,5 volte circa 12 (13 con correzione t).",
+     "falsificazione": "L'ipotesi (l'effetto richiede il flusso della catena) è falsificata se, con respirazione bloccata (verificata dal consumo di ossigeno), il rapporto EC50 ρ0 o AOX contro parentale resta tra 0,67 e 1,5 con IC 95% che include 1 in almeno 5 esperimenti indipendenti. È sostenuta se il rapporto è almeno 2 in modo riproducibile. Tra 1,5 e 2 è non conclusivo, come quando la ρ0 cambia anche la cinetica di crescita: in quel caso serve un inibitore del complesso III a parità di respirazione.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41407052",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "28389414",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "domanda": "In condizioni fisiologiche (terreno a concentrazioni plasmatiche, ossigeno fisiologico) il rapporto tra EC50 delle cellule normali e delle cellule tumorali dello stesso tessuto supera 2 per almeno un farmaco di questa classe? (Domanda corretta: la versione originale non specificava il terreno e in terreni ricchi di glucosio la dipendenza OXPHOS è mascherata.)",
+     "verifica": "Parzialmente fatto, con evidenza contraria in clinica. Atovaquone in ovaio: cellule normali meno colpite (un confronto, PMID 34174549); pirvinio non selettivo (PMID 33007949); in clinica IACS-010759 ha indice terapeutico stretto (PMID 36658425); le review del 2018, 2024 e 2026 non trovano un indice terapeutico dimostrato (PMID 29420223, 38214418, 42132094, 39898881). Non trovato: confronti sistematici in terreno fisiologico, in organoidi sani o a ossigeno fisiologico.",
+     "disegno": "Coppie tumore/normale dello stesso tessuto (epatociti primari contro carcinoma epatico, cheratinociti contro carcinoma squamoso) in terreno fisiologico, 8 concentrazioni. Calcolo dell'agente, ricontrollato da me: test a un campione su log2 dell'indice di selettività, alfa 0,05 bilaterale, potenza 80%, deviazione standard 1, scarto 1 (indice 2): circa 8 coppie, 9 con correzione t. In vivo (punteggio di neuropatia): d=1 richiede circa 16 topi per gruppo, 17 con correzione t.",
+     "falsificazione": "Falsificata per quel farmaco e terreno se il log2 dell'indice è almeno compatibile con zero (indice 1) con IC 95% che include 0 su almeno 9 coppie; sostenuta se il limite inferiore dell'IC 95% è sopra 0 e l'indice sopra 2; con limite inferiore tra 0 e 1 è non conclusivo."
+    },
+    {
+     "domanda": "L'atovaquone riduce l'ipossia tumorale umana e ne dipende il beneficio della radioterapia? (Domanda corretta: sono due ipotesi con dati di natura diversa e vanno separate: (a) riduzione del volume ipossico alla PET in un confronto randomizzato; (b) miglior controllo locale con chemioradioterapia più atovaquone.)",
+     "verifica": "Parzialmente fatto per (a): studio ATOM non randomizzato su 30 valutabili, volume ipossico -28% contro +15,5% (PMID 33597271, NCT02628080); per (b) non trovato: NCT04648033 è una fase I di sicurezza e dose con chemioradioterapia, completata, senza endpoint di efficacia pubblicato nelle fonti lette; la radiosensibilizzazione è dimostrata in xenotrapianti (PMID 27453292) con risultati variabili tra modelli in una fonte non riletta.",
+     "disegno": "Per (a): trial randomizzato con PET all'FMISO prima e dopo, endpoint la variazione percentuale del volume ipossico. Calcolo dell'agente (deviazione standard assunta al 30%, non letta), ricontrollato da me: scarto 20 punti, alfa 0,05 bilaterale, potenza 80%, circa 36 pazienti per braccio. Per (b): trial di fase II con controllo locale a 2 anni; dimensione non calcolata (dati di base non disponibili).",
+     "falsificazione": "(a) falsificata se la differenza di variazione ha IC 95% che esclude una riduzione di 10 punti o se con 30 pazienti per braccio la differenza è nulla; il dato ATOM resta non conclusivo perché non randomizzato. (b) falsificata se il controllo locale non migliora con IC 95% dell'HR che esclude un beneficio clinicamente rilevante."
+    },
+    {
+     "domanda": "La concentrazione libera plasmatica (o intratumorale, corretta per legame) di atovaquone supera l'IC50 per la riduzione del consumo di ossigeno misurata con albumina fisiologica? (Domanda corretta: 'concentrazioni sufficienti a inibire il metabolismo tumorale' non ha una soglia; l'IC50 per il consumo di ossigeno non è riportata negli abstract letti e il confronto tra concentrazione totale e libera non è fatto.)",
+     "verifica": "Parzialmente fatto per l'atovaquone: concentrazione totale di valle 11,3 µg/mL (PMID 28651341); fonte originale della frase '50 volte' non reperita (PMID 27136895). Non trovato: livelli tumorali umani (il protocollo ATOM li prevede, risultati non pubblicati nel registro), legame proteico verificato, IC50 per il consumo di ossigeno con albumina; per la niclosamide non trovati livelli plasmatici umani (le fonti lette riguardano animali e revisioni).",
+     "disegno": "Misura della concentrazione libera (dialisi all'equilibrio) e intratumorale in biopsie appaiate, confrontata con la IC50 del consumo di ossigeno misurata a albumina fisiologica nelle linee derivate dallo stesso paziente.",
+     "falsificazione": "Se la concentrazione libera a valle è inferiore a un terzo dell'IC50 del consumo di ossigeno, un effetto sul consumo di ossigeno è improbabile ai dosaggi usati; non conclusivo se legame o livelli tumorali non sono misurati."
+    },
+    {
+     "domanda": "In un modello in vivo con tre bracci (singoli e combinazione alla dose tollerata), una combinazione di inibitore dell'OXPHOS e di inibitore della glicolisi riduce la crescita tumorale rispetto al miglior singolo agente, senza aumento di lattato o mortalità? (Domanda corretta: 'più efficace e meglio tollerata' richiede un braccio di controllo per ciascun singolo e una definizione di tollerabilità.)",
+     "verifica": "Già fatto per l'efficacia in preclinica (2-deossiglucosio più metformina, PMID 21992792 e 27571886, letti); non trovato per tollerabilità combinata (nessun abstract riporta lattato, peso o mortalità) e per trial clinici di combinazione (registro: NCT02285855 non contiene 2-deossiglucosio); IACS-010759 più 2-deossiglucosio solo in vitro in cellule di leucemia linfatica cronica (fonte non riletta). Atovaquone con inibitori glicolitici o della glutaminolisi: non cercati in modo specifico.",
+     "disegno": "Tre bracci più controllo, dose tollerata di ciascun agente, misura di lattato ematico, peso e mortalità. Calcolo dell'agente (deviazione standard assunta al 40%, non letta), ricontrollato da me: scarto 30%, alfa 0,05 bilaterale, potenza 80%, circa 28 topi per braccio.",
+     "falsificazione": "Falsificata se l'IC 95% del rapporto di crescita della combinazione contro il miglior singolo agente include 1 o se lattato o mortalità aumentano; non conclusivo se la tollerabilità non è misurata.",
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT02285855",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "parametri": [
+    {
+     "nome": "Variazione del volume ipossico alla PET, atovaquone contro nessun trattamento (NSCLC, non randomizzato)",
+     "stato": "misurato",
+     "valore": "mediana -28% contro +15,5%; differenza media aggiustata -55% (IC 95% 24-74)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33597271",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Concentrazione plasmatica di valle di atovaquone (750 mg due volte al giorno, immunocompromessi)",
+     "stato": "misurato",
+     "valore": "mediana 11,3 µg/mL (IQR 6,2-27,8); 58% sotto 15 µg/mL",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28651341",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "IC50 dell'atovaquone sulle cellule staminali di mammella (MCF7)",
+     "stato": "misurato",
+     "valore": "circa 1 µM",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27136895",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Sopravvivenza libera da malattia invasiva, metformina contro placebo (MA.32)",
+     "stato": "misurato",
+     "valore": "HR 1,01 (0,84-1,21) in ER/PgR+",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35608580",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Sopravvivenza globale, devimistat più FFX contro FFX (AVENGER 500)",
+     "stato": "misurato",
+     "valore": "HR 0,95 (0,77-1,18); mediane 11,10 contro 11,73 mesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39088774",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Dose raccomandata di IACS-010759",
+     "stato": "assente",
+     "valore": "nessuna dose raccomandata stabilita; studi interrotti",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "36658425",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Concentrazione intratumorale umana di atovaquone",
+     "stato": "assente",
+     "valore": "nessun dato pubblicato nelle fonti lette",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT02628080",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "IC50 per il consumo di ossigeno di atovaquone con albumina fisiologica e legame proteico",
+     "stato": "assente",
+     "valore": "non riportati negli abstract letti",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27136895",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Indice di selettività tumore/normale in terreno fisiologico",
+     "stato": "assente",
+     "valore": "nessun confronto sistematico trovato; un solo confronto in ovaio",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "34174549",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Rescue farmacologico (uridina o AOX) dell'effetto antitumorale di atovaquone",
+     "stato": "assente",
+     "valore": "nessun esperimento trovato; il rescue con AOX è solo genetico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32641834",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Trial clinico di combinazione OXPHOS più glicolisi",
+     "stato": "assente",
+     "valore": "nessuno trovato nel registro letto",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT02285855",
+      "verificata": true
+     }
+    }
+   ]
   }
  ]
 }
