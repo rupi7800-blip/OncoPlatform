@@ -14974,6 +14974,2098 @@
      }
     }
    ]
+  },
+  {
+   "id": "metabolismo_parassita_tumore",
+   "name": "Metabolismo energetico condiviso tra parassiti e cellule tumorali: la premessa è supportata solo in parte (classi di enzimi sì; bersaglio molecolare condiviso solo per l'atovaquone, selettività non dimostrata; per gli altri composti coincidenza non trovata)",
+   "note": "Bozza v0. Affermazione di partenza (tre parti): (1) parassiti e cellule tumorali condividono alcune vie metaboliche; (2) alcuni farmaci interferiscono con glucosio, funzione mitocondriale e crescita tumorale in modelli sperimentali; (3) studi di laboratorio e su animali hanno esplorato se la combinazione renda le cellule tumorali più vulnerabili. Verifica: (1) è vera solo a livello di classe di enzimi o di via, non di bersaglio molecolare: per l'atovaquone il complesso III è bersaglio sia nel parassita sia nelle cellule tumorali, ma la selettività dipende da differenze strutturali; per niclosamide, mebendazolo, pirvinio, ivermectina e artesunato non è stata trovata una coincidenza verificata tra meccanismo antiparassitario e antitumorale (per l'artesunato esistono misure dirette di respirazione e di captazione del glucosio nei tumori, ma il meccanismo antiparassitario è un altro); (2) è supportata per la funzione mitocondriale in vitro e in animale, più debolmente per il glucosio; (3) la combinazione di inibitori della glicolisi e dell'OXPHOS è efficace in modelli preclinici (2-deossiglucosio più metformina), senza tollerabilità combinata misurata né trial clinici di combinazione. Gli inibitori diretti dell'OXPHOS hanno una finestra terapeutica stretta nell'uomo (IACS-010759) e gli studi con metformina e devimistat sono stati negativi. L'unico dato clinico di riduzione dell'ipossia con atovaquone viene da uno studio non randomizzato di 30 pazienti valutabili. Nessuna indicazione terapeutica: la scheda riassume l'evidenza e non suggerisce usi o dosi. Convenzione: verificata=true certifica l'identificativo e l'abstract (riletti da me o confrontati nel giro 2); 'letto solo da un agente' o 'non riletto' segnala che le misure di dettaglio citate non sono state rilette dal principale; le fonti non rilette restano verificata=false. Asimmetria da tenere presente: gli studi preclinici sui farmaci antiparassitari riposizionati sono in larga parte positivi, mentre i trial clinici elencati sono negativi, interrotti o senza controllo (possibile bias di pubblicazione).",
+   "normale": [
+    {
+     "testo": "Verdetto sulla premessa (1): 'condividono alcune vie' è vero solo in parte e a livello di classe di enzimi o di via, non di bersaglio molecolare. Negli elminti la fumarato-respirazione (complessi I e II con rodochinone) è un bersaglio di inibitori, e la stessa respirazione è stata descritta anche in alcune cellule tumorali umane (review sull'argomento); il sistema dipendente dal rodochinone è assente nell'uomo secondo una review del 2026. Per Plasmodium e Toxoplasma il complesso III è conservato come classe, con selettività dei farmaci basata su differenze strutturali; i tripanosomi compartimentano la glicolisi nei glicosomi, assenti nelle cellule tumorali (voci seguenti).",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "22226661",
+      "verificata": true
+     },
+     "prova": "sintesi mia, ogni parte è sostenuta dalle fonti elencate",
+     "inferenza": true,
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42644359",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "40389671",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "12386344",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Stato normale: gli organi altamente ossidativi producono l'ATP soprattutto con la fosforilazione ossidativa (OXPHOS) e operano a un flusso respiratorio più alto della maggior parte dei tumori (review del 2026 che confronta tessuti normali e tumori); fonte primaria per questo confronto non riletta.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42132094",
+      "verificata": true
+     },
+     "prova": "review"
+    },
+    {
+     "testo": "Alterazione nei tumori: la glicolisi aerobica (effetto Warburg) è diffusa, ma molte cellule tumorali conservano un'OXPHOS funzionante e in alcuni sottotipi è aumentata (leucemie, linfomi, adenocarcinoma duttale pancreatico, melanoma ad alta OXPHOS, carcinoma endometriale). In tre linee di melanoma su quattro glicolisi e OXPHOS erano entrambe elevate ma con mitocondri disfunzionali.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29420223",
+      "verificata": true
+     },
+     "prova": "review; dato di melanoma da PMID 33007949",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33007949",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "La dipendenza dall'OXPHOS non è uniforme: tra tre linee di cellule staminali di glioblastoma (una ossidativa, due glicolitiche) la più ossidativa è la più resistente a metformina, dicloroacetato e ossamato; DON fa eccezione e la sua resistenza non dipende dal fenotipo metabolico basale. In una review sul colon-retto la dicotomia glicolisi/OXPHOS è considerata troppo semplice.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33498369",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37661922",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Nel parassita: la struttura crio-EM del supercomplesso III2-IV di Toxoplasma mostra che il supercomplesso è critico per la fitness del parassita; il complesso III è inibito dall'atovaquone, con interazioni che spiegano la specificità di specie.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "40389671",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Nel parassita: la struttura crio-EM del complesso III di mammifero legato a CK-2-68 spiega la selettività di questo composto verso il complesso III di Plasmodium (non è una struttura di Plasmodium); il complesso III di Plasmodium è essenziale per lo stadio asessuato; i tripanosomi compartimentano la glicolisi nei glicosomi, essenziali, e inibitori dell'importazione glicosomale riducono i parassiti in topi infetti (fonte: commento, dato originale non letto).",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37236355",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39273187",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "12386344",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "28706938",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "catena": [
+    {
+     "testo": "Atovaquone, tumore: in cellule staminali di mammella (MCF7) riduce il consumo di ossigeno e induce glicolisi aerobica; IC50 sulla propagazione delle cellule staminali circa 1 µM; nessun effetto sul consumo di ossigeno di fibroblasti normali (un solo tipo cellulare). L'affermazione 'più di 50 volte inferiore alla concentrazione sierica umana' è degli autori, senza fonte nell'abstract.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27136895",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Atovaquone, bersaglio: inibisce il complesso III e non gli altri in cellule di cervice, con sensibilità variabile secondo la biogenesi mitocondriale e un effetto in xenotrapianto; in carcinoma tiroideo l'effetto su crescita e fosforilazione di STAT3 scompare nelle cellule ρ0 (senza mitocondri funzionanti); in carcinoma epatico resistente alla chemioterapia le ρ0 non rispondono e la crescita in topi si riduce con aumento dello stress ossidativo.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29630860",
+      "verificata": true
+     },
+     "prova": "ρ0 in due studi analoghi, di gruppi cinesi, in tumori diversi",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29687367",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "30522865",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Atovaquone, ovaio e rinofaringe: a concentrazioni clinicamente raggiungibili inibisce crescita e colonie e agisce riducendo il complesso III; le cellule normali sono colpite meno o non colpite (un solo confronto nell'abstract); in rinofaringe resistente alla chemioterapia, atovaquone e tigeciclina allungano la sopravvivenza dei topi.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "34174549",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38215016",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Genetica del bersaglio: la perdita del complesso III riduce la crescita tumorale in vivo e l'ossidasi alternativa (AOX) la ripristina; la sola rigenerazione di NAD+ non basta; la perdita di DHODH (sintesi di pirimidine) riduce ulteriormente la crescita delle cellule con AOX prive di complesso III. Il dato è genetico e non riguarda atovaquone.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32641834",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Pirvinio (antielmintico): in cellule di mieloma ed eritroleucemia riduce ATP e consumo di ossigeno e inibisce i complessi I+III (in mitocondri di rene di topo); nella linea eritroleucemica ρ0 l'effetto è assente (una sola linea). In melanoma inibisce la respirazione anche dei fibroblasti normali, quindi non è selettivo. Altri lavori attribuiscono l'effetto a Wnt (un commento e uno studio su melanoma, non sulla respirazione).",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "22210382",
+      "verificata": true
+     },
+     "prova": "contraddizione con i lavori su Wnt (PMID 36096200, 41413567, non riletti)",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33007949",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "36096200",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "41413567",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Mebendazolo: in melanoma il meccanismo mostrato è la disgregazione dei microtubuli con fosforilazione di Bcl-2; un meccanismo generale non è dimostrato in questa scheda. In cellule gastriche modifica l'mRNA di trasportatore del glucosio, esochinasi, GAPDH e LDHA, la captazione di glucosio e l'ATP, ma con docking e senza misure di respirazione. Contro: nel fibrosarcoma di criceto il mebendazolo annulla l'effetto di disulfiram più metformina.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37473966",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34536762",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "18667591",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Niclosamide: in cellule gastriche agisce come disaccoppiante mitocondriale (depolarizzazione, aumento del consumo di ossigeno, calo di ATP), nel contesto di una combinazione con elesclomolo e rame (cuproptosi); nel carcinoma vescicale riduce il consumo di ossigeno come inibitore dell'ATPasi. Il disaccoppiamento nel parassita compare come affermazione di sfondo in uno studio primario su nano-niclosamide e in una review, senza dati. Le review elencano anche bersagli non metabolici (Wnt, mTORC1, STAT3, NF-kB, Notch): un esperimento che li separi dal disaccoppiamento non è stato trovato.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "41407052",
+      "verificata": true
+     },
+     "prova": "la parte sul parassita non ha dati nelle fonti lette",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36720985",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "28389414",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26848771",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Artesunato (antimalarico): in carcinoma squamoso della lingua inibisce i complessi I e II (respirazione basale e capacità respiratoria misurate), con attività preferenziale sulle cellule tumorali rispetto alle normali secondo gli autori, e la riduzione della respirazione è necessaria per l'effetto; in NSCLC riduce captazione di glucosio, ATP, lattato, GLUT1, esochinasi e LDHA in modo dipendente da c-Myc (la sovraespressione di c-Myc inverte solo in parte). Il meccanismo antiparassitario dell'artesunato (ferro e ROS) non coincide con il bersaglio mitocondriale tumorale descritto: coincidenza non verificata.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "31965456",
+      "verificata": true
+     },
+     "prova": "la sovrapposizione col meccanismo antiparassitario non è stata trovata",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35149053",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26794443",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ivermectina: un solo studio mitocondriale (consumo di ossigeno ridotto, formulazione micellare), non riletto; l'evidenza antitumorale è per lo più non metabolica.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37209961",
+      "verificata": true
+     },
+     "prova": "letto solo da un agente"
+    },
+    {
+     "testo": "Atovaquone inibisce anche la deidrogenasi diidroorotato (DHODH, sintesi delle pirimidine) umana purificata (competitiva rispetto all'ubichinone, Kic 2,7 µM; IC50 15 µM sull'enzima umano) e in carcinoma squamoso della lingua è proposto come inibitore della DHODH con effetto su HIF1A; la scheda non può quindi attribuire l'effetto solo al complesso III.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "10658902",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35141004",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Combinazione: 2-deossiglucosio da solo non basta; con metformina causa morte cellulare con calo di ATP e attivazione prolungata di AMPK, e la morte è revertita dal piruvato di metile (prova che la deprivazione energetica è causale); inibisce la crescita di xenotrapianti. In glioblastoma, tumorosfere e modello ortotopico (sopravvivenza prolungata).",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21992792",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27571886",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ipossia: nei pazienti con NSCLC resecabile, atovaquone 750 mg due volte al giorno per una mediana di 12 giorni ha ridotto il volume ipossico alla PET (-28% contro +15,5% nel gruppo non trattato; riduzione media aggiustata del 55%, IC 95% 24-74%), con geni ipossici ridotti; coorti reclutate in sequenza, non randomizzate. In animale: consumo di ossigeno ridotto di oltre l'80% a concentrazioni farmacologiche, sferoidi e xenotrapianti meno ipossici, ritardo di crescita con radioterapia.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33597271",
+      "verificata": true
+     },
+     "prova": "non randomizzato; 15 pazienti per coorte",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27453292",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "La review del 2022 sul tema (Kalyanaraman) chiede di validare con imaging l'effetto antiipossico dei farmaci mitocondrio-mirati (coniugati con trifenilfosfonio); il lavoro clinico di Skwarski (2021) fornisce una prima validazione in un solo studio non randomizzato, non una conferma randomizzata.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35233843",
+      "verificata": true
+     },
+     "prova": "review"
+    }
+   ],
+   "ridondanze": {
+    "studiate": true,
+    "voci": [
+     {
+      "testo": "Compenso glicolitico: atovaquone induce glicolisi aerobica nelle cellule staminali di mammella; nell'uomo l'inibitore del complesso I IACS-010759 ha causato lattato ematico elevato; una review attribuisce al complesso I lo spostamento del metabolismo verso la glicolisi e lattato elevato.",
+      "livello": "clinico",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "36658425",
+       "verificata": true
+      },
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "27136895",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "38214418",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Compenso tra vie: nei tumori del fegato indotti da MYC nel topo la deplezione di glutaminasi è compensata dalla glicolisi e la doppia inibizione (glutaminasi più esochinasi 2) altera significativamente la formazione tumorale; macropinocitosi di albumina e glutammina nell'adenocarcinoma pancreatico (studi non riletti).",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "32694609",
+       "verificata": true
+      },
+      "prova": "letto solo da un agente",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "25644265",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "39627191",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Via pirimidinica: la crescita tumorale richiede la rigenerazione di ubichinone come accettore per la DHODH, oltre alla rigenerazione di NAD+; separa un effetto ETC energetico da uno sulle pirimidine.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "32641834",
+       "verificata": true
+      }
+     },
+     {
+      "testo": "Trasferimento mitocondriale: cellule ρ0 acquisiscono mtDNA dai fibroblasti associati al tumore e recuperano la funzione mitocondriale, con più metastasi; l'assenza di mtDNA non è quindi uno stato permanente nei contesti con fibroblasti.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "38825680",
+       "verificata": true
+      },
+      "prova": "letto solo da un agente"
+     },
+     {
+      "testo": "Terreno di coltura: il terreno a concentrazioni plasmatiche (Plasmax) cambia il metabolismo glicolitico e mitocondriale rispetto ai terreni standard; esperimenti di risposta a questi farmaci in terreno fisiologico: non trovati.",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "36878843",
+       "verificata": true
+      },
+      "prova": "studio su cellule non tumorali; non riletto"
+     }
+    ]
+   },
+   "tentativi": [
+    {
+     "composto": "Lonidamina",
+     "bersaglio": "esochinasi II, trasportatori del lattato, complesso mitocondriale",
+     "fase": "Trial randomizzato multicentrico NSCLC (1996) e fase III FONICAP (1999); altri trial degli anni 1987-1991 non riletti",
+     "esito": "Contraddittorio: nel trial del 1996 (con cisplatino, epirubicina e vindesina) risposta 43% contro 24%, tempo alla progressione 8 contro 5 mesi e sopravvivenza mediana 11 contro 7,6 mesi a favore del braccio con lonidamina; nell'anziano (FONICAP, 1999) 3 risposte parziali su 104 valutabili e nessun effetto sulla sopravvivenza (mediana 170 giorni), con scarsa compliance",
+     "ragione": "Non riportata nelle fonti rilette; nel registro i soli due studi di lonidamina trovati riguardano l'iperplasia prostatica (terminati); i trial oncologici sono precedenti al registro e non verificabili",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "8646728",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "10426128",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Dicloroacetato (DCA)",
+     "bersaglio": "piruvato deidrogenasi chinasi (PDK)",
+     "fase": "Fase II NCT01029925 (mammella e NSCLC metastatici); altri fase I/II registrati",
+     "esito": "Fase II terminata con 7 pazienti; risultati nel registro, esito non riletto",
+     "ragione": "Il comitato di monitoraggio dei dati ha chiuso lo studio per rischio di sicurezza superiore all'atteso",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT01029925",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Metformina",
+     "bersaglio": "complesso I (inibizione lieve, secondo una review)",
+     "fase": "Fase III MA.32 (3649 pazienti, adiuvante mammella)",
+     "esito": "Negativa: sopravvivenza libera da malattia invasiva HR 1,01 (0,84-1,21) in ER/PgR+; futilità in ER/PgR-; tossicità non ematologica grado 3 21,5% contro 17,5%",
+     "ragione": "Studio completato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35608580",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38214418",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Fenformina",
+     "bersaglio": "complesso I",
+     "fase": "Fase Ib/I NCT03026517 (melanoma BRAF mutato con dabrafenib e trametinib)",
+     "esito": "Registro: fase I completata con 18 pazienti; l'articolo riporta 18 pazienti con 2 casi di acidosi lattica reversibile e una dose raccomandata di fase 2 definita",
+     "ragione": "Escalation pianificata annullata per COVID-19 (articolo); studio completato",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03026517",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37930123",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "IACS-010759",
+     "bersaglio": "complesso I",
+     "fase": "Due fase I: AML NCT02882321 (17) e tumori solidi NCT03291938 (23 nell'articolo, 29 nel registro)",
+     "esito": "Nessuna dose raccomandata, inibizione modesta del bersaglio, attività limitata; lattato elevato e neurotossicità; neuropatia periferica nel topo attenuata da un inibitore di HDAC6",
+     "ragione": "Articolo: entrambi i trial interrotti per indice terapeutico stretto; registro: NCT02882321 'terminato per apparente mancanza di efficacia', NCT03291938 'completato'",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "36658425",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT02882321",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT03291938",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Devimistat (CPI-613)",
+     "bersaglio": "piruvato deidrogenasi e alfa-chetoglutarato deidrogenasi",
+     "fase": "Fase III AVENGER 500 (pancreas, 528 pazienti); fase III ARMADA 2000 (AML, non riletta)",
+     "esito": "AVENGER 500 negativo: sopravvivenza globale 11,10 contro 11,73 mesi (HR 0,95; 0,77-1,18), PFS 7,8 contro 8,0 mesi",
+     "ragione": "Fallimento dell'endpoint primario; studio completato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39088774",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03504423",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Devimistat (CPI-613), ARMADA 2000",
+     "bersaglio": "piruvato deidrogenasi e alfa-chetoglutarato deidrogenasi",
+     "fase": "Fase III in AML recidivata/refrattaria (200 randomizzati: 98 devimistat, 102 controllo)",
+     "esito": "Negativo: remissione completa 20,4% contro 21,6% (P=0,57); sopravvivenza mediana 8,9 contro 6,2 mesi (P=0,62)",
+     "ragione": "Fallimento dell'endpoint primario",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "40454396",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Atovaquone",
+     "bersaglio": "complesso III (e DHODH)",
+     "fase": "Studio ATOM NCT02628080 (finestra di opportunità, NSCLC, non randomizzato, 46 arruolati nel registro, 30 valutabili); fase I ARCADIAN NCT04648033 con chemioradioterapia (21 arruolati, 4 livelli di dose, singolo braccio)",
+     "esito": "ATOM: volume ipossico ridotto (vedi catena). ARCADIAN (risultati nel registro): tossicità dose-limitante 0 ai livelli di 450, 600 e 675 mg (3, 2 e 1 pazienti) e 2 a 750 mg (15 pazienti); peggior evento avverso di grado 5 in 2 pazienti a 750 mg (causa non indicata nei campi letti); risposta obiettiva a 3 mesi a 750 mg: 1 completa, 7 parziali, 2 stabilità, 3 progressioni, senza gruppo di controllo; variazione del volume ipossico -8%, -15% e -25% (450, 600, 750 mg). Controllo locale e sopravvivenza: non riportati",
+     "ragione": "Nessuna interruzione; esiti di efficacia con controllo non disponibili",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33597271",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT02628080",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT04648033",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Niclosamide",
+     "bersaglio": "disaccoppiante mitocondriale (Wnt, STAT3, mTOR non separati)",
+     "fase": "Fase II NCT02519582 (colon-retto); altri fase I",
+     "esito": "Stato sconosciuto nel registro, 37 pazienti previsti (stima), nessun arruolamento effettivo registrato",
+     "ragione": "Non riportata",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT02519582",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Mebendazolo",
+     "bersaglio": "tubulina (effetto metabolico non dimostrato)",
+     "fase": "Fase I/II NCT03628079 (tumori gastrointestinali); fase I NCT01729260 (glioma)",
+     "esito": "NCT03628079 terminato; NCT01729260 completato",
+     "ragione": "NCT03628079: 'lack of effect' (11 arruolati)",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT03628079",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT01729260",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "2-deossiglucosio più metformina",
+     "bersaglio": "esochinasi più complesso I",
+     "fase": "Solo preclinico (xenotrapianti, modello ortotopico)",
+     "esito": "Efficace nei modelli; tollerabilità combinata (lattato, peso, mortalità) non riportata negli abstract; trial clinico di combinazione: non trovato (il registro contiene solo NCT02285855, metformina con radioterapia stereotassica, senza 2-deossiglucosio, terminato per scarso arruolamento con 27 pazienti)",
+     "ragione": "Non applicabile",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21992792",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27571886",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02285855",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "finestra": [
+    {
+     "testo": "Inibitori diretti dell'OXPHOS: IACS-010759 ha mostrato indice terapeutico stretto, con lattato elevato e neurotossicità dose-limitanti, nessuna dose raccomandata, inibizione del bersaglio solo modesta ai dosaggi tollerati, entrambi i trial chiusi; neuropatia periferica anche nel topo.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "36658425",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Argomento di principio: i tessuti altamente ossidativi operano a un flusso respiratorio più alto di molti tumori, quindi la dipendenza dall'OXPHOS non è di per sé una finestra terapeutica, e l'inibizione sistemica della catena respiratoria ha collisione prevedibile con la tossicità (review del 2026, con IACS-010759 come caso).",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42132094",
+      "verificata": true
+     },
+     "prova": "review"
+    },
+    {
+     "testo": "Gli inibitori OXPHOS testati in clinica (metformina, atovaquone, tamoxifene, BAY 87-2243, IACS-010759) inibiscono il metabolismo ossidativo anche nelle cellule sane; risposte moderate o tossicità sostanziale ne hanno frenato l'uso; la coniugazione con trifenilfosfonio è proposta per allargare la finestra (review del 2025).",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39898881",
+      "verificata": true
+     },
+     "prova": "review",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29420223",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Atovaquone, tollerabilità: nello studio ATOM nessun evento avverso correlato al farmaco con 750 mg due volte al giorno (mediana 12 giorni; denominatore degli eventi non specificato nell'abstract); non estrapolabile a trattamenti prolungati. Con chemioradioterapia (ARCADIAN, fase I, registro) a 750 mg due volte al giorno: 2 tossicità dose-limitanti su 15, peggior evento avverso di grado 5 in 2 pazienti, polmonite da radiazione e diarrea di grado grave (2 su 15 ciascuna, secondo un agente, non riletto); il registro non attribuisce gli eventi al farmaco nei campi letti e manca un braccio senza atovaquone.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT04648033",
+      "verificata": true
+     },
+     "prova": "singolo braccio; eventi non attribuiti nel registro",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33597271",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Atovaquone, concentrazioni: in 33 pazienti immunocompromessi trattati con 750 mg due volte al giorno la concentrazione plasmatica di valle mediana è 11,3 µg/mL (IQR 6,2-27,8), con 58% sotto 15 µg/mL e forte variabilità individuale (profilassi di Pneumocystis in ematologia e HIV, non pazienti oncologici). Calcolo mio: 11,3 µg/mL equivalgono a circa 31 µM (peso molecolare 366,8 da mia conoscenza), cioè circa 31 volte l'IC50 di 1 µM, non 'più di 50 volte'; la frazione libera non è stata verificata: se il legame alle proteine fosse del 99% (dato non riletto) la concentrazione libera sarebbe circa 0,3 µM, sotto l'IC50; a questa concentrazione libera anche l'inibizione della DHODH umana (IC50 15 µM sull'enzima purificato) sarebbe trascurabile; il confronto è condizionato dal legame proteico non riletto.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28651341",
+      "verificata": true
+     },
+     "prova": "calcolo mio con peso molecolare e legame proteico non riletti",
+     "inferenza": true,
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27136895",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Selettività: il pirvinio inibisce la respirazione di fibroblasti normali come quella del melanoma; per l'atovaquone un solo tipo di cellula normale (fibroblasti) senza effetto sul consumo di ossigeno e un solo confronto in ovaio; per l'artesunato gli autori riferiscono attività preferenziale sulle cellule tumorali di carcinoma della lingua rispetto alle normali (abstract, dati non riletti); non misurata in terreno fisiologico, con ossigeno fisiologico o in organoidi sani.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33007949",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27136895",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34174549",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "31965456",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Non trovato: dati su bambini o su tessuti pediatrici sani, tossicità cardiaca o neuronale di atovaquone o niclosamide a dosaggi rilevanti, e livelli intratumorali umani di atovaquone (il registro ATOM non riporta risultati).",
+     "livello": "ipotesi",
+     "fonte": null,
+     "prova": "fonte non reperita",
+     "inferenza": true
+    }
+   ],
+   "buchi": [
+    {
+     "domanda": "L'effetto antitumorale di atovaquone e niclosamide richiede il flusso attraverso il complesso III (o il potenziale mitocondriale), oppure passa da altri bersagli (pirimidine, Wnt, STAT3)? (Domanda corretta: l'alternativa 'metabolismo contro altri bersagli' non è esclusiva e le cellule ρ0 perdono l'intera catena e cambiano anche redox e sintesi di pirimidine, quindi la resistenza delle ρ0 non distingue bersaglio diretto da effetto indiretto.)",
+     "verifica": "Parzialmente fatto. Atovaquone senza effetto nelle cellule ρ0 in due tumori (PMID 30522865, 29687367, letti); pirvinio senza effetto nelle ρ0 di una sola linea (PMID 22210382); lo studio genetico di rescue con AOX non riguarda i farmaci (PMID 32641834). Uridina o AOX come rescue dell'effetto antitumorale di atovaquone: non trovato (confermato da una ricerca indipendente); rescue con uridina esiste in contesti non tumorali (antivirale in cellule di zanzara, differenziazione neuronale), non riletti. Atovaquone inibisce anche la DHODH umana (PMID 10658902, 35141004), quindi il test dell'uridina è decisivo. Per il mebendazolo il meccanismo noto è la tubulina e non esiste un controllo indipendente dalla tubulina; per la niclosamide nessun esperimento separa il disaccoppiamento da Wnt o STAT3.",
+     "disegno": "Linee parentali, ρ0 (cresciute con uridina) e con AOX espressa; curve dose-risposta a 8 concentrazioni con e senza uridina 100 µM, consumo di ossigeno verificato; rapporto tra le EC50. Calcolo dell'agente, ricontrollato da me: test t a due campioni, alfa 0,05 bilaterale, potenza 80%, deviazione standard 0,5 su log2 EC50; per uno spostamento di 2 volte servono circa 4 esperimenti indipendenti per braccio (6 con correzione t), per 1,5 volte circa 12 (13 con correzione t).",
+     "falsificazione": "L'ipotesi (l'effetto richiede il flusso della catena) è falsificata se, con respirazione bloccata (verificata dal consumo di ossigeno), il rapporto EC50 ρ0 o AOX contro parentale resta tra 0,67 e 1,5 con IC 95% che include 1 in almeno 6 esperimenti indipendenti. È sostenuta se il rapporto è almeno 2 in modo riproducibile. Tra 1,5 e 2 è non conclusivo, come quando la ρ0 cambia anche la cinetica di crescita: in quel caso serve un inibitore del complesso III a parità di respirazione.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41407052",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "28389414",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "domanda": "In condizioni fisiologiche (terreno a concentrazioni plasmatiche, ossigeno fisiologico) il rapporto tra EC50 delle cellule normali e delle cellule tumorali dello stesso tessuto supera 2 per almeno un farmaco di questa classe? (Domanda corretta: la versione originale non specificava il terreno, che cambia il metabolismo cellulare.)",
+     "verifica": "Parzialmente fatto, con evidenza contraria in clinica. Atovaquone in ovaio: cellule normali meno colpite (un confronto, PMID 34174549); pirvinio non selettivo (PMID 33007949); artesunato con attività preferenziale sulle cellule tumorali di carcinoma della lingua secondo gli autori (PMID 31965456, un solo studio); in clinica IACS-010759 ha indice terapeutico stretto (PMID 36658425); le review del 2024, 2025 e 2026 indicano la tossicità sulle cellule normali come problema aperto (PMID 38214418, 39898881, 42132094) e quella del 2018 propone di cercare inibitori con indice terapeutico adeguato (PMID 29420223). Non trovato: confronti sistematici in terreno fisiologico, in organoidi sani o a ossigeno fisiologico.",
+     "disegno": "Coppie tumore/normale dello stesso tessuto (epatociti primari contro carcinoma epatico, cheratinociti contro carcinoma squamoso) in terreno fisiologico, 8 concentrazioni. Calcolo dell'agente, ricontrollato da me: test a un campione su log2 dell'indice di selettività, alfa 0,05 bilaterale, potenza 80%, deviazione standard 1, scarto 1 (indice 2): circa 8 coppie, 10 con correzione t. In vivo (punteggio di neuropatia): d=1 richiede circa 16 topi per gruppo, 17 con correzione t.",
+     "falsificazione": "Falsificata per quel farmaco e terreno se il log2 dell'indice è almeno compatibile con zero (indice 1) con IC 95% che include 0 su almeno 10 coppie; sostenuta se il limite inferiore dell'IC 95% è sopra 0 e l'indice sopra 2; con limite inferiore tra 0 e 1 è non conclusivo."
+    },
+    {
+     "domanda": "L'atovaquone riduce l'ipossia tumorale umana e ne dipende il beneficio della radioterapia? (Domanda corretta: sono due ipotesi con dati di natura diversa e vanno separate: (a) riduzione del volume ipossico alla PET in un confronto randomizzato; (b) miglior controllo locale con chemioradioterapia più atovaquone.)",
+     "verifica": "Parzialmente fatto per (a): studio ATOM non randomizzato su 30 valutabili, volume ipossico -28% contro +15,5% (PMID 33597271, NCT02628080); per (b) non trovato un confronto: NCT04648033 è una fase I di sicurezza e dose con chemioradioterapia, completata, i cui risultati nel registro comprendono 2 tossicità dose-limitanti a 750 mg e una risposta obiettiva senza gruppo di controllo (a 750 mg: 1 risposta completa, 7 parziali, 2 stabilità, 3 progressioni su 15); controllo locale e sopravvivenza non sono endpoint; la radiosensibilizzazione è dimostrata solo in xenotrapianti (PMID 27453292).",
+     "disegno": "Per (a): trial randomizzato con PET all'FMISO prima e dopo, endpoint la variazione percentuale del volume ipossico. Calcolo dell'agente (deviazione standard assunta al 30%, non letta), ricontrollato da me: scarto 20 punti, alfa 0,05 bilaterale, potenza 80%, circa 36 pazienti per braccio (37 con correzione t). Per (b): trial di fase II con controllo locale a 2 anni; dimensione non calcolata (dati di base non disponibili).",
+     "falsificazione": "(a) falsificata se la differenza di variazione ha IC 95% che esclude una riduzione di 10 punti o se con 36 pazienti per braccio (come da calcolo del disegno) la differenza è nulla; il dato ATOM resta non conclusivo perché non randomizzato. (b) falsificata se il controllo locale non migliora con IC 95% dell'HR che esclude un beneficio clinicamente rilevante."
+    },
+    {
+     "domanda": "La concentrazione libera plasmatica (o intratumorale, corretta per legame) di atovaquone supera l'IC50 per la riduzione del consumo di ossigeno misurata con albumina fisiologica? (Domanda corretta: 'concentrazioni sufficienti a inibire il metabolismo tumorale' non ha una soglia; l'IC50 per il consumo di ossigeno non è riportata negli abstract letti e il confronto tra concentrazione totale e libera non è fatto.)",
+     "verifica": "Parzialmente fatto per l'atovaquone: concentrazione totale di valle 11,3 µg/mL (PMID 28651341); fonte originale della frase '50 volte' non reperita (PMID 27136895). Non trovato: livelli tumorali umani (il registro ATOM non ha risultati pubblicati), legame proteico verificato, IC50 per il consumo di ossigeno con albumina; per la niclosamide non trovati livelli plasmatici umani (le fonti lette riguardano animali e revisioni).",
+     "disegno": "Misura della concentrazione libera (dialisi all'equilibrio) e intratumorale in biopsie appaiate, confrontata con la IC50 del consumo di ossigeno misurata a albumina fisiologica nelle linee derivate dallo stesso paziente.",
+     "falsificazione": "Se la concentrazione libera a valle è inferiore a un terzo dell'IC50 del consumo di ossigeno, un effetto sul consumo di ossigeno è improbabile ai dosaggi usati; non conclusivo se legame o livelli tumorali non sono misurati."
+    },
+    {
+     "domanda": "In un modello in vivo con tre bracci (singoli e combinazione alla dose tollerata), una combinazione di inibitore dell'OXPHOS e di inibitore della glicolisi riduce la crescita tumorale rispetto al miglior singolo agente, senza aumento di lattato o mortalità? (Domanda corretta: 'più efficace e meglio tollerata' richiede un braccio di controllo per ciascun singolo e una definizione di tollerabilità.)",
+     "verifica": "Già fatto per l'efficacia in preclinica (2-deossiglucosio più metformina, PMID 21992792 e 27571886, letti); non trovato per tollerabilità combinata (nessun abstract riporta lattato, peso o mortalità) e per trial clinici di combinazione (registro: NCT02285855 non contiene 2-deossiglucosio); il dicloroacetato agisce sulla PDK (ossidazione del piruvato) e non è un inibitore diretto della glicolisi; i suoi trial registrati non contengono inibitori OXPHOS; IACS-010759 più 2-deossiglucosio: una fonte in vitro citata da un agente non è stata riletta (fonte non verificata). Atovaquone con inibitori glicolitici o della glutaminolisi: non cercati in modo specifico.",
+     "disegno": "Tre bracci più controllo, dose tollerata di ciascun agente, misura di lattato ematico, peso e mortalità. Calcolo dell'agente (deviazione standard assunta al 40%, non letta), ricontrollato da me: scarto 30%, alfa 0,05 bilaterale, potenza 80%, circa 28 topi per braccio (29 con correzione t).",
+     "falsificazione": "Falsificata se l'IC 95% del rapporto di crescita della combinazione contro il miglior singolo agente include 1 o se lattato o mortalità aumentano; non conclusivo se la tollerabilità non è misurata.",
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT02285855",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "parametri": [
+    {
+     "nome": "Variazione del volume ipossico alla PET, atovaquone contro nessun trattamento (NSCLC, non randomizzato)",
+     "stato": "misurato",
+     "valore": "mediana -28% contro +15,5%; riduzione media aggiustata del 55% (IC 95% 24-74%)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33597271",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Concentrazione plasmatica di valle di atovaquone (750 mg due volte al giorno, immunocompromessi)",
+     "stato": "misurato",
+     "valore": "mediana 11,3 µg/mL (IQR 6,2-27,8); 58% sotto 15 µg/mL",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28651341",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "IC50 dell'atovaquone sulle cellule staminali di mammella (MCF7)",
+     "stato": "misurato",
+     "valore": "circa 1 µM",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27136895",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Sopravvivenza libera da malattia invasiva, metformina contro placebo (MA.32)",
+     "stato": "misurato",
+     "valore": "HR 1,01 (0,84-1,21) in ER/PgR+",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35608580",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Sopravvivenza globale, devimistat più FFX contro FFX (AVENGER 500)",
+     "stato": "misurato",
+     "valore": "HR 0,95 (0,77-1,18); mediane 11,10 contro 11,73 mesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39088774",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Tossicità dose-limitanti di atovaquone con chemioradioterapia (ARCADIAN, fase I, registro)",
+     "stato": "misurato",
+     "valore": "0 a 450, 600 e 675 mg (3, 2 e 1 pazienti); 2 su 15 a 750 mg; peggior evento avverso di grado 5 in 2 pazienti a 750 mg",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT04648033",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Dose raccomandata di IACS-010759",
+     "stato": "assente",
+     "valore": "nessuna dose raccomandata stabilita; studi interrotti",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "36658425",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Concentrazione intratumorale umana di atovaquone",
+     "stato": "assente",
+     "valore": "nessun dato nelle fonti lette; il registro ATOM non ha risultati pubblicati",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT02628080",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "IC50 per il consumo di ossigeno di atovaquone con albumina fisiologica e legame proteico",
+     "stato": "assente",
+     "valore": "non riportati negli abstract letti",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27136895",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Indice di selettività tumore/normale in terreno fisiologico",
+     "stato": "assente",
+     "valore": "nessun confronto sistematico trovato; un solo confronto in ovaio",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "34174549",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Rescue farmacologico (uridina o AOX) dell'effetto antitumorale di atovaquone",
+     "stato": "assente",
+     "valore": "nessun esperimento trovato; il rescue con AOX è solo genetico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32641834",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Trial clinico di combinazione OXPHOS più glicolisi",
+     "stato": "assente",
+     "valore": "nessuno trovato nel registro letto",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT02285855",
+      "verificata": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "mebendazolo_antitumorale",
+   "name": "Mebendazolo: il meccanismo antitumorale meglio documentato è la destabilizzazione dei microtubuli, ma la sua causalità non è dimostrata; l'efficacia clinica non è dimostrata; gli effetti collaterali ad alte dosi sono soprattutto ematologici ed epatici, con dati umani scarsi",
+   "note": "Bozza v0. Affermazione di partenza (due parti): (1) il mebendazolo ha un meccanismo antitumorale; (2) ha effetti collaterali da conoscere. Verifica: (1) è supportata in vitro e in animale (IC50 in cellule tumorali circa 0,1-1 µM; prolungamento della sopravvivenza in topi con glioma), ma non esiste un meccanismo unico dimostrato: quasi tutti i lavori lo attribuiscono alla tubulina e aggiungono altri bersagli (Bcl-2, VEGFR2, Hedgehog, DYRK1B, glicolisi) senza un esperimento che li separi dalla tubulina; nessun rescue con tubulina mutata o knockdown di isotipi è stato trovato. Il dato più forte di causalità per la via apoptotica è uno screening CRISPR (BAK e NOXA necessari) e il knockdown di Bcl-2 in melanoma. Sul piano clinico non esiste un trial controllato adeguato: fasi 1 e 2 senza braccio senza mebendazolo, una fase 2a terminata per mancanza di effetto e un RCT piccolo con registrazione retrospettiva; la revisione sistematica del 2026 conclude che l'efficacia è 'modesta, incoerente e non conclusiva'. (2) Gli effetti collaterali: nei trial a dosi alte emergono ALT/AST di grado 3 (a 200 mg/kg/die), anemia, nausea, fatica, neutropenia e linfopenia (spesso in combinazione con chemioterapia, quindi non attribuibili solo al mebendazolo); a dose antielmintica standard esistono casi di epatite e un segnale osservazionale per anemia aplastica; dati in monoterapia ad alte dosi con frequenze controllate non esistono. Non è un consiglio terapeutico: la scheda riassume l'evidenza, le dosi sono riportate come compaiono nelle fonti e non costituiscono indicazioni. Fonte esclusa: PMID 42203321 (coorte con ivermectina e mebendazolo) è RITRATTATO e sottoposto a expression of concern; non è usato come prova. Il fenbendazolo e il flubendazolo sono farmaci diversi: i dati su di essi non sono trasferiti al mebendazolo. Livelli: alcune voci mescolano dati in vitro, animali e clinici; il livello indicato riflette l'affermazione principale della voce e gli altri livelli presenti sono dichiarati nel testo della voce. Convenzione: verificata=true certifica l'identificativo e l'abstract (riletti da me o confrontati nel giro 2); 'letto solo da un agente' segnala che il dettaglio non è stato riletto dal principale; le fonti non rilette restano verificata=false. Asimmetria da tenere presente: gli studi preclinici sono in larga parte positivi, mentre i trial clinici sono negativi, interrotti o senza controllo (possibile bias di pubblicazione).",
+   "normale": [
+    {
+     "testo": "Verdetto sulla premessa (1): esiste un effetto antitumorale preclinico, ma 'il meccanismo' non è un'unità. Il meccanismo più documentato è il legame al sito della colchicina sulla beta-tubulina con depolimerizzazione dei microtubuli e arresto mitotico; gli altri bersagli proposti sono associativi o parzialmente causali.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42120351",
+      "verificata": true
+     },
+     "prova": "sintesi mia; depolimerizzazione dalla revisione sistematica 2026, sito colchicina da 7335116 e 7492951",
+     "inferenza": true,
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "7335116",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "7492951",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "21764822",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "12479701",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Nel parassita (stato normale del bersaglio): il mebendazolo inibisce competitivamente il legame della colchicina alla tubulina di Ascaris (Ki 4,22 µM) e di cervello suino (8,0 µM), con differenza di sole circa 2 volte; un altro lavoro riporta Ki 1,9e-8 M per tubulina embrionale di Ascaris contro 7,3e-6 M per cervello bovino (250-400 volte). I due rapporti sono discordanti e dipendono da preparazione e metodo.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "7335116",
+      "verificata": true
+     },
+     "prova": "in conflitto con PMID 7388055 sul grado di selettività",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "7388055",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "1897122",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Nel parassita: misure dirette di captazione del glucosio con mebendazolo esistono in nematodi (Ancylostoma ceylanicum, Nippostrongylus brasiliensis, 10 e 50 µM: captazione ridotta, lattato aumentato, ATP mitocondriale ridotto) e in cestodi (Echinococcus: la captazione ex vivo si riduce solo dopo trattamento in vivo del topo, non per esposizione diretta in vitro; livello animale per questo ramo); per l'ossfendazolo in Oesophagostomum dentatum la captazione non cambia. Contraddizione sul dato di classe dei benzimidazoli. Riportato dal solo agente del passo 6 (record senza DOI).",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "2633984",
+      "verificata": true
+     },
+     "prova": "letto solo da un agente",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "2345031",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "9870368",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "1300057",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Cellule normali: il mebendazolo si lega alla tubulina di mammifero con dissociazione rapida a 37 °C (valori non riletti); sopprime il ciglio primario (organello microtubulare, 25376612) in cellule umane; nei melanociti l'effetto è minore che nelle linee di melanoma; fibroblasti canini primari non sono colpiti all'IC50 delle linee di glioma canino (specie diversa); in cellule mononucleate e HUVEC l'effetto è scarso a concentrazioni che inibiscono la leucemia mieloide acuta. Un confronto sistematico di tossicità sui tessuti normali non è stato trovato.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "1554382",
+      "verificata": true
+     },
+     "prova": "selettività documentata solo per alcune linee",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25376612",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "18667591",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "29750898",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "28078780",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Farmacocinetica normale nell'uomo: biodisponibilità orale 17% (un solo soggetto, dose tracciante di 1,7 µg; 7126419) e 22% (5 volontari; 3978023) con forte effetto di primo passaggio; emivita circa 1 ora a dose tracciante; la frazione che sfugge al primo passaggio è attiva contro elminti sistemici (dato antielmintico). Dati a dosi antitumorali: vedi parametri.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "7126419",
+      "verificata": true
+     },
+     "prova": "dose tracciante, non antitumorale",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "3978023",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "3064952",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "catena": [
+    {
+     "testo": "Passo A, legame alla tubulina (biochimico): la competizione con la colchicina (7335116) e lo spostamento del [3H]mebendazolo da parte di ligandi del sito colchicina (7492951) mostrano che il sito è quello. Nelle cellule tumorali umane non è stato trovato nessun rescue con beta-tubulina mutata o knockdown di isotipi (TUBB3 con mebendazolo: 0 risultati; il knockout CRISPR di TUBB4B in cellule di carcinoma epatico è in 36787097, senza spostamento dell'IC50). La Ki sulla tubulina di mammifero (7-8 µM) è molto più alta dell'IC50 cellulare (0,1-1 µM): inferenza mia che il solo legame non spieghi l'effetto o che l'IC50 dipenda da altri bersagli.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "7335116",
+      "verificata": true
+     },
+     "prova": "legame dimostrato, causalità no",
+     "inferenza": true,
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "7492951",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "7388055",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Passo B, depolimerizzazione nelle cellule: in glioblastoma IC50 0,1-0,3 µM con riduzione della polimerizzazione e sopravvivenza prolungata fino al 63% in modelli murini ortotopici (21764822); in NSCLC (12479701) il mebendazolo aumenta in vitro la depolimerizzazione della tubulina, meno del nocodazolo, con fusi anomali, arresto mitotico e apoptosi, con attività in xenotrapianto e metastasi polmonari nel topo; in ovaio e PDX tubuli depolimerizzati a concentrazioni nanomolari.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21764822",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "12479701",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33131904",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Passo C, arresto G2/M e mitosi: in DMG IC50 102-958 nM con arresto G2/M e aumento di p21/p27; in leucemia mieloide arresto mitotico e catastrofe mitotica con xenotrapianto. Un ramo non mitotico (29200877, glioma murino GL261 e GBM14): in interfase (indice mitotico 0%) il mebendazolo sensibilizza alle radiazioni in glioma per sequestro citoplasmatico di Chk2 e Nbs1.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "40667566",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29750898",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "29200877",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Passo D, apoptosi mitocondriale: in melanoma fosforilazione rapida di Bcl-2 solo nelle cellule tumorali, che impedisce l'interazione con Bax; il knockdown di Bcl-2 sensibilizza melanociti resistenti (causalità parziale; il legame con Bax è solo riportato). Screening CRISPR in leucemia mieloide acuta pediatrica (non melanoma): BAK e NOXA sono necessari per l'attività; un BH3-mimetico contro MCL1 la potenzia in vitro, ex vivo e in topo. Bcl-xL e MCL-1 come bersagli di fosforilazione del mebendazolo non sono dimostrati (la fosforilazione JNK di Bcl-2, Bcl-xL e MCL-1 è descritta per il flubendazolo).",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "18667591",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42120360",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "23059386",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "32652169",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ramo angiogenesi, VEGFR2: il mebendazolo compete con l'ATP sulla chinasi VEGFR2 in saggio cell-free e in topi ortotopici con medulloblastoma riduce l'angiogenesi tumorale ma non la vascolarizzazione cerebrale normale, prolungando la sopravvivenza; l'effetto in vivo non è separato dalla tubulina (causalità parziale).",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "25253417",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "22780961",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "35036753",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ramo Hedgehog: in medulloblastoma inibizione indipendente dalle mutazioni di SMO, ma con soppressione del ciglio primario (dipendente dai microtubuli); in leucemia mieloide acuta degradazione proteasomale di GLI1/GLI2 attraverso inibizione dell'attività chaperone di HSP70/90 dichiarata dagli autori (la dinamica molecolare riguarda solo mebendazolo-HSP90) e 2 pazienti trattati off-label (livello clinico, n=2) con riduzione dei blasti in uno. Nei tumori solidi il ramo non è dimostrato.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "25376612",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34639011",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ramo macrofagi e chinasi: il mebendazolo lega DYRK1B (Kd 7 nM, IC50 360 nM; il metodo cell-free non è nell'abstract) e l'inibitore AZ191 riproduce in parte la polarizzazione M1; è l'unico tra gli agenti tubulinici testati ad attivare MEK-ERK (effetto non di classe); in tumori murini CT26 sposta i macrofagi da M2 a M1; sulle cellule tumorali di pazienti ex vivo la citotossicità come singolo agente è modesta. Questi sono i soli esperimenti parzialmente separanti dalla tubulina, ma senza knockdown.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "31010428",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32753665",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "41201043",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Ramo metabolismo del glucosio: in cellule gastriche il mebendazolo modifica l'espressione di SLC2A1, HK1, GAPDH, LDHA e altera captazione di glucosio, ATP e attività LDH (direzione e metodo di misura non specificati nell'abstract; HK2 non menzionata); in cellule VM-M3 (in vitro) inibisce glicolisi e glutaminolisi; in vivo gli effetti riportati sono su invasione e sopravvivenza con dieta chetogenica (effetto non isolato); nella linea SF-188 proliferazione e vitalità ridotte. In una linea di leucemia/linfoma umana (Jurkat) la captazione di glucosio, misurata come deplezione nel terreno, cala con il mebendazolo (33603987, IC50 10 µM, senza 2-deossiglucosio né separazione dall'arresto mitotico; letto solo dall'agente di verifica). Captazione di 2-deossiglucosio o FDG-PET con mebendazolo: 0 risultati; separazione dalla tubulina: non trovata.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37473966",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42302750",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33603987",
+       "verificata": false
+      }
+     ]
+    },
+    {
+     "testo": "Ramo autofagia: in glioblastoma umano (U87, U373) il mebendazolo induce autofagia marcata senza aumento di ATG5, ATG7 e Beclin 1; la combinazione con clorochina aumenta l'effetto antiproliferativo. Per il flubendazolo esistono più lavori, non trasferiti.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "36305295",
+      "verificata": true
+     },
+     "prova": "letto solo da un agente"
+    },
+    {
+     "testo": "Ramo p53: contraddittorio. In ovaio l'induzione di p21 è indipendente da p53; in DMG l'aumento di p53 dipende dal contesto cellulare. p53 non risulta un mediatore richiesto.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33131904",
+      "verificata": true
+     },
+     "prova": "dati discordanti tra modelli",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40667566",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Concentrazioni: IC50 in vitro 0,1-0,3 µM (glioblastoma), 0,32 µM (melanoma), 0,10-0,96 µM (DMG), 0,48-0,49 µM (due linee di glioblastoma in una nanosospensione). In unità di massa, 1 µM corrisponde a circa 295 ng/mL (conversione mia). Nell'uomo i livelli sierici a dosi alte sono variabili e di valle 261 ± 126 ng/mL a 200 mg/kg/die in 10 pazienti (dal testo completo di 33506200, non dalle fonti elencate in questa voce): vedi finestra e parametri.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21764822",
+      "verificata": true
+     },
+     "prova": "conversione mia, MM circa 295 g/mol",
+     "inferenza": true,
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "18667591",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "40667566",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "39586850",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "ridondanze": {
+    "studiate": true,
+    "voci": [
+     {
+      "testo": "Resistenza specifica al mebendazolo: in melanoma esistono linee resistenti che non riducono XIAP (23059386, meccanismo non di efflusso); in cellule umane di ascite gastrica 1 µM riduce l'mRNA di ABCB1 e ABCC1 e la proteina MDR1 (28606429, espressione, non funzione); per efflusso funzionale, isotipi della beta-tubulina, mutazioni e CYP: non trovata (query dedicate, una o due per punto, non una revisione sistematica). Dati su flubendazolo, BNZ-111, OBD9 e coniugato HPMA-mebendazolo non sono trasferibili.",
+      "livello": "ipotesi",
+      "fonte": null,
+      "prova": "NON TROVATO; i dati su flubendazolo (20348394) non sono mebendazolo",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "38936282",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "36302395",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "35745774",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "28606429",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "23059386",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Efflusso di Pgp: in 14 antielmintici testati su cellule LLC-PK1 che sovraesprimono Pgp il mebendazolo non ha cambiato l'accumulo di rodamina 123 (a differenza di ivermectina, triclabendazolo, closantel e rafoxanide); il test non esclude che sia un substrato.",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "20513441",
+       "verificata": true
+      },
+      "prova": "un solo saggio di accumulo",
+      "inferenza": true
+     },
+     {
+      "testo": "Scivolamento mitotico e senescenza: in glioma da pazienti la tripla temozolomide, vinblastina e mebendazolo induce poliploidia e senescenza; la letteratura su scivolamento mitotico e autofagia dopo agenti antimitotici è composta da revisioni, non da dati del mebendazolo.",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "28852916",
+       "verificata": true
+      },
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "28684541",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Isotipi di tubulina: in linee umane di carcinoma epatico (NAFLD-HCC) il knockout CRISPR di TUBB4B riduce la crescita in vitro e in vivo; il mebendazolo, descritto come inibitore di TUBB4B, induce apoptosi e senescenza in vitro con sinergia con navitoclax; mancano lo spostamento dell'IC50 nelle cellule knockout e il confronto con il nocodazolo, e il legame diretto con TUBB4B non è dimostrato. In prostata il mebendazolo riduce l'mRNA di TUBB3 e TUBB1 (espressione, non knockdown). Knockdown di TUBB3 con mebendazolo: non trovato.",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "36787097",
+       "verificata": true
+      },
+      "prova": "livello in_vitro per il mebendazolo; in vivo solo per il knockout di TUBB4B",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "42675957",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Sinergie riportate (in vitro o animale): temozolomide, radioterapia, cisplatino, citarabina, gefitinib, ONC201, irinotecan; nessun antagonismo antitumorale con altri farmaci è stato trovato per il mebendazolo (non è un'assenza provata). Nel fibrosarcoma di criceto il mebendazolo annulla l'effetto di disulfiram più metformina.",
+      "livello": "animale",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "30196056",
+       "verificata": true
+      },
+      "prova": "fonti primarie diverse per singola sinergia; l'annullamento con disulfiram e metformina è in 34536762",
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "36555137",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "34232919",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "34639011",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "41401147",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "40667566",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "28852916",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "41201043",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "34536762",
+        "verificata": true
+       }
+      ]
+     },
+     {
+      "testo": "Vie apoptotiche a valle: in AML pediatrica la perdita di BAK o NOXA riduce l'attività e un BH3-mimetico contro MCL1 la potenzia, con degradazione di MYB come meccanismo centrale descritto (42120360); Bcl-2 (18667591); p53-indipendenza (33131904); nessuna ridondanza tubulinica provata.",
+      "livello": "in_vitro",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "42120360",
+       "verificata": true
+      },
+      "altre_fonti": [
+       {
+        "tipo": "PMID",
+        "id": "18667591",
+        "verificata": true
+       },
+       {
+        "tipo": "PMID",
+        "id": "33131904",
+        "verificata": true
+       }
+      ]
+     }
+    ]
+   },
+   "tentativi": [
+    {
+     "composto": "Mebendazolo con temozolomide (glioma ad alto grado di nuova diagnosi)",
+     "bersaglio": "tubulina (ipotesi)",
+     "fase": "Fase 1 NCT01729260, 24 pazienti",
+     "esito": "Completata; tossicità epatica reversibile a 200 mg/kg/die; OS mediana 21 mesi, non confrontabile (non randomizzata)",
+     "ragione": "Singolo braccio, nessun controllo; il registro non ha risultati e l'articolo non cita l'NCT (collegamento probabile); livelli plasmatici variabili",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT01729260",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Mebendazolo con CCNU o temozolomide (glioblastoma recidivo)",
+     "bersaglio": "tubulina (ipotesi)",
+     "fase": "Fase 1 Reverse swing-M, 11 pazienti",
+     "esito": "MTD non raggiunta con temozolomide e radioterapia; dose di fase 2 stabilita dallo studio con le due combinazioni; eventi più comuni anemia, nausea, fatica",
+     "ragione": "Piccola, senza stima di efficacia; nessuna farmacocinetica",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32400117",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Mebendazolo con CCNU o temozolomide (glioblastoma recidivo)",
+     "bersaglio": "tubulina (ipotesi)",
+     "fase": "Fase II randomizzata 44+44, CTRI",
+     "esito": "Fallita rispetto al benchmark: OS a 9 mesi 36,6% (TMZ-MBZ) e 45% (CCNU-MBZ) contro 55% richiesto",
+     "ragione": "Nessun braccio senza mebendazolo; 28,6% con performance status 2-3; registrazione indiana, non ClinicalTrials.gov",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35747192",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Mebendazolo a dose individualizzata (cancro gastrointestinale refrattario)",
+     "bersaglio": "tubulina (ipotesi)",
+     "fase": "Fase 2a NCT03628079, 11 arruolati, 10 trattati",
+     "esito": "TERMINATA per mancanza di effetto; progressione rapida in tutti i valutati, 4 con iperprogressione; nessun evento grave correlato",
+     "ragione": "Solo la metà ha raggiunto la concentrazione sierica target; registro senza risultati; un autore è affiliato allo sponsor",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33903692",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03628079",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Mebendazolo con bevacizumab e irinotecan (glioma ad alto grado pediatrico)",
+     "bersaglio": "tubulina (ipotesi)",
+     "fase": "Fase 1 nell'articolo, fase 1/2 nel registro (NCT01837862, con altri farmaci elencati), 10 pazienti",
+     "esito": "Nessuna DLT fino a 200 mg/kg/die; risposta 33% (2 parziali, 1 completa); PFS media 4,7 mesi",
+     "ragione": "Piccola, senza controllo, combinata con bevacizumab e irinotecan: la risposta non è attribuibile al solo mebendazolo; registro ancora ACTIVE_NOT_RECRUITING",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38234020",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT01837862",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Mebendazolo in monoterapia (tumori cerebrali pediatrici refrattari)",
+     "bersaglio": "tubulina (ipotesi)",
+     "fase": "Fase 1 NCT02644291, 17 pazienti in articolo (16 nel registro)",
+     "esito": "Nessuna DLT; PFS media 7,6 settimane; efficacia singola limitata",
+     "ragione": "Discrepanza 16 contro 17 arruolati e anno di avvio tra registro e articolo; collegamento probabile",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "41458919",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT02644291",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Mebendazolo con bevacizumab e FOLFOX4 (cancro colorettale metastatico)",
+     "bersaglio": "tubulina e VEGF (ipotesi)",
+     "fase": "RCT con placebo, doppio cieco secondo l'articolo (masking NONE nel registro), 40 pazienti, NCT03925662",
+     "esito": "Positiva nell'abstract: risposta 65% contro 10%, PFS mediana 9,25 contro 3 mesi; calo di VEGF",
+     "ragione": "Singolo centro, 40 pazienti, registrazione retrospettiva dichiarata dagli autori, endpoint dell'articolo risposta, PFS e OS a 1 anno (dati OS non riportati nell'abstract), endpoint primario nel registro la risposta; il registro dice ancora RECRUITING (ultimo aggiornamento 2019) mentre l'articolo è del 2022; alto rischio di bias; mai replicata",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35385794",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03925662",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Mebendazolo con lenvatinib (carcinoma epatocellulare in cirrotici)",
+     "bersaglio": "non specificato",
+     "fase": "NCT04443049, 170 stimati, randomizzato in aperto (masking NONE) con braccio lenvatinib più placebo, endpoint OS",
+     "esito": "Stato UNKNOWN dal 2021; nessuna pubblicazione trovata",
+     "ragione": "Fonte non reperita: nessun articolo con mebendazolo e lenvatinib; l'articolo trovato riguarda il flubendazolo",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT04443049",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Regime metabolico con più farmaci off-label (Health Clinics Ltd)",
+     "bersaglio": "non specificato",
+     "fase": "NCT02201381, fase 3, 0 arruolati",
+     "esito": "RITIRATO: 'Prospective recruitment not possible'",
+     "ragione": "Il mebendazolo compare solo tra le keyword, non come intervento registrato: collegamento borderline",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT02201381",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Mebendazolo in combinazione con ivermectina (coorte osservazionale, 197 pazienti)",
+     "bersaglio": "non specificato",
+     "fase": "Coorte osservazionale, anticancer research 2026",
+     "esito": "RITRATTATA, con expression of concern: non utilizzabile come evidenza",
+     "ragione": "Ritrattazione; qualsiasi percentuale di beneficio o di eventi avversi da questo lavoro è esclusa",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42203321",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Mebendazolo in combinazione con altri antiparassitari guidata da valutazione dei meridiani (serie di 6 casi)",
+     "bersaglio": "non specificato",
+     "fase": "Serie di casi, 6 pazienti, non controllata",
+     "esito": "Sopravvivenza prolungata e una risposta completa riportate; nessun evento avverso grave riportato",
+     "ragione": "Non controllata, multifarmaco, autori con affiliazione commerciale, nessun criterio di misura standard: non informativa sull'efficacia",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42491797",
+      "verificata": true
+     }
+    }
+   ],
+   "finestra": [
+    {
+     "testo": "Principio: la finestra terapeutica non è stabilita. Non esiste una dose o concentrazione validata come efficace nell'uomo; le dosi studiate sono riportate come compaiono nelle fonti e non sono indicazioni: 25-200 mg/kg/die con temozolomide (fase 1 adulti), 800 mg tre volte al giorno con CCNU e 1600 mg tre volte al giorno con temozolomide (fase 2 randomizzata), 1250-2500 mg/m²/die in monoterapia pediatrica, fino a 4 g/die individualizzati per raggiungere la concentrazione sierica target di 250-350 ng/mL (circa 300).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35747192",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "41458919",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33903692",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Esposizione umana: nel fase 1 con temozolomide la concentrazione di valle allo steady state a 200 mg/kg/die è 261 ± 126 ng/mL (10 pazienti), con esposizione variabile; nella fase 2a gastrointestinale il Cmax medio è 264 ± 120 ng/mL (131-477), e il target 250-350 ng/mL è raggiunto da 4 pazienti nel testo (5 nell'abstract: discrepanza). Valori letti nel testo completo dal solo agente Q3; nell'abstract i livelli sono 'variabili'.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     },
+     "prova": "letto solo da un agente (testo completo)",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33903692",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Confronto con le IC50: 261-264 ng/mL corrispondono a circa 0,9 µM (conversione mia), nell'intervallo alto delle IC50 in vitro (0,1-1 µM) ma come concentrazione totale; la frazione libera (il farmaco è altamente legato alle proteine, dato qualitativo) e quella intratumorale umana non sono state misurate. Nel cane la concentrazione nel liquor è 4-10% di quella plasmatica (Cmax 8-21 ng/mL a 100-200 mg/kg), valori vicini all'IC50 canina in glioma di circa 10 ng/mL riportata nello stesso studio ma molto inferiori alle IC50 umane in vitro; nessun dato umano nel liquor.",
+     "livello": "ipotesi",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37701529",
+      "verificata": true
+     },
+     "prova": "inferenza mia: il confronto di concentrazioni totali con IC50 in assenza di proteine non è valido",
+     "inferenza": true,
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "7094986",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Effetti collaterali ad alte dosi, fase 1 adulti: ALT/AST di grado 3 in 4 pazienti a 200 mg/kg/die, reversibili con riduzione o sospensione; nessuna correlazione significativa esposizione-tossicità (testo completo letto dall'agente).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Effetti collaterali, glioblastoma recidivo con CCNU o temozolomide: anemia 81,8%, nausea 63,6%, fatica 55,5% (abstract); nel testo completo neutropenia di grado 4 in 3 pazienti su 11 e DLT con CCNU a 1600 mg tre volte al giorno (letto solo da un agente).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32400117",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Fase II randomizzata: eventi di grado 3-5 in 18,6% (8/43) nel braccio temozolomide-mebendazolo e 9,5% (4/42) nel braccio CCNU-mebendazolo; nessun decesso correlato al trattamento (sicurezza analizzata per protocollo). Senza un braccio senza mebendazolo non si può attribuire la frequenza al mebendazolo.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35747192",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Pediatrico: con bevacizumab e irinotecan neutropenia di grado 3/4 in 3 pazienti e linfopenia in 4 su 10 (confusi dagli altri farmaci); in monoterapia 121 eventi, 69 correlati, il più comune la riduzione dei linfociti (6 pazienti), con grado 3 per anoressia, disidratazione, ipopotassiemia, GGT, bilirubina e AST e un grado 4 di vomito.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "41458919",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38234020",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Fase 2a gastrointestinale: nessun effetto avverso grave osservato secondo l'abstract, con dosi fino a 4 g/die; 63 eventi, di cui 9 gravi in 5 pazienti e nessuno correlato, dal testo completo letto dall'agente (non nell'abstract).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33903692",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Dose antielmintica standard: casi di epatite (sindrome di Gilbert dopo 18 giorni a dose standard, ipotesi di glucuronidazione ridotta; un caso del 1987 con correlazione tra concentrazione sierica e citolisi); un caso-controllo osservazionale in Pakistan riporta OR 3,7 (1,5-9,2) per anemia aplastica, confondibile. A dosi alte o prolungate (idatidosi): neutropenia reversibile in 1 paziente su 15 (regime ad alta dose per 6 settimane) e leucopenia in 1 su 8 (1,5 g/die per una media di 27 mesi); aplasia midollare in un marsupiale a 50 mg/kg/die (dose alta, animale). Le review indicano l'epatotossicità come possibile con uso prolungato; la mielosoppressione è descritta soprattutto per l'albendazolo.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "31423600",
+      "verificata": true
+     },
+     "prova": "casi e dati osservazionali, causalità incerta",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "3692093",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "6696172",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "6383765",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34475759",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "15181932",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34218593",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Farmacovigilanza: esiste uno studio di segnalazioni spontanee di reazioni avverse da antielmintici, incluso il mebendazolo, nel database francese 1985-1999 (243 casi; i dati specifici sul mebendazolo non sono nell'abstract); una revisione con ricerca in VigiBase riporta 6 casi di encefalopatia da benzimidazoli (albendazolo e mebendazolo) in loiasi, 2 decessi, non specifici del mebendazolo; agranulocitosi mebendazolo-specifica non trovata. VigiBase e FAERS non sono stati interrogati direttamente.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "14749518",
+      "verificata": true
+     },
+     "prova": "letto solo dall'agente di verifica",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41377593",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Gravidanza (uso antielmintico, non alte dosi): nei primi trimestri nessun aumento di esiti avversi alla nascita (9 studi con esposizione nel primo trimestre, di cui 5 con confronto degli esiti, non poolabili); malformazioni maggiori 1,8% contro 1,5% (OR 1,24, non significativo) in Sri Lanka, con raccomandazione di evitare il primo trimestre; malformazioni 5/150 contro 3/175 (P=0,478; coorte esposta di 192 gravidanze), con interruzioni volontarie 11,5% contro 1,6% (P<0,001). Dati animali di embriotossicità e dati a dosi antitumorali: non trovati.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "31071321",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "10209979",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "12548230",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "23028209",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Interazioni: la cimetidina aumenta la Cmax del mebendazolo e la sua concentrazione sierica; il ritonavir riduce l'AUC (revisione); il mebendazolo non altera la teofillina; in epatociti di maiale riduce l'attività di CYP3A in modo concentrazione-dipendente senza induzione. Nessun dato su anticoagulanti; metabolismo CYP umano specifico: non trovato.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "3663452",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "2979257",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "25691367",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "15096105",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "1674242",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Formulazione: nei modelli murini di glioma i polimorfi B e C prolungano la sopravvivenza e A no, con C che raggiunge concentrazioni cerebrali efficaci con meno effetti collaterali (25862759); la biodisponibilità orale del polimorfo C è 24% nel topo e 11% nel cane (29648826); le formulazioni del trial umano non sono sempre descritte; un confronto tra polimorfi nell'uomo in oncologia non è stato trovato.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "25862759",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29648826",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Tossicità animale a dosi antitumorali: vomito e diarrea nel cane a 100-200 mg/kg, non considerati seri; tossicità cronica (mesi) a dosi antitumorali in animale: non trovata.",
+     "livello": "animale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37701529",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Contraddizione: 'ben tollerato' o 'low toxicity' compare nelle review e in introduzioni di lavori preclinici, ma convive con eventi di grado 3-5 nel 18,6% di un braccio della fase II e con ALT/AST di grado 3 a 200 mg/kg; le review che parlano di bassa tossicità non citano dati cronici primari. La revisione sistematica del 2026 considera la tollerabilità 'accettabile' e l'efficacia 'modesta, incoerente e non conclusiva'.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42120351",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35747192",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33506200",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Non confondere con altri benzimidazoli: un caso di insufficienza epatica fulminante dopo auto-somministrazione di fenbendazolo e ivermectina in un paziente con LLC (RUCAM 3 per entrambi, causalità incerta; 43128397) e un caso di danno epatico da integratore non prescritto con ivermectina e fenbendazolo commercializzato per il cancro (43048427), entrambi fenbendazolo e non mebendazolo; sono segnalati qui come avvertenza sulla sicurezza di farmaci diversi, non come dati sul mebendazolo.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "43128397",
+      "verificata": true
+     },
+     "prova": "fenbendazolo, farmaco diverso",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "43048427",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "buchi": [
+    {
+     "domanda": "Se una variante di beta-tubulina o l'espressione di TUBB3 sposta l'IC50 del mebendazolo, lo spostamento è proporzionale a quello di nocodazolo e colchicina a pari riduzione misurata del polimero? E resta invariata la citotossicità dopo knockout dei bersagli non tubulinici (VEGFR2, DYRK1B, BCL2, GLI)? (Domanda corretta: 'dipende dalla tubulina, sì o no' è mal posta perché 'effetto citotossico' mescola più meccanismi e l'esito non è binario.)",
+     "verifica": "PARZIALMENTE FATTO: depolimerizzazione e IC50 riportate (PMID 21764822, 12479701 con confronto col nocodazolo solo sulla depolimerizzazione), effetti non tubulinici parzialmente separati (PMID 32753665: MEK-ERK specifico del mebendazolo; 31010428: DYRK1B; 25253417: VEGFR2 cell-free). NON TROVATO: knockdown di TUBB3 con mebendazolo (0 risultati; esiste il knockout CRISPR di TUBB4B in cellule umane di carcinoma epatico, PMID 36787097, senza spostamento dell'IC50), mutanti del sito benzimidazolico in cellule umane, confronto a parità di polimero con nocodazolo, colchicina e vinblastina, knockout dei bersagli non tubulinici. Le mutazioni dei nematodi (codoni 167, 198, 200) vanno mappate sulla TUBB umana prima dell'uso.",
+     "disegno": "Linee isogeniche umane (TUBB3 KO e sovraespressione; TUBB con mutazioni del sito benzimidazolico). Misure: vitalità a 72 h (IC50), frazione di tubulina polimerizzata, arresto mitotico (fosfo-istone H3). Comparatori: nocodazolo, colchicina, vinblastina a pari riduzione del polimero. Knockout separati dei bersagli non tubulinici.",
+     "falsificazione": "Se nelle cellule TUBB3-KO o mutate l'IC50 del mebendazolo cambia meno di 2 volte mentre quella del nocodazolo cambia almeno 5 volte a pari riduzione del polimero, l'effetto non dipende dalla tubulina come bersaglio principale; se lo spostamento è simile per tutti gli agenti, la dipendenza è confermata (soglie da fissare prima dell'esperimento)."
+    },
+    {
+     "domanda": "Con lo stesso saggio (mebendazolo marcato o SPR, a 37 °C), con beta-tubulina umana ricombinante purificata (TUBB3 e TUBB2) e beta-tubulina di nematode ricombinante, qual è il rapporto Kd parassita/umano e l'IC50 di polimerizzazione? (Domanda corretta: la letteratura confronta saggi diversi, citosol contro proteina purificata, colchicina contro mebendazolo marcato, 4 contro 37 °C, e il rapporto va da circa 2 a circa 400 volte.)",
+     "verifica": "PARZIALMENTE FATTO: Ki 1,9e-8 M contro 7,3e-6 M (250-400 volte, PMID 7388055) e 4,22 µM contro 8,0 µM (circa 2 volte, PMID 7335116) in conflitto; Ka di Haemonchus con dissociazione lenta contro rapida nei mammiferi (PMID 1459788); isotipi ricombinanti di Haemonchus con Kd di mebendazolo (11444621) senza comparatore umano. NON TROVATO: polimerizzazione comparata con tubulina umana purificata, struttura cristallografica o crio-EM di mebendazolo con tubulina umana (PMID 37947759 cita strutture con nocodazolo e mebendazolo senza specificare la specie; articolo primario non reperito), misure SPR o ITC su TUBB umana. Il docking non conta come misura.",
+     "disegno": "Stesso saggio e stessa temperatura su beta-tubulina umana ricombinante (TUBB2, TUBB3) e di nematode ricombinante (Haemonchus o Ascaris); controlli nocodazolo e colchicina nello stesso esperimento; Kd e IC50 di polimerizzazione.",
+     "falsificazione": "Un rapporto Kd (parassita/umano) inferiore a 5 con entrambi i metodi indica che la selettività non si spiega con l'affinità per la tubulina; un rapporto superiore a 50 concordante nei due metodi la sostiene."
+    },
+    {
+     "domanda": "La concentrazione libera di mebendazolo nel tessuto tumorale o nel liquor umano, allo steady state, supera l'IC50 di crescita misurata con proteine plasmatiche fisiologiche? (Domanda corretta: confrontare il plasma totale con una IC50 misurata senza proteine non è valido, e plasma, liquor e tessuto sono compartimenti diversi.)",
+     "verifica": "PARZIALMENTE FATTO: plasma umano misurato (261 ± 126 ng/mL a 200 mg/kg/die, 264 ± 120 ng/mL nella fase 2a; valori di una fase 1 pediatrica non riportati). NON TROVATO: concentrazione umana intratumorale o nel liquor, frazione libera quantitativa (query 'tumor tissue OR cerebrospinal fluid OR intratumoral', 'protein binding OR unbound'). Nel cane il liquor è 4-10% del plasma.",
+     "disegno": "Studio farmacocinetico allo steady state con campioni appaiati di plasma totale e libero (ultrafiltrazione), tessuto tumorale e liquor; misura del bersaglio nel tessuto (frazione polimerizzata).",
+     "falsificazione": "Se la concentrazione libera tumorale è sotto circa 30 ng/mL (circa 0,1 µM) nella maggioranza dei campioni con esposizione plasmatica comparabile, la concentrazione efficace in vitro non è raggiunta nel tessuto."
+    },
+    {
+     "domanda": "Nei pazienti trattati con mebendazolo, qual è la frequenza per grado CTCAE di eventi epatici ed ematologici di grado 3 o più, e come si rapporta all'esposizione misurata? (Domanda corretta: 'quali sono gli effetti collaterali' ammette una risposta solo in monoterapia ad alte dosi controllata, che non esiste.)",
+     "verifica": "PARZIALMENTE FATTO: eventi riportati in fasi 1 e 2 (PMID 33506200, 32400117, 41458919, 38234020, 35747192, 33903692) ma quasi tutti con chemioterapia e senza braccio senza mebendazolo; relazione esposizione-tossicità non significativa nel fase 1 con temozolomide; un caso con correlazione concentrazione-citolisi (3692093); segnale osservazionale per anemia aplastica (34475759). NON TROVATO: dati controllati di monoterapia ad alte dosi, dati di farmacovigilanza mebendazolo-specifici con frequenze (esiste uno studio di segnalazioni spontanee nel database francese, 14749518, ma i dati sul mebendazolo non sono nell'abstract; VigiBase e FAERS non interrogati direttamente), tabelle degli eventi avversi nel registro.",
+     "disegno": "Studio prospettico di sicurezza con CTCAE, emocromo e transaminasi settimanali, concentrazione di valle per paziente, analisi pre-specificata con modelli per dati ripetuti; interrogazione delle banche di farmacovigilanza.",
+     "falsificazione": "Pre-specificare una coorte in monoterapia sufficiente a stimare la frequenza di eventi epatici o ematologici di grado 3 o più con un IC 95% di ampiezza predefinita: se la frequenza osservata rientra nell'intervallo pre-specificato e non c'è associazione con l'esposizione (IC 95% dell'OR che include 1), la tossicità dose-dipendente è contraddetta."
+    },
+    {
+     "domanda": "Esiste un RCT con registrazione prospettica, braccio di controllo senza mebendazolo, potenza calcolata ed endpoint di sopravvivenza che dimostri efficacia clinica in un tumore? (Domanda corretta: la formulazione originale presupponeva che un trial avesse già dimostrato efficacia.)",
+     "verifica": "NON TROVATO come trial completato con quei requisiti. Piccoli RCT: 35385794 (40 pazienti, registrazione retrospettiva, endpoint di risposta). NCT04443049 (HCC con lenvatinib, 170 stimati, endpoint OS, registrato prima dell'avvio) ha stato UNKNOWN e nessuna pubblicazione. Glioma: nessun RCT con braccio senza mebendazolo (fase II randomizzata 35747192 senza controllo senza MBZ). Confronto dei polimorfi nell'uomo in oncologia: non trovato (solo animale 25862759, 29648826). La revisione sistematica 42120351 conclude per efficacia clinica modesta e incoerente.",
+     "disegno": "RCT multicentrico, in una sola indicazione (es. glioblastoma ricorrente), standard of care con placebo contro standard of care con mebendazolo (formulazione descritta, concentrazione plasmatica controllata), endpoint OS, stratificazione per ECOG; HR atteso 0,70, alfa 0,05 bilaterale, potenza 80%: circa 250 eventi (Schoenfeld, calcolo dell'agente); registrazione prima del primo arruolamento.",
+     "falsificazione": "Se l'IC 95% dell'HR per OS include 1 o il limite superiore supera 0,90 al termine pre-specificato, l'efficacia clinica è esclusa per quell'indicazione; l'analisi per protocollo non può sostituire l'intention-to-treat."
+    },
+    {
+     "domanda": "In cellule tumorali umane, a concentrazioni che non causano arresto mitotico, il mebendazolo riduce la captazione di 2-deossiglucosio e l'espressione di GLUT1 e HK2 in modo dose-dipendente, e l'effetto persiste in cellule resistenti alla tubulina? (Domanda corretta: la formulazione originale mescolava tre esperimenti, captazione in vitro, espressione genica e FDG-PET in vivo; la FDG-PET non separa l'effetto metabolico dalla riduzione della proliferazione.)",
+     "verifica": "PARZIALMENTE FATTO: alterazione di captazione, ATP e LDH in cellule gastriche (PMID 37473966, 'modulation' dell'espressione, HK2 non riportata, metodo di captazione non specificato nell'abstract); glicolisi e glutaminolisi ridotte in cellule VM-M3, in vitro (42302750); in nematodi misure dirette di captazione con mebendazolo (2633984, 2345031) e in cestodi solo dopo trattamento in vivo (1300057); in cellule Jurkat captazione come deplezione di glucosio nel terreno (33603987). NON TROVATO: misura con 2-deossiglucosio o FDG-PET con mebendazolo (0 risultati), separazione dalla tubulina (le review affermano il legame senza testarlo).",
+     "disegno": "Linee umane (gastrica, U87, U373, SF-188); captazione di 2-deossiglucosio o 2-NBDG a tempi definiti; qPCR e western di SLC2A1 e HK2; indice mitotico (fosfo-istone H3) per separare l'effetto antimitotico; controlli con nocodazolo o colchicina e con un farmaco non antitubulinico a effetto glicolitico noto; cellule resistenti alla tubulina o analogo senza legame alla tubulina.",
+     "falsificazione": "L'ipotesi è respinta se la captazione non cala a concentrazioni senza arresto mitotico o se l'effetto scompare nelle cellule resistenti alla tubulina; se persiste e il controllo non antitubulinico non lo mostra, l'indipendenza dalla tubulina è sostenuta."
+    }
+   ],
+   "parametri": [
+    {
+     "nome": "IC50 del mebendazolo in glioblastoma (linee)",
+     "stato": "misurato",
+     "valore": "0,1-0,3 µM",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21764822",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "IC50 in melanoma",
+     "stato": "misurato",
+     "valore": "0,32 µM (media)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "18667591",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "IC50 in DMG",
+     "stato": "misurato",
+     "valore": "102-958 nM",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "40667566",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Selettività di legame tubulina di nematode contro mammifero",
+     "stato": "discordante",
+     "valore": "da circa 2 a circa 400 volte secondo saggio e metodo (Ki 4,22 contro 8,0 µM in 7335116; 1,9e-8 contro 7,3e-6 M in 7388055); i due lavori divergono anche sul tipo di inibizione (competitiva contro non competitiva)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "7388055",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Biodisponibilità orale umana (dose tracciante)",
+     "stato": "misurato",
+     "valore": "17% (un soggetto, 7126419) e 22% (5 volontari, 3978023)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "7126419",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Concentrazione di valle allo steady state a 200 mg/kg/die (con temozolomide, testo completo letto da un agente)",
+     "stato": "misurato",
+     "valore": "261 ± 126 ng/mL (n=10)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Cmax medio nella fase 2a gastrointestinale (target 250-350 ng/mL)",
+     "stato": "misurato",
+     "valore": "264 ± 120 ng/mL (131-477); target raggiunto da 4 pazienti nel testo e 5 nell'abstract",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33903692",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Rapporto liquor/plasma nel cane",
+     "stato": "misurato",
+     "valore": "4-10%; Cmax liquor 8-21 ng/mL a 100-200 mg/kg",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37701529",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Concentrazione intratumorale o nel liquor umano",
+     "stato": "assente",
+     "valore": "nessun dato in tumore o liquor; tessuto cistico umano non tumorale (2 pazienti con idatidosi): 59,5-206,6 ng/g",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "7094986",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Frazione libera plasmatica (quantitativa)",
+     "stato": "assente",
+     "valore": "solo 'altamente legato alle proteine' in forma qualitativa",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "7094986",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "OS a 9 mesi nella fase II randomizzata (benchmark 55%)",
+     "stato": "misurato",
+     "valore": "36,6% (TMZ-MBZ) e 45% (CCNU-MBZ)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35747192",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Eventi di grado 3-5 nella fase II randomizzata",
+     "stato": "misurato",
+     "valore": "18,6% (8/43) con temozolomide e 9,5% (4/42) con CCNU; nessun decesso correlato",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "35747192",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "ALT/AST di grado 3 a 200 mg/kg/die",
+     "stato": "misurato",
+     "valore": "4 pazienti a 200 mg/kg/die (24 pazienti nello studio), reversibili",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "33506200",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "PFS media in monoterapia pediatrica",
+     "stato": "misurato",
+     "valore": "7,6 settimane (2-24)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "41458919",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "RCT con OS come endpoint, registrazione prospettica, controllo senza mebendazolo, risultati positivi",
+     "stato": "assente",
+     "valore": "nessuno trovato",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT04443049",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Frequenza controllata di eventi avversi in monoterapia ad alte dosi",
+     "stato": "assente",
+     "valore": "nessuna misura controllata trovata",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "42120351",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Rescue con tubulina mutata o knockdown di isotipi nelle cellule umane",
+     "stato": "assente",
+     "valore": "nessun esperimento trovato",
+     "fonte": null
+    }
+   ]
   }
  ]
 }
