@@ -1,0 +1,116 @@
+{
+ "titolo": "Asse RANKL/RANK nelle metastasi ossee: denosumab, bisfosfonati, integratori e molecole naturali",
+ "sottotitolo": "Rapporto di sintesi sistematica narrativa con sintesi quantitativa descrittiva",
+ "data": "2026-12-19",
+ "abstract": "Quesito. Qual è il ruolo causale dell'asse RANKL/RANK nelle metastasi ossee, quanto sono efficaci e sicuri denosumab e i bisfosfonati nel prevenirne le complicanze scheletriche, e quale evidenza esiste su integratori e molecole naturali come trattamento o integrazione? Metodi. Ricerca strutturata su PubMed e ClinicalTrials.gov, estrazione dei dati da abstract e record di registro riletti, classificazione per livello di prova (in vitro, ex vivo, animale, clinico, ipotesi) e tre giri di verifica delle fonti. Risultati. Il ruolo causale di RANKL nell'osteolisi è dimostrato in modelli animali; l'inibizione di RANKL con denosumab riduce il rischio di un primo evento scheletrico rispetto all'acido zoledronico in tre RCT di fase 3 (HR 0,82-0,84; stima combinata descrittiva 0,83, IC 95% 0,76-0,90) senza vantaggio di sopravvivenza globale né di progressione. Nei contesti adiuvanti il blocco di RANKL non ha ridotto le metastasi ossee in D-CARE (HR 0,97). Per integratori e molecole naturali l'evidenza sulle metastasi ossee è esclusivamente preclinica; non è stato reperito alcun RCT concluso con esiti scheletrici; i segnali clinici riguardano soprattutto la sicurezza. Conclusioni. La catena causale è dimostrata fino all'evento scheletrico, non fino alla sopravvivenza; per gli integratori vale l'assenza di prova, che non equivale a prova di assenza. Il rapporto non contiene raccomandazioni terapeutiche.",
+ "introduzione": "Le metastasi ossee sono una causa importante di morbilità nei tumori della mammella, della prostata, del polmone e in altri tumori solidi e nel mieloma. L'asse RANKL/RANK/OPG regola la formazione degli osteoclasti: RANKL, prodotto da osteoblasti e cellule stromali, attiva RANK sui precursori osteoclastici; l'osteoprotegerina (OPG) è il recettore esca. Nelle metastasi ossee il riassorbimento osseo libera fattori di crescita che sostengono il tumore (circolo vizioso). Denosumab, anticorpo anti-RANKL, e i bisfosfonati (acido zoledronico, pamidronato, clodronato) sono i farmaci modificanti l'osso usati per ridurre gli eventi scheletrici (SRE). Questo rapporto verifica l'affermazione di partenza (RANKL/RANK guida le metastasi ossee, i farmaci attuali ne bloccano l'effetto, gli integratori possono integrare la cura) invece di assumerla.",
+ "metodi_specifici": [
+  "Quesito PICO. Popolazione: pazienti con metastasi ossee da tumore solido o mieloma e modelli preclinici corrispondenti. Intervento: denosumab, bisfosfonati, integratori e molecole naturali. Confronto: placebo, nessun trattamento o altro farmaco modificante l'osso. Esiti: eventi scheletrici, dolore, sopravvivenza, sicurezza (ONJ, ipocalcemia), marcatori di turnover.",
+  "Banche dati: PubMed (via interfaccia di recupero dei metadati) e registro ClinicalTrials.gov (API v2). Ricerche per parole chiave e per identificativo (PMID, NCT), senza filtri di lingua in fase di ricerca. Data dell'ultima ricerca: 19 dicembre 2026.",
+  "Selezione: criteri di inclusione per RCT di fase 3 con farmaci modificanti l'osso nelle metastasi ossee, analisi combinate e revisioni sistematiche, lavori preclinici sul meccanismo, studi su integratori e molecole naturali in qualsiasi livello di prova, record di registro per trial terminati, ritirati o non pubblicati. Esclusi i lavori ritrattati (ad esempio PMID 25311221, non usato).",
+  "Estrazione: HR, intervalli di confidenza, percentuali, numerosità e stato del registro riportati nell'abstract o nel record; il testo integrale non è stato letto per la maggior parte delle fonti."
+ ],
+ "risultati": [
+  {
+   "h": "Ruolo causale dell'asse RANKL/RANK",
+   "p": "RANKL (identico a ODF/TRANCE) è il ligando essenziale degli osteoclasti: i topi privi di RANKL o di RANK mostrano osteopetrosi grave (PMID 9950424, 10500098). In un modello murino di metastasi ossea mammaria il blocco di RANKL con OPG-Fc riduce osteolisi e carico tumorale e migliora la sopravvivenza (18064531). Le cellule tumorali RANK+ migrano verso RANKL e il blocco con OPG riduce il carico tumorale nell'osso ma non in altri organi in un modello di melanoma (16572175); RANK sovraespresso in MDA-MB-231 aumenta la crescita ossea e il blocco di RANKL la riduce più dell'acido zoledronico (24272640). Il livello di prova è animale e in vitro. Esistono vie osteolitiche RANKL-indipendenti documentate in modelli preclinici (IL-8, IBSP, KRT13: 16322249, 39052477, 27835867), e non è stabilito se il RANKL rilevante derivi dal tumore o dallo stroma."
+  },
+  {
+   "h": "Denosumab e bisfosfonati nelle metastasi ossee: sintesi quantitativa descrittiva",
+   "p": "Tre RCT di fase 3 identici nel disegno confrontano denosumab con acido zoledronico sul tempo al primo SRE: mammella (21060033), prostata resistente alla castrazione (21353695), altri tumori solidi e mieloma (21343556). La tabella e il grafico a foresta riportano gli HR pubblicati; la stima combinata a effetti fissi con metodo inverso della varianza (calcolo descrittivo di questo rapporto, dagli IC pubblicati) è coerente con l'analisi combinata a livello di paziente (22975218: HR 0,83; 0,76-0,90). Nessun RCT ha mostrato un vantaggio di sopravvivenza globale (analisi combinata, network meta-analisi della prostata 33270906: mortalità RR 0,90 e 0,93 non significative), e l'effetto sulle metastasi viscerali non ha un endpoint dedicato. Il trial NCT02129699 in NSCLC (OS HR 0,96) è stato terminato per arruolamento lento ed è non conclusivo."
+  },
+  {
+   "h": "Contesti adiuvanti e di prevenzione",
+   "p": "Denosumab ha ritardato la prima metastasi ossea in CRPC non metastatico (22093187: sopravvivenza libera da metastasi ossee 29,5 vs 25,2 mesi, HR 0,85; OS HR 1,01), ma non ha ridotto le metastasi ossee in D-CARE (31806543: HR 0,97; trial terminato per decisione dello sponsor, non per sicurezza). ABCSG-18 ha dato fratture ridotte (HR 0,50) e un segnale descrittivo su DFS (HR 0,82-0,83) in una popolazione diversa (26040499, 30795951, 38319865). L'acido zoledronico adiuvante (AZURE, 21995387) e il clodronato (NSABP B-34, 22704583) non hanno migliorato la DFS. Questi dati non sono trasferibili alle metastasi ossee."
+  },
+  {
+   "h": "Intervalli di somministrazione e sospensione",
+   "p": "Acido zoledronico ogni 12 settimane non è risultato inferiore all'intervallo ogni 4 settimane per la proporzione di pazienti con almeno un SRE in 2 anni (28030702, aperto). Il trial di non inferiorità di denosumab q12w vs q4w (NCT02051218) è terminato senza pubblicazione peer-reviewed; dati di congresso sono riportati da una rassegna secondaria (HR 1,023, IC 90% 0,874-1,197; non riletti alla fonte). REaCT-Hold (43191931) ha mostrato non inferiorità della de-escalation a ogni 24 settimane dopo almeno 2 anni sui coendpoint di funzione fisica e dolore (n=240, soprattutto mammella). Per la sospensione di denosumab esistono solo serie retrospettive."
+  },
+  {
+   "h": "Sicurezza",
+   "p": "L'osteonecrosi della mandibola (ONJ) è stata del 2,0% vs 1,4% (mammella) e del 2% vs 1% (CRPC) con denosumab vs acido zoledronico, e 5% vs meno dell'1% con dosi frequenti in contesto adiuvante; l'ipocalcemia è più frequente con denosumab (13% vs 6% in CRPC); reazioni di fase acuta e danno renale sono più frequenti con acido zoledronico. Calcio e vitamina D erano fortemente raccomandati nei protocolli pivotali; non sono stati testati contro placebo sugli esiti scheletrici."
+  },
+  {
+   "h": "Integratori e molecole naturali",
+   "p": "Per melatonina (33452455: riduce RANKL tumorale e lesioni osteolitiche nel topo), resveratrolo e curcumina (32506808, deconiugazione ossea), EGCG (35348430, osteosarcoma), quercetina (30978523, in vitro) l'evidenza è preclinica. Non è stato reperito alcun RCT concluso con SRE o fratture come esito primario per integratori nelle metastasi ossee; i candidati sono NCT06023420 (formula di erbe, fase 1/2, stato UNKNOWN, senza risultati) e il protocollo di un RCT con granuli di erbe cinesi (42371923). Calcio e vitamina D oltre la profilassi sono stati studiati in una fase 2 a braccio singolo senza effetto sui marcatori di riassorbimento (19918922). I dati clinici più solidi riguardano la sicurezza: danno epatico da estratti di tè verde (27677775), più secondi tumori durante supplementazione antiossidante in radioterapia (15812073) con meno tossicità acuta (16027437), segnali preclinici sfavorevoli per gli isoflavoni della soia (25749878). Le linee guida SIO/ASCO non trovano prove forti per gli integratori nel gestire gli effetti del trattamento (29889605, 28436999)."
+  }
+ ],
+ "discussione": "La catena RANKL → osteoclasto → osteolisi → evento scheletrico è sostenuta da prova animale e, per l'esito scheletrico, da RCT di fase 3. Il passaggio successivo (evento scheletrico → sopravvivenza o progressione) non è dimostrato: gli RCT non hanno mostrato vantaggio di sopravvivenza e i trial di prevenzione e adiuvanti sono contraddittori. Il blocco di RANKL risulta quindi un trattamento di supporto sul danno scheletrico più che un trattamento oncologico dimostrato. Restano aperte la rilevanza dell'RANK tumorale nell'uomo, la resistenza mediata da vie RANKL-indipendenti, la durata ottimale e la sospensione. Per integratori e molecole naturali, l'assenza di RCT non equivale a inefficacia: l'evidenza è semplicemente insufficiente, e ciò vale anche per la sicurezza, dove i dati disponibili segnalano rischi senza un beneficio dimostrato.",
+ "conclusioni": [
+  "L'affermazione di partenza è confermata in parte: il ruolo di RANKL nell'osteolisi è dimostrato; l'effetto antitumorale diretto e il beneficio di sopravvivenza non lo sono.",
+  "Denosumab e acido zoledronico riducono gli eventi scheletrici; denosumab modestamente di più (HR combinato 0,83), con profilo di sicurezza diverso.",
+  "Integratori e molecole naturali: nessuna prova clinica di efficacia scheletrica nelle metastasi ossee; alcuni rischi documentati.",
+  "Domande aperte: interazione biomarcatore (RANK/RANKL) × trattamento, sopravvivenza come endpoint primario, durata e sospensione, integratori in RCT dedicati."
+ ],
+ "valutazione_metodo": "Per ogni domanda il rapporto formula un giudizio oggettivo, cioè fondato solo sui dati rilevati e riletti, e assegna una certezza dell'evidenza (alta, moderata, bassa, molto bassa, non valutabile) con criteri ispirati a GRADE: disegno, coerenza dei risultati, precisione degli intervalli, rischio di bias noto dagli abstract, evidenza indiretta e bias di pubblicazione. Non è una valutazione GRADE formale, perché mancano la valutazione del rischio di bias con strumenti dedicati e la lettura dei testi integrali. Il giudizio non indica quale scelta sia preferibile per un singolo paziente.",
+ "valutazione": [
+  {
+   "domanda": "RANKL è necessario per l'osteoclastogenesi ed è coinvolto nell'osteolisi tumorale?",
+   "giudizio": "Sì per l'osteoclastogenesi (knockout di RANKL e RANK: osteopetrosi). Per l'osteolisi tumorale il coinvolgimento è dimostrato in modelli murini e confermato indirettamente dall'efficacia clinica di denosumab sugli eventi scheletrici.",
+   "certezza": "Alta per l'osteoclastogenesi; moderata per l'osteolisi tumorale",
+   "motivazione": "Prova genetica coerente in più laboratori; per il tumore, modelli animali coerenti ma con modelli e linee cellulari limitati e vie RANKL-indipendenti documentate."
+  },
+  {
+   "domanda": "Le cellule tumorali RANK+ sono guidate direttamente da RANKL nell'uomo?",
+   "giudizio": "Non dimostrato nell'uomo. Il dato esiste in modelli animali e in vitro; nessuna analisi di interazione biomarcatore × trattamento riletta.",
+   "certezza": "Molto bassa",
+   "motivazione": "Solo preclinico, RANK sovraespresso in alcuni modelli, risultati non generalizzati; l'analisi secondaria di NCT02129699 è discordante e non conclusiva."
+  },
+  {
+   "domanda": "Denosumab riduce gli eventi scheletrici rispetto a acido zoledronico?",
+   "giudizio": "Sì, con un beneficio relativo modesto (primo SRE: HR combinato 0,83, riduzione relativa del 17%; il guadagno mediano riportato nell'analisi combinata è 8,2 mesi). La superiorità non è stata confermata nel trial su altri tumori solidi e mieloma (non inferiorità).",
+   "certezza": "Alta",
+   "motivazione": "Tre RCT doppio-cieco di fase 3 con disegno identico, risultati coerenti, IC stretti; limiti: stesso sponsor e endpoint composito."
+  },
+  {
+   "domanda": "Denosumab o i bisfosfonati migliorano la sopravvivenza globale nelle metastasi ossee?",
+   "giudizio": "Non dimostrato. Nessuna differenza di sopravvivenza tra denosumab e acido zoledronico; il confronto con nessun trattamento in questa indicazione non è stato ricercato in questa scheda. Un beneficio fino al 20% non è escluso dai dati disponibili.",
+   "certezza": "Moderata per l'assenza di differenza tra i due farmaci; non valutabile per il confronto con nessun trattamento",
+   "motivazione": "Sopravvivenza era endpoint secondario; NCT02129699 (OS HR 0,96) è terminato per arruolamento lento; network meta-analisi della prostata con IC ampi."
+  },
+  {
+   "domanda": "Il blocco di RANKL previene o ritarda le metastasi ossee o ha un effetto antitumorale?",
+   "giudizio": "Non confermato in generale. In CRPC non metastatico ritarda la metastasi ossea di circa 4 mesi senza effetto sulla sopravvivenza; in D-CARE (adiuvante mammella ad alto rischio) nessun effetto sulla sopravvivenza libera da metastasi ossee. Il segnale di ABCSG-18 sulla DFS è descrittivo e in una popolazione diversa.",
+   "certezza": "Alta per D-CARE (nessun effetto); moderata per CRPC non metastatico; bassa per ABCSG-18",
+   "motivazione": "RCT ampi e a doppio cieco, ma con risultati discordanti tra contesti; il segnale di ABCSG-18 non era controllato per molteplicità."
+  },
+  {
+   "domanda": "Quali sono i rischi principali dei farmaci modificanti l'osso?",
+   "giudizio": "Ipocalcemia più frequente con denosumab (13% vs 6% in CRPC); ONJ 1-2% nei trial metastatici e fino al 5% con dosi frequenti in contesto non metastatico o adiuvante; reazioni di fase acuta e danno renale più frequenti con acido zoledronico. Il rischio di ONJ dipende dalla durata e dal comparatore.",
+   "certezza": "Moderata",
+   "motivazione": "Eventi avversi registrati in RCT ma con definizioni, durate e popolazioni diverse; per ONJ oltre 2-3 anni e per fratture atipiche prevalgono serie retrospettive."
+  },
+  {
+   "domanda": "Si può ridurre la frequenza di somministrazione senza perdere efficacia?",
+   "giudizio": "Per l'acido zoledronico ogni 12 settimane non risulta inferiore sulla proporzione di pazienti con almeno un SRE a 2 anni (RCT aperti). Per denosumab ogni 12 settimane mancano dati pubblicati con pari-revisione (solo dati di congresso da fonte secondaria). La de-escalation a ogni 24 settimane dopo almeno 2 anni (REaCT-Hold) è non inferiore su funzione e dolore, ma l'esito primario non è un evento scheletrico.",
+   "certezza": "Moderata per zoledronato; bassa per denosumab",
+   "motivazione": "Studi aperti, margini di non inferiorità ampi, numerosità limitata per la prostata, nessuna pubblicazione peer-reviewed del trial su denosumab."
+  },
+  {
+   "domanda": "Cosa succede dopo la sospensione di denosumab nelle metastasi ossee?",
+   "giudizio": "Segnale di aumento degli eventi scheletrici dopo la sospensione in serie retrospettive, confondibile con la progressione di malattia. Nessuno studio prospettivo.",
+   "certezza": "Molto bassa",
+   "motivazione": "Serie retrospettive monocentriche, piccole, senza controlli prospettici."
+  },
+  {
+   "domanda": "Integratori e molecole naturali riducono gli eventi scheletrici nelle metastasi ossee o migliorano l'efficacia dei trattamenti?",
+   "giudizio": "Non dimostrato. Nessun RCT concluso con esiti scheletrici; l'evidenza è esclusivamente preclinica (modelli animali e in vitro, spesso in osteosarcoma o in linee cellulari) per melatonina, EGCG, quercetina e polifenoli. L'assenza di prova non è prova di inefficacia, ma non consente di dire che funzionino.",
+   "certezza": "Molto bassa (non valutabile come efficacia clinica)",
+   "motivazione": "Solo preclinico, bassa biodisponibilità dichiarata, modelli non sovrapponibili alle metastasi ossee umane, nessun RCT; protocolli di RCT registrati o pubblicati senza risultati."
+  },
+  {
+   "domanda": "Quali segnali di rischio emergono per integratori e molecole naturali?",
+   "giudizio": "Documentati rischi in contesti diversi dalle metastasi ossee: epatotossicità da estratti di tè verde (serie di integratori), più secondi tumori primari durante supplementazione antiossidante in radioterapia con minore tossicità acuta, segnale sfavorevole preclinico per gli isoflavoni. Le linee guida SIO/ASCO non trovano prove forti a favore degli integratori per gestire gli effetti del trattamento.",
+   "certezza": "Bassa",
+   "motivazione": "Casi, serie di danno epatico e un RCT in testa e collo; evidenza indiretta rispetto alle metastasi ossee; interazioni con anticoagulanti, calcio e prostata, soia e inibitori dell'aromatasi non verificate."
+  }
+ ],
+ "valutazione_sintesi": [
+  "Il blocco della via RANKL è efficace nel ridurre gli eventi scheletrici delle metastasi ossee, con certezza alta e beneficio relativo modesto rispetto all'acido zoledronico; la prova non si estende alla sopravvivenza, alle metastasi viscerali o all'effetto antitumorale, per i quali i dati sono negativi o non conclusivi.",
+  "Il rapporto tra beneficio e rischio dipende dall'esito considerato: gli eventi scheletrici diminuiscono, mentre ipocalcemia e ONJ aumentano con denosumab; il giudizio sul singolo caso richiede la valutazione clinica e non può derivare da questo rapporto.",
+  "La parte più incerta riguarda intervalli, durata e sospensione, dove mancano dati pubblicati da RCT per denosumab.",
+  "Per integratori e molecole naturali non esiste evidenza clinica di efficacia nelle metastasi ossee; i dati disponibili sono preclinici e quelli clinici disponibili segnalano soprattutto rischi in altri contesti. Il giudizio oggettivo è di evidenza insufficiente, non di inefficacia dimostrata.",
+  "Limiti che riducono la fiducia nelle conclusioni: ricerca non sistematica, dati estratti da abstract, nessuna valutazione formale del rischio di bias, assenza di confronto con placebo non ricercato per i farmaci standard."
+ ]
+}

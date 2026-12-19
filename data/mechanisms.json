@@ -17070,7 +17070,7 @@
   {
    "id": "rankl_rank_metastasi_ossee",
    "name": "Asse RANKL/RANK nelle metastasi ossee: denosumab, bisfosfonati e integratori",
-   "note": "Bozza v0. Affermazione di partenza: RANKL/RANK guida le metastasi ossee e i farmaci attuali (denosumab, bisfosfonati) ne bloccano l'effetto; gli integratori possono integrare la cura. Verdetto: (1) il ruolo di RANKL è dimostrato nell'osteolisi (animale e clinico per gli eventi scheletrici) e parzialmente per l'effetto diretto sui tumori RANK+ (animale); (2) denosumab e acido zoledronico riducono gli eventi scheletrici (denosumab modestamente di più) senza dimostrare vantaggio di sopravvivenza; (3) per gli integratori e le molecole naturali l'evidenza sulle metastasi ossee è preclinica (resveratrolo, EGCG, quercetina, melatonina, boswellia, withaferina A, curcumina nativa) e nessun RCT con esiti scheletrici è stato reperito; il dato clinico più solido riguarda i rischi (epatotossicità da tè verde (27677775; i casi con curcuma non sono verificati), antiossidanti ad alte dosi in radioterapia). Nessun consiglio terapeutico. Fonte riletta = verificata; il resto 'non verificata'. Giri 2 e 3 da completare.",
+   "note": "Affermazione di partenza: RANKL/RANK guida le metastasi ossee e i farmaci attuali (denosumab, bisfosfonati) ne bloccano l'effetto; gli integratori possono integrare la cura. Verdetto: (1) il ruolo di RANKL è dimostrato nell'osteolisi (animale e clinico per gli eventi scheletrici) e parzialmente per l'effetto diretto sui tumori RANK+ (animale); (2) denosumab riduce gli eventi scheletrici rispetto all'acido zoledronico (HR 0,82-0,84) senza dimostrare vantaggio di sopravvivenza; l'evidenza che zoledronato e denosumab siano superiori a nessun trattamento (placebo nelle metastasi ossee) non è stata ricercata in questa scheda; (3) per integratori e molecole naturali l'evidenza sulle metastasi ossee è preclinica (melatonina, EGCG e quercetina in osteosarcoma o in vitro; polifenoli e deconiugazione ossea) e nessun RCT concluso con esiti scheletrici è stato reperito; il dato clinico più solido riguarda i rischi (epatotossicità da estratti di tè verde, antiossidanti in radioterapia). Nessun consiglio terapeutico. Rendiconto di verifica: 43 PMID e 14 record NCT segnati verificata (riletti da me 28 PMID e 12 NCT nel giro 1; gli altri confrontati con titolo e abstract o record da un controllo indipendente nel giro 2); 5 PMID e 2 NCT restano non verificati (compaiono come fonte secondaria o dato di congresso); giro 3 su affermazioni negative e registro fatto, con smentite parziali recepite (REaCT-Hold, REDUSE da congresso, NCT06023420 con SRE come esito primario registrato). Limite: testi integrali non letti; ricerche per parole chiave non sistematiche.",
    "normale": [
     {
      "testo": "Verdetto sulla premessa: RANKL/RANK è un asse causale dimostrato per l'osteoclastogenesi normale e, in modelli animali, per l'osteolisi tumorale; non è dimostrato che sia l'unico motore delle metastasi ossee né che il RANKL rilevante derivi dalle cellule tumorali piuttosto che dallo stroma.",
@@ -17161,7 +17161,7 @@
      ]
     },
     {
-     "testo": "Lacuna: espressione di RANK/RANKL in tessuto umano di metastasi ossee e sua relazione con la prognosi non sono stabilite da fonti riletterate in questa scheda.",
+     "testo": "Lacuna: espressione di RANK/RANKL in tessuto umano di metastasi ossee e sua relazione con la prognosi non sono stabilite da fonti rilette in questa scheda.",
      "livello": "ipotesi",
      "fonte": null
     }
@@ -17235,7 +17235,7 @@
     "voci": [
      {
       "testo": "Vie osteolitiche RANKL-indipendenti documentate in preclinico (IL-8, IBSP/Rac1, KRT13); nessun test prospettivo di resistenza a denosumab o di combinazioni con inibitori di queste vie (ricerche per parole chiave, non sistematiche).",
-      "livello": "in_vitro",
+      "livello": "animale",
       "fonte": {
        "tipo": "PMID",
        "id": "16322249",
@@ -17282,14 +17282,11 @@
      {
       "testo": "Inibitori di Src, catepsina K (odanacatib), DKK1/sclerostina, endotelina-1: vie parallele studiate soprattutto in preclinico o con marcatori di turnover; odanacatib in fase 2 ha ridotto un marcatore ma non ha esiti clinici.",
       "livello": "ipotesi",
-      "fonte": null,
-      "altre_fonti": [
-       {
-        "tipo": "PMID",
-        "id": "21147688",
-        "verificata": true
-       }
-      ]
+      "fonte": {
+       "tipo": "PMID",
+       "id": "21147688",
+       "verificata": true
+      }
      }
     ]
    },
@@ -17392,7 +17389,7 @@
     {
      "composto": "Denosumab 60 mg con inibitori dell'aromatasi (ABCSG-18)",
      "bersaglio": "RANKL",
-     "fase": "Fase 3, NCT00556374, n=3420",
+     "fase": "Fase 3, NCT00556374, n=3420 analizzati (3425 arruolati)",
      "esito": "Fratture cliniche HR 0,50 (0,39-0,65); analisi finale DFS HR 0,83 (0,71-0,97), OS HR 0,80 (0,64-1,01), DFS considerata descrittiva nell'analisi precedente (HR 0,82)",
      "ragione": "Popolazione senza metastasi, endpoint di fratture da terapia: non sovrapponibile alle metastasi ossee",
      "fonte": {
@@ -17708,7 +17705,7 @@
      "fonte": null
     },
     {
-     "testo": "Beneficio: riduzione relativa del primo SRE di circa il 17-18% con denosumab rispetto a zoledronato (HR 0,82-0,84 nei tre trial); non c'è vantaggio di sopravvivenza né di progressione.",
+     "testo": "Beneficio: riduzione relativa del primo SRE di circa il 16-18% con denosumab rispetto a zoledronato (HR 0,82-0,84 nei tre trial); non c'è vantaggio di sopravvivenza né di progressione.",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
@@ -17775,10 +17772,26 @@
      ]
     },
     {
-     "testo": "Sospensione di denosumab: dati osservazionali retrospettivi indicano un aumento degli eventi scheletrici dopo la sospensione (picco a 12-15 mesi in una serie n=78); nessuno studio prospettivo reperito.",
+     "testo": "Sospensione di denosumab: dati osservazionali retrospettivi indicano un aumento degli eventi scheletrici dopo la sospensione (picco a 12-15 mesi in una serie n=78, 41142931; altre serie n=30 e n=1414); nessuno studio prospettivo reperito.",
      "livello": "clinico",
-     "fonte": null,
-     "inferenza": "Segnale proveniente da serie retrospettive; l'effetto 'rebound' è documentato in osteoporosi, non dimostrato nelle metastasi."
+     "fonte": {
+      "tipo": "PMID",
+      "id": "41142931",
+      "verificata": false
+     },
+     "inferenza": "Segnale proveniente da serie retrospettive; l'effetto 'rebound' è documentato in osteoporosi, non dimostrato nelle metastasi.",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40098428",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "35378840",
+       "verificata": false
+      }
+     ]
     },
     {
      "testo": "Linee guida: ASCO-CCO 2017 (mammella con metastasi ossee) afferma che le pazienti vanno trattate con un farmaco modificante l'osso (opzioni: denosumab, pamidronato, zoledronato) e valuta modesto l'effetto analgesico; evidenza insufficiente per preferire un agente sull'altro.",
@@ -17849,7 +17862,24 @@
      "domanda": "La sospensione di denosumab aumenta SRE, fratture vertebrali o ipercalcemia nelle metastasi ossee? (Riformulata: separare effetto della sospensione dal rischio di ONJ, che cresce con la durata.)",
      "verifica": "PARZIALMENTE FATTO: serie retrospettive (n=30-78 e un database n=1414); nessuno studio prospettivo sulla sospensione completa (REaCT-Hold riduce la frequenza, non sospende)",
      "disegno": "Coorte prospettica con continuazione vs sospensione dopo ≥12 mesi di terapia, imaging e CTX standardizzati",
-     "falsificazione": "Respinta se il rapporto dei tassi post vs in terapia ha IC che include 1 con potenza o se l'aumento si spiega con la progressione"
+     "falsificazione": "Respinta se il rapporto dei tassi post vs in terapia ha IC che include 1 con potenza o se l'aumento si spiega con la progressione",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41142931",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "40098428",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "35378840",
+       "verificata": false
+      }
+     ]
     },
     {
      "domanda": "Esiste un RCT con esiti scheletrici di un integratore o molecola naturale in metastasi ossee? (Domanda spezzata: D5a metastasi ossee; D5b perdita ossea da inibitori dell'aromatasi o ADT, popolazione diversa.)",
@@ -17860,6 +17890,16 @@
       {
        "tipo": "NCT",
        "id": "NCT06023420",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "42371923",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "19918922",
        "verificata": true
       }
      ]
@@ -17890,6 +17930,16 @@
        "tipo": "PMID",
        "id": "27835867",
        "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT03869762",
+       "verificata": false
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02758132",
+       "verificata": false
       }
      ]
     },
@@ -17914,7 +17964,17 @@
     {
      "nome": "Differenza di sopravvivenza globale (denosumab vs zoledronato)",
      "stato": "misurato",
-     "valore": "Simile; HR 1,01 (CRPC non metastatico, vs placebo)",
+     "valore": "Simile nell'analisi combinata dei tre trial",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "22975218",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Sopravvivenza globale, denosumab vs placebo (CRPC non metastatico)",
+     "stato": "misurato",
+     "valore": "HR 1,01 (non diverso)",
      "fonte": {
       "tipo": "PMID",
       "id": "22093187",
@@ -17922,9 +17982,9 @@
      }
     },
     {
-     "nome": "Incidenza di ONJ (denosumab, contesto metastatico)",
-     "stato": "discordante",
-     "valore": "2,0% (mammella), 2% (CRPC), 5% (adiuvante frequente)",
+     "nome": "Incidenza di ONJ con denosumab (contesti e schedule diversi)",
+     "stato": "misurato",
+     "valore": "2,0% (mammella), 2% (CRPC, metastatico, vs 1% zoledronato), 5% (CRPC non metastatico e adiuvante con dosi frequenti)",
      "fonte": {
       "tipo": "PMID",
       "id": "21353695",
@@ -17963,7 +18023,8 @@
       "verificata": true
      }
     }
-   ]
+   ],
+   "report": "reports/rankl_rank_metastasi_ossee.pdf"
   }
  ]
 }

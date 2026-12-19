@@ -1,6 +1,6 @@
 /* OncoPlatform · service worker: apre il sito e le schede anche senza connessione.
    Aumentare VERSIONE quando cambiano i file dell'app (non serve per i soli dati). */
-const VERSIONE = "onco-1.0.0";
+const VERSIONE = "onco-1.1.0";
 const BASE = ["./", "./index.html", "./style.css", "./app.js", "./pwa.js", "./manifest.webmanifest",
   "./data/mechanisms.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-192.png",
   "./icon-maskable-512.png", "./apple-touch-icon.png", "./favicon-32.png"];

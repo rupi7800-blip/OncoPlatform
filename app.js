@@ -127,6 +127,7 @@ function render(m){
   };
   $('#nav').innerHTML = SECTIONS.map(([k,t])=>`<a href="#${k}">${esc(t.split('. ').pop())}</a>`).join('');
   $('#main').innerHTML = (m.note?`<div class="note">${esc(m.note)}</div>`:'') +
+    (m.report?`<div class="note"><strong>Rapporto di sintesi (PDF, simil-metanalisi):</strong> <a href="${esc(m.report)}" download>Scarica il PDF</a> · <a href="${esc(m.report)}" target="_blank" rel="noopener">Apri</a><br><span class="meta">Metodi, risultati, valutazione oggettiva, limiti e vantaggi. Non contiene raccomandazioni terapeutiche.</span></div>`:'') +
     SECTIONS.map(([k,t])=>`<section id="${k}"><h2>${esc(t)}</h2>${html[k]}</section>`).join('');
   syncFav();
 }
