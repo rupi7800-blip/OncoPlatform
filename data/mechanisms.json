@@ -17070,7 +17070,7 @@
   {
    "id": "rankl_rank_metastasi_ossee",
    "name": "Asse RANKL/RANK nelle metastasi ossee: denosumab, bisfosfonati e integratori",
-   "note": "Affermazione di partenza: RANKL/RANK guida le metastasi ossee e i farmaci attuali (denosumab, bisfosfonati) ne bloccano l'effetto; gli integratori possono integrare la cura. Verdetto: (1) il ruolo di RANKL è dimostrato nell'osteolisi (animale e clinico per gli eventi scheletrici) e parzialmente per l'effetto diretto sui tumori RANK+ (animale); (2) denosumab riduce gli eventi scheletrici rispetto all'acido zoledronico (HR 0,82-0,84) senza dimostrare vantaggio di sopravvivenza; rispetto a nessun trattamento (placebo) i bisfosfonati hanno RCT che riducono gli eventi scheletrici in mammella (Cochrane RR 0,86, certezza alta), mieloma (RR 0,74, moderata) e CRPC con acido zoledronico, con risultato misto nei tumori solidi non mammari e negativo in prostata sensibile alla castrazione (CALGB 90202), mentre per denosumab non esiste un RCT placebo-controllato con potenza sugli eventi scheletrici in metastasi ossee accertate (DENIM n=6) e il vantaggio è stimato solo indirettamente (NMA, certezza bassa per la prostata); l'effetto su sopravvivenza non è dimostrato e quello sul dolore è incerto; (3) per integratori e molecole naturali l'evidenza sulle metastasi ossee è preclinica (melatonina, EGCG e quercetina in osteosarcoma o in vitro; polifenoli e deconiugazione ossea) e nessun RCT concluso con esiti scheletrici è stato reperito; il dato clinico più solido riguarda i rischi (epatotossicità da estratti di tè verde, antiossidanti in radioterapia). Nessun consiglio terapeutico. Rendiconto di verifica: 62 PMID e 16 record NCT segnati verificata (riletti da me 52 PMID e 15 NCT nel giro 1; gli altri confrontati con titolo e abstract o record da un controllo indipendente nel giro 2); 5 PMID e 2 NCT restano non verificati (compaiono come fonte secondaria o dato di congresso); giro 3 su affermazioni negative e registro fatto, con smentite parziali recepite (REaCT-Hold, REDUSE da congresso, NCT06023420 con SRE come esito primario registrato). Limite: testi integrali non letti; ricerche per parole chiave non sistematiche.",
+   "note": "Affermazione di partenza: RANKL/RANK guida le metastasi ossee e i farmaci attuali (denosumab, bisfosfonati) ne bloccano l'effetto; gli integratori possono integrare la cura. Verdetto: (1) il ruolo di RANKL è dimostrato nell'osteolisi (animale e clinico per gli eventi scheletrici) e parzialmente per l'effetto diretto sui tumori RANK+ (animale); (2) denosumab riduce gli eventi scheletrici rispetto all'acido zoledronico (HR 0,82-0,84) senza dimostrare vantaggio di sopravvivenza; rispetto a nessun trattamento (placebo) i bisfosfonati hanno RCT che riducono gli eventi scheletrici in mammella (Cochrane RR 0,86, certezza alta), mieloma (RR 0,74, moderata) e CRPC con acido zoledronico, con risultato misto nei tumori solidi diversi da mammella e prostata e negativo in prostata sensibile alla castrazione (CALGB 90202), mentre per denosumab non esiste un RCT placebo-controllato con potenza sugli eventi scheletrici in metastasi ossee accertate (DENIM n=6) e il vantaggio è stimato solo indirettamente (NMA, certezza bassa per la prostata); l'effetto su sopravvivenza non è dimostrato e quello sul dolore è incerto; (3) per integratori e molecole naturali l'evidenza sulle metastasi ossee è preclinica (melatonina, EGCG e quercetina in osteosarcoma o in vitro; polifenoli e deconiugazione ossea) e nessun RCT concluso con esiti scheletrici è stato reperito; il dato clinico più solido riguarda i rischi (epatotossicità da estratti di tè verde, antiossidanti in radioterapia). Nessun consiglio terapeutico. Rendiconto di verifica: 66 PMID e 17 record NCT segnati verificata (riletti da me 52 PMID e 15 NCT nel giro 1; gli altri confrontati con titolo e abstract o record da un controllo indipendente nel giro 2); 5 PMID e 2 NCT restano non verificati (compaiono come fonte secondaria o dato di congresso); giro 3 su affermazioni negative e registro fatto, con smentite parziali recepite (REaCT-Hold, REDUSE da congresso, NCT06023420 con SRE come esito primario registrato). Limite: testi integrali non letti; ricerche per parole chiave non sistematiche.",
    "normale": [
     {
      "testo": "Verdetto sulla premessa: RANKL/RANK è un asse causale dimostrato per l'osteoclastogenesi normale e, in modelli animali, per l'osteolisi tumorale; non è dimostrato che sia l'unico motore delle metastasi ossee né che il RANKL rilevante derivi dalle cellule tumorali piuttosto che dallo stroma.",
@@ -17234,14 +17234,29 @@
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
-      "id": "15738536",
+      "id": "29082518",
       "verificata": true
      },
      "inferenza": "Sintesi di RCT letti (placebo) e di una NMA (indiretta); la parte su denosumab è inferenza, non misura diretta",
      "altre_fonti": [
       {
        "tipo": "PMID",
+       "id": "33270906",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "15738536",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
        "id": "12359855",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "15197804",
        "verificata": true
       },
       {
@@ -17256,12 +17271,27 @@
       },
       {
        "tipo": "PMID",
+       "id": "8418243",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "12954579",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
        "id": "24590644",
        "verificata": true
       },
       {
        "tipo": "PMID",
        "id": "25732263",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "43209789",
        "verificata": true
       }
      ]
@@ -17738,8 +17768,8 @@
      "composto": "Acido zoledronico 4 mg vs placebo, CRPC con metastasi ossee",
      "bersaglio": "Osteoclasti (bisfosfonato azotato)",
      "fase": "Fase 3, RCT doppio cieco, n=643, 15 mesi",
-     "esito": "Almeno un SRE 33,2% vs 44,2% (differenza -11,0%, IC -20,3/-1,8; P=0,021); tempo al primo SRE: mediana 321 giorni nel placebo, non raggiunta con 4 mg; 8/4 mg non significativo (38,5%, P=0,222); il follow-up a 24 mesi (15173273) riguarda i 122 completatori: 38% vs 49% (differenza -11,0%, IC -20,2/-1,3; P=0,028), rischio continuo di SRE RR 0,64 (0,485-0,845), analisi per completatori",
-     "ragione": "Riduzione degli SRE rispetto a placebo in CRPC; i completatori sono circa un terzo e l'analisi a 24 mesi non è per intenzione di trattare",
+     "esito": "Almeno un SRE 33,2% vs 44,2% (differenza -11,0%, IC -20,3/-1,8; P=0,021); tempo al primo SRE: mediana 321 giorni nel placebo, non raggiunta con 4 mg; 8/4 mg non significativo (38,5%, P=0,222); completarono lo studio il 38% (4 mg), il 28% (8/4 mg) e il 31% (placebo); il follow-up a 24 mesi (15173273) riguarda i 122 pazienti che hanno completato 24 mesi (denominatore per braccio non riportato nell'abstract): 38% vs 49% (differenza -11,0%, IC -20,2/-1,3; P=0,028), rischio continuo di SRE RR 0,64 (0,485-0,845), analisi per completatori",
+     "ragione": "Riduzione degli SRE rispetto a placebo in CRPC; la quota di completatori a 15 mesi è bassa (28-38%) e l'analisi a 24 mesi non è per intenzione di trattare",
      "fonte": {
       "tipo": "PMID",
       "id": "12359855",
@@ -17830,6 +17860,11 @@
       {
        "tipo": "PMID",
        "id": "29253322",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02286830",
        "verificata": true
       }
      ]
@@ -18026,7 +18061,7 @@
      }
     },
     {
-     "testo": "Bilancio descrittivo contro nessun trattamento (non una raccomandazione): nelle revisioni Cochrane gli SRE diminuiscono con i bisfosfonati in mammella (RR 0,86, certezza alta) e mieloma (RR 0,74, moderata) e con acido zoledronico (RR 0,84, bassa) e denosumab (RR 0,72, bassa) in prostata; in prostata la funzione renale peggiora con acido zoledronico (RR 1,63, moderata) e l'osteonecrosi della mandibola è più frequente con denosumab (RR 3,45; IC 1,06-11,24; certezza alta); la mortalità non risulta diversa.",
+     "testo": "Bilancio descrittivo contro nessun trattamento (non una raccomandazione): nelle revisioni Cochrane gli SRE diminuiscono con i bisfosfonati in mammella (RR 0,86, certezza alta) e mieloma (RR 0,74, moderata) e con acido zoledronico (RR 0,84, bassa) e denosumab (RR 0,72, bassa; stima indiretta da NMA) in prostata; in prostata la funzione renale peggiora con acido zoledronico (RR 1,63, moderata) e l'osteonecrosi della mandibola è più frequente con denosumab (RR 3,45; IC 1,06-11,24; certezza alta); la mortalità non risulta diversa.",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
@@ -18195,8 +18230,8 @@
     },
     {
      "domanda": "Acido zoledronico e denosumab sono superiori a nessun trattamento (placebo) nelle metastasi ossee? (Domanda mal posta: 'superiori' mescola esiti diversi (SRE, sopravvivenza, dolore, qualità di vita) e farmaci con evidenza diversa; va separata per farmaco, tumore ed esito.)",
-     "verifica": "PARZIALMENTE FATTO: bisfosfonati GIÀ FATTO per gli SRE in mammella (RCT con pamidronato, clodronato, ibandronato 6 mg, acido zoledronico in Giappone; Cochrane 2017 RR 0,86, certezza alta), mieloma (pamidronato; Cochrane RR 0,74, moderata) e CRPC (acido zoledronico, 12359855); risultato misto nei tumori solidi non mammari (15197804) e negativo in prostata sensibile alla castrazione (24590644); in CRPC un secondo RCT con placebo e docetaxel (25224665, n=105) non mostra differenza nella frequenza di SRE; denosumab: nessun RCT contro placebo con potenza sugli SRE nelle metastasi ossee (solo DENIM, n=6), stime vs placebo solo da NMA indirette (Cochrane prostata RR 0,72, certezza bassa)",
-     "disegno": "Per denosumab: confronto contro placebo o osservazione in un contesto senza antiriassorbitivo standard (p. es. tumori con metastasi ossee non coperti dai trial pivotali) con SRE a 12 mesi; per i bisfosfonati: aggiornamento in epoca di terapie sistemiche moderne, dove i RCT originali sono degli anni 1993-2005",
+     "verifica": "PARZIALMENTE FATTO: bisfosfonati GIÀ FATTO per gli SRE in mammella (RCT con pamidronato, clodronato, ibandronato 6 mg, acido zoledronico in Giappone; Cochrane 2017 RR 0,86, certezza alta), mieloma (pamidronato; Cochrane RR 0,74, moderata) e CRPC (acido zoledronico, 12359855); risultato misto nei tumori solidi diversi da mammella e prostata (15197804) e negativo in prostata sensibile alla castrazione (24590644); in CRPC un secondo RCT con placebo e docetaxel (25224665, n=105) non mostra differenza nella frequenza di SRE; denosumab: nessun RCT contro placebo con potenza sugli SRE nelle metastasi ossee (solo DENIM, n=6), stime vs placebo solo da NMA indirette (Cochrane prostata RR 0,72, certezza bassa)",
+     "disegno": "Per denosumab: confronto contro placebo o osservazione in un contesto senza antiriassorbitivo standard (p. es. tumori con metastasi ossee non coperti dai trial pivotali) con SRE a 12 mesi; per i bisfosfonati: aggiornamento in epoca di terapie sistemiche moderne, dove i RCT originali sono in gran parte degli anni 1993-2005",
      "falsificazione": "Respinta (per denosumab) se HR SRE vs placebo ha IC che include 1 con potenza per HR 0,7; (per bisfosfonati) se gli SRE moderni non differiscono dal placebo. Nota: il placebo contro un antiriassorbitivo già standard solleva un tema etico: è un giudizio, non una fonte",
      "altre_fonti": [
       {
@@ -18247,6 +18282,31 @@
       {
        "tipo": "PMID",
        "id": "25732263",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "31014505",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "22906748",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "33835092",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "34185259",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "31806543",
        "verificata": true
       }
      ]
@@ -18379,7 +18439,7 @@
      }
     },
     {
-     "nome": "SRE totali, acido zoledronico e denosumab vs placebo/nessuno, prostata con metastasi ossee (Cochrane NMA)",
+     "nome": "SRE totali, acido zoledronico e denosumab vs placebo/nessuno, prostata con metastasi ossee (Cochrane NMA; denosumab = stima indiretta)",
      "stato": "misurato",
      "valore": "Acido zoledronico RR 0,84 (0,72-0,97); denosumab RR 0,72 (0,54-0,96); entrambi certezza bassa; mortalità ZA RR 0,90 (0,80-1,01), denosumab RR 0,93 (0,77-1,11), moderata",
      "fonte": {
