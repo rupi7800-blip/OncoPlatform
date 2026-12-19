@@ -37,8 +37,8 @@ def tab(rows, widths, head=True):
     if head: ts.append(('BACKGROUND', (0,0), (-1,0), colors.HexColor('#e6edf5')))
     t.setStyle(TableStyle(ts)); return t
 
-def forest(rows):
-    w, h, ox, oy = 15.5*cm, 1.0*cm*(len(rows)+2), 6.2*cm, .6*cm
+def forest(rows, sx='Favorisce il primo braccio', dx='Favorisce il secondo braccio'):
+    w, h, ox, oy = 15.5*cm, 1.0*cm*(len(rows)+2)+.6*cm, 6.2*cm, 1.2*cm
     d = Drawing(w, h)
     lo, hi = .55, 1.3
     x = lambda v: ox + (math.log(v)-math.log(lo))/(math.log(hi)-math.log(lo))*(w-ox-3.2*cm)
@@ -54,8 +54,8 @@ def forest(rows):
         d.add(String(w-3.0*cm, y-2, f'{hr:.2f} ({l:.2f}-{u:.2f})'.replace('.', ','), fontName='Body', fontSize=7.5))
     for v in (.6, .8, 1.0, 1.2):
         d.add(String(x(v)-5, oy-10, str(v).replace('.', ','), fontName='Body', fontSize=7))
-    d.add(String(x(.55), oy-21, 'Favorisce denosumab', fontName='Body', fontSize=7))
-    d.add(String(x(1.02), oy-21, 'Favorisce acido zoledronico', fontName='Body', fontSize=7))
+    d.add(String(x(.55), oy-21, sx, fontName='Body', fontSize=7))
+    d.add(String(x(1.02), oy-21, dx, fontName='Body', fontSize=7))
     return d
 
 def pool(rows):
@@ -74,7 +74,7 @@ def refs():
     seen = {}
     def w(o):
         if isinstance(o, dict):
-            if 'tipo' in o and 'id' in o and 'verificata' in o: seen[(o['tipo'], o['id'])] = seen.get((o['tipo'], o['id']), False) or o['verificata']
+            if 'tipo' in o and 'id' in o and 'verificata' in o: seen[(o['tipo'], o['id'])] = seen.get((o['tipo'], o['id']), True) and o['verificata']
             for v in o.values(): w(v)
         elif isinstance(o, list):
             for v in o: w(v)
@@ -104,10 +104,12 @@ E_ += [P('2.3 Tre giri di verifica delle fonti', H2),
 E_ += [P('3. Risultati', H1)]
 for r in S['risultati']:
     E_ += [P(r['h'], H2), P(r['p'])]
-rows = [('Mammella (21060033)', .82, .71, .95, False), ('Prostata CRPC (21353695)', .82, .71, .95, False), ('Altri tumori solidi e mieloma (21343556)', .84, .71, .98, False)]
-pm = pool(rows); rows.append(('Stima combinata descrittiva', pm[0], pm[1], pm[2], True))
-E_ += [P('Figura 1. Denosumab vs acido zoledronico: HR per il primo evento scheletrico (grafico a foresta).', H2), forest(rows),
-       P("Stima combinata a effetti fissi (calcolo descrittivo di questo rapporto): HR %s (IC 95%% %s-%s). Analisi combinata a livello di paziente pubblicata (22975218): HR 0,83 (0,76-0,90). Le due stime coincidono; l'eterogeneità non è stata testata in modo formale." % tuple(f'{v:.2f}'.replace('.', ',') for v in pm), SM)]
+FO = S.get('forest')
+if FO:
+  rows = [(a, b, c, d, False) for a, b, c, d in FO['righe']]
+  pm = pool(rows); rows.append(('Stima combinata descrittiva', pm[0], pm[1], pm[2], True))
+  E_ += [P('Figura 1. ' + FO['titolo'] + '.', H2), forest(rows, FO['sinistra'], FO['destra']),
+       P("Stima combinata a effetti fissi (calcolo descrittivo di questo rapporto): HR %s (IC 95%% %s-%s). %s L'eterogeneità non è stata testata in modo formale." % (tuple(f'{v:.2f}'.replace('.', ',') for v in pm) + (FO['riferimento_pubblicato'],)), SM)]
 
 E_ += [P('Tabella 1. Studi e tentativi censiti nella scheda', H2)]
 tr = [[Paragraph(x, SMB) for x in ('Composto', 'Fase / disegno', 'Esito', 'Ragione / note', 'Fonte')]]
@@ -145,9 +147,11 @@ E_ += [P('Sintesi della valutazione', H2)] + [P('• ' + t) for t in S['valutazi
 E_ += [P('7. Conclusioni', H1)] + [P('• ' + t) for t in S['conclusioni']]
 E_ += [P('8. Domande aperte (passo 6 della scheda)', H1)]
 for b in M['buchi']:
+    al = ', '.join(f"{a['tipo']} {a['id']}{'' if a['verificata'] else ' (non verificata)'}" for a in (b.get('altre_fonti') or []))
     E_ += [P(b['domanda'], H2), P('Verifica: ' + b['verifica'], SM), P('Disegno: ' + b['disegno'], SM), P('Falsificazione: ' + b['falsificazione'], SM)]
+    if al: E_.append(P('Fonti collegate: ' + al, SM))
 E_ += [P('Rendiconto di verifica della scheda', H1), P(M['note'].split('Rendiconto di verifica:')[-1].strip(), SM)]
-E_ += [P('Riferimenti', H1), P("Elenco degli identificativi citati nella scheda. 'verificata' = rilettura del record (PubMed o registro); 'non verificata' = fonte secondaria o non riletta. I titoli e gli abstract sono nei rispettivi record.", SM)]
+E_ += [P('Riferimenti', H1), P("Elenco degli identificativi citati nella scheda. 'verificata' = record riletto da me (giro 1) o confrontato con titolo e abstract o registro da un revisore indipendente (giro 2); 'non verificata' = fonte secondaria o non riletta; un identificativo risulta verificata solo se lo è in tutte le occorrenze. I titoli e gli abstract sono nei rispettivi record.", SM)]
 rf = refs()
 rr = [[Paragraph(x, SMB) for x in ('Identificativo', 'Stato', 'Collegamento')]]
 for (t, i), v in sorted(rf.items(), key=lambda z: (z[0][0], z[0][1])):

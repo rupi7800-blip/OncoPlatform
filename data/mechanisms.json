@@ -17281,7 +17281,7 @@
      },
      {
       "testo": "Inibitori di Src, catepsina K (odanacatib), DKK1/sclerostina, endotelina-1: vie parallele studiate soprattutto in preclinico o con marcatori di turnover; odanacatib in fase 2 ha ridotto un marcatore ma non ha esiti clinici.",
-      "livello": "ipotesi",
+      "livello": "clinico",
       "fonte": {
        "tipo": "PMID",
        "id": "21147688",
@@ -17965,6 +17965,16 @@
      "nome": "Differenza di sopravvivenza globale (denosumab vs zoledronato)",
      "stato": "misurato",
      "valore": "Simile nell'analisi combinata dei tre trial",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "22975218",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Ritardo mediano al primo SRE (denosumab vs zoledronato, analisi combinata)",
+     "stato": "misurato",
+     "valore": "8,21 mesi",
      "fonte": {
       "tipo": "PMID",
       "id": "22975218",
