@@ -18484,7 +18484,7 @@
   {
    "id": "letrozolo_ribociclib_carcinoma_mammario",
    "name": "Letrozolo e ribociclib nel carcinoma mammario HR+: meccanismi, risultati, sostituti e molecole naturali",
-   "note": "Affermazione di partenza: letrozolo e ribociclib sono i farmaci sistemici usati nella terapia del carcinoma mammario. Verdetto: (1) corretta ma delimitata: riguardano il carcinoma HR+ (ribociclib anche HER2-); letrozolo come inibitore dell'aromatasi e ribociclib come inibitore di CDK4/6, sempre insieme a una terapia endocrina; (2) contro placebo il letrozolo riduce le ricadute in adiuvante esteso (MA.17: DFS a 4 anni 93% vs 87%; MA.17R: 95% vs 91%; B-42 a 10 anni HR 0,85 senza vantaggio di OS) e ribociclib+letrozolo contro placebo+letrozolo riduce progressione (HR 0,56) e rischio di morte (OS HR 0,765 dal registro); in adiuvante NATALEE (non contro placebo) iDFS HR 0,749; (3) gli effetti avversi principali sono ematologici, QTc ed epatici per ribociclib e scheletrici/articolari per letrozolo; (4) i sostituti chimici (anastrozolo, exemestane, fulvestrant, palbociclib, abemaciclib) hanno PFS o DFS simili senza confronti diretti con ribociclib, con OS diversa tra i CDK4/6; (5) per le molecole naturali non esiste RCT con efficacia antitumorale: i dati sono in vitro (curcumina su ciclina D1/CDK4) o riguardano i sintomi (omega-3 negativo, curcumina pilota senza differenze, vitamina D positiva in piccolo studio con anastrozolo). Nessun consiglio terapeutico. Rendiconto di verifica: 30 PMID e 10 record NCT segnati verificata (riletti da me nel giro 1: 23 PMID e 6 NCT; gli altri confrontati con titolo e abstract nel giro 2); 0 PMID e 0 NCT restano non verificati (). Limite: testi integrali non letti; ricerche per parole chiave non sistematiche.",
+   "note": "Affermazione di partenza: letrozolo e ribociclib sono i farmaci sistemici usati nella terapia del carcinoma mammario. Verdetto: (1) corretta ma delimitata: riguardano il carcinoma HR+ (ribociclib anche HER2-); letrozolo come inibitore dell'aromatasi e ribociclib come inibitore di CDK4/6, sempre insieme a una terapia endocrina; (2) contro placebo il letrozolo riduce le ricadute in adiuvante esteso (MA.17: DFS a 4 anni 93% vs 87%; MA.17R: 95% vs 91%; B-42 a 10 anni HR 0,85 senza vantaggio di OS) e ribociclib+letrozolo contro placebo+letrozolo riduce progressione (HR 0,56) e rischio di morte (OS HR 0,765 dal registro); in adiuvante NATALEE (non contro placebo) iDFS HR 0,749; (3) gli effetti avversi principali sono ematologici, QTc ed epatici per ribociclib e scheletrici/articolari per letrozolo; (4) i sostituti chimici (anastrozolo, exemestane, fulvestrant, palbociclib, abemaciclib) hanno PFS o DFS simili senza RCT head-to-head di fase 3 con ribociclib (esiste un RCT piccolo ribociclib vs palbociclib, PFS non diversa), con OS diversa tra i CDK4/6; (5) per le molecole naturali non è stato reperito RCT con efficacia antitumorale insieme a letrozolo o ribociclib (esistono RCT di curcumina con chemioterapia, di altro partner): i dati sono in vitro (curcumina su ciclina D1/CDK4) o riguardano i sintomi (omega-3 negativo, curcumina pilota senza differenze, vitamina D positiva in piccolo studio con anastrozolo). Nessun consiglio terapeutico. Rendiconto di verifica: 30 PMID e 10 record NCT segnati verificata (riletti da me nel giro 1: 23 PMID e 6 NCT; gli altri confrontati con titolo e abstract nel giro 2); 2 PMID e 0 NCT restano non verificati (37111761, 39286738). Limite: testi integrali non letti; ricerche per parole chiave non sistematiche.",
    "normale": [
     {
      "testo": "Verdetto sulla premessa: letrozolo e ribociclib non sono 'i' farmaci del carcinoma mammario in generale. Sono usati nel carcinoma mammario con recettori ormonali positivi (HR+) e, per ribociclib, HER2-negativo; letrozolo da solo o come terapia endocrina di base, ribociclib sempre in aggiunta a una terapia endocrina (letrozolo o altro inibitore dell'aromatasi, fulvestrant). Nei tumori HR-negativi o HER2-positivi non sono i farmaci di riferimento: non è stato ricercato in questa scheda.",
@@ -18504,12 +18504,13 @@
     },
     {
      "testo": "Alterazione nel carcinoma HR+: segnalazione ER, ciclina D1 e CDK4/6 convergono su RB; la revisione farmacocinetica descrive l'ipereattivazione della via ciclina D-CDK4/6-Rb come associata ai tumori HR+.",
-     "livello": "clinico",
+     "livello": "in_vitro",
      "fonte": {
       "tipo": "PMID",
       "id": "28395543",
       "verificata": true
-     }
+     },
+     "inferenza": "Rassegna: non è una prova clinica"
     },
     {
      "testo": "Lacuna: i valori numerici di soppressione di estradiolo con letrozolo (mediane, percentuali) non sono stati riletti in questa scheda.",
@@ -18545,7 +18546,7 @@
      }
     },
     {
-     "testo": "Passo C (clinico): aggiungere ribociclib a letrozolo allunga la sopravvivenza libera da progressione contro placebo+letrozolo in prima linea (HR 0,56; IC 0,43-0,72; 18 mesi: 63,0% vs 42,2%) ; l'aggiornamento (29718092) riporta OS immatura HR 0,746 (0,517-1,078) e l'OS finale a circa 87 mesi, dal registro NCT01958021, è HR 0,765 (0,628-0,932).",
+     "testo": "Passo C (clinico): aggiungere ribociclib a letrozolo allunga la sopravvivenza libera da progressione contro placebo+letrozolo in prima linea (HR 0,56; IC 0,43-0,72; 18 mesi: 63,0% vs 42,2%); l'aggiornamento (29718092) riporta OS immatura HR 0,746 (0,517-1,078) e l'OS finale a circa 87 mesi, dal registro NCT01958021, è HR 0,765 (0,628-0,932).",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
@@ -18582,7 +18583,7 @@
      ]
     },
     {
-     "testo": "Passo E: l'effetto sulla sopravvivenza globale non è comune a tutta la classe CDK4/6: palbociclib+letrozolo non ha ridotto il rischio di morte (HR 0,96; IC 0,78-1,18) mentre ribociclib sì nei trial MONALEESA; confronti diretti tra i tre farmaci non sono stati reperiti.",
+     "testo": "Passo E: l'effetto sulla sopravvivenza globale non è comune a tutta la classe CDK4/6: palbociclib+letrozolo non ha ridotto il rischio di morte (HR 0,96; IC 0,78-1,18) mentre ribociclib sì nei trial MONALEESA; non esiste un RCT head-to-head di fase 3 tra i tre farmaci (solo un RCT piccolo ribociclib vs palbociclib, PFS non diversa, 39342581).",
      "livello": "clinico",
      "fonte": {
       "tipo": "PMID",
@@ -18840,8 +18841,8 @@
      "composto": "Abemaciclib + inibitore dell'aromatasi vs placebo (MONARCH-3) e + fulvestrant (MONARCH-2)",
      "bersaglio": "CDK4/6",
      "fase": "Fase 3, doppio cieco, n=493 e n=669",
-     "esito": "MONARCH-3: HR PFS 0,54 (0,41-0,72), diarrea 81,3% (G3 9,5% vs 1,2%), neutropenia G3/4 21,1% vs 1,2%; MONARCH-2: PFS mediana 16,4 vs 9,3 mesi (HR 0,553), diarrea 86,4% vs 24,7%, neutropenia 46,0% vs 4,0%",
-     "ragione": "Alternativa della classe con profilo di tossicità diverso (diarrea), senza confronto diretto con ribociclib",
+     "esito": "MONARCH-3: HR PFS 0,54 (0,41-0,72), diarrea 81,3% (G3 9,5% vs 1,2%), neutropenia G3/4 21,1% vs 1,2%; MONARCH-2: PFS mediana 16,4 vs 9,3 mesi (HR 0,553), diarrea 86,4% vs 24,7%, neutropenia di qualsiasi grado 46,0% vs 4,0%",
+     "ragione": "Alternativa della classe con profilo di tossicità diverso (diarrea), senza RCT head-to-head di fase 3 con ribociclib",
      "fonte": {
       "tipo": "PMID",
       "id": "28968163",
@@ -19027,7 +19028,7 @@
     },
     {
      "domanda": "Esiste un RCT di ribociclib contro placebo in adiuvante? (Riformulata: NATALEE confronta con terapia endocrina da sola, non con placebo.)",
-     "verifica": "PARZIALMENTE FATTO: NATALEE è in aperto contro terapia endocrina; in fase 2 esistono RCT con placebo: NCT03078751 (n=54, endpoint sicurezza, completato) e NCT02712723 (neoadiuvante con letrozolo, n=121, endpoint PEPI 0, risultati non riletti); in fase 3 un controllo con placebo in adiuvante non reperito (38959677); OS di NATALEE immatura",
+     "verifica": "PARZIALMENTE FATTO: NATALEE è in aperto contro terapia endocrina; in fase 2 esistono RCT con placebo: NCT03078751 (n=54, endpoint sicurezza, completato) e NCT02712723 (neoadiuvante con letrozolo, n=121, endpoint PEPI 0, risultati non riletti); in fase 3 un controllo con placebo in adiuvante non reperito (38959677 è un lavoro che dichiara l'assenza di dati adiuvanti controllati con placebo; non è un RCT); OS di NATALEE immatura",
      "disegno": "Analisi a follow-up lungo di NATALEE per OS e tossicità tardiva",
      "falsificazione": "Respinta se OS HR ha IC che include 1 con potenza prespecificata",
      "altre_fonti": [
@@ -19055,7 +19056,7 @@
     },
     {
      "domanda": "Esiste un RCT con efficacia antitumorale di una molecola naturale associata a letrozolo o ribociclib? (Domanda spezzata: efficacia antitumorale vs gestione di artralgia e sintomi da inibitori dell'aromatasi.)",
-     "verifica": "PARZIALMENTE FATTO per i sintomi (omega-3 negativo in S0927; curcumina pilota senza differenze; vitamina D con anastrozolo positiva in n=60); per l'antitumorale con letrozolo o ribociclib NON TROVATO (curcumina agisce su ciclina D1/CDK4 solo in vitro), mentre esistono RCT con altri partner: curcumina + paclitaxel vs placebo + paclitaxel n=150, ORR 51% vs 33% (32335356; singolo centro, endpoint surrogato); vitamina D3 con letrozolo senza differenza di sintomi (28770449 VITAL, 26868123); altri composti (resveratrolo, flavonoidi anti-aromatasi) solo in vitro o animale da fonti non riletti",
+     "verifica": "PARZIALMENTE FATTO per i sintomi (omega-3 negativo in S0927; curcumina pilota senza differenze; vitamina D con anastrozolo positiva in n=60); per l'antitumorale con letrozolo o ribociclib NON TROVATO (curcumina agisce su ciclina D1/CDK4 solo in vitro), mentre esistono RCT con altri partner: curcumina + paclitaxel vs placebo + paclitaxel n=150, ORR 51% vs 33% (32335356; singolo centro, endpoint surrogato), curcumina + docetaxel n=42 con ORR non diversa e studio fermato per futilità (39286738) e una revisione di 7 RCT con curcumina non efficace su OS e PFS in generale (37111761), entrambi non riletti da me; vitamina D3 con letrozolo senza differenza di sintomi (28770449 VITAL, 26868123); altri composti (resveratrolo, flavonoidi anti-aromatasi) solo in vitro o animale da fonti non riletti",
      "disegno": "RCT placebo-controllato dell'integratore aggiunto alla terapia endocrina con PFS o marcatori di estrogeno come endpoint",
      "falsificazione": "Respinta se PFS non differisce con IC che include 1 e margine prespecificato",
      "altre_fonti": [
@@ -19083,6 +19084,16 @@
        "tipo": "PMID",
        "id": "32335356",
        "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "39286738",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "37111761",
+       "verificata": false
       },
       {
        "tipo": "PMID",
@@ -19217,7 +19228,7 @@
     {
      "nome": "Efficacia antitumorale clinica di integratori o molecole naturali con letrozolo o ribociclib",
      "stato": "assente",
-     "valore": "Nessun RCT con letrozolo o ribociclib; RCT di curcumina con chemioterapia non sovrapponibili (ORR migliore in due su tre, uno fermato per futilità)",
+     "valore": "Nessun RCT con letrozolo o ribociclib; RCT di curcumina con chemioterapia (altro partner) non sovrapponibili: con paclitaxel ORR migliore, singolo centro (32335356)",
      "fonte": {
       "tipo": "PMID",
       "id": "32335356",
@@ -19227,7 +19238,7 @@
     {
      "nome": "Confronto diretto tra ribociclib, palbociclib e abemaciclib",
      "stato": "assente",
-     "valore": "Nessun RCT head-to-head di fase 3; solo confronti indiretti e real-world",
+     "valore": "Nessun RCT head-to-head di fase 3; un RCT piccolo ribociclib vs palbociclib con fulvestrant (39342581, PFS non diversa), uno di fase 2 con endpoint immunologico (NCT05766410), il resto confronti indiretti e real-world",
      "fonte": null
     }
    ],

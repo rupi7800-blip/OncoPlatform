@@ -121,7 +121,7 @@ E_.append(tab(tr, [3.1*cm, 2.6*cm, 4*cm, 4.2*cm, 3.1*cm]))
 
 E_ += [P('4. Discussione', H1), P(S['discussione'])]
 E_ += [P('5. Limiti e vantaggi', H1), P('5.1 Vantaggi di questo tipo di lavoro', H2)]
-for t in ["Verifica esplicita dell'affermazione di partenza invece della sua assunzione.",
+for t in S.get('vantaggi') or ["Verifica esplicita dell'affermazione di partenza invece della sua assunzione.",
           'Livelli di prova dichiarati per ogni affermazione, che evitano di trasferire il dato preclinico alla clinica.',
           'Tre giri di verifica con un revisore indipendente: nella presente analisi hanno individuato attribuzioni errate di bersagli, di studi e un identificativo errato.',
           'Registro dei trial letto insieme alla letteratura: emergono studi terminati, ritirati o non pubblicati, cioè il rischio di bias di pubblicazione.',
@@ -129,13 +129,14 @@ for t in ["Verifica esplicita dell'affermazione di partenza invece della sua ass
           'Le lacune sono tradotte in domande con criteri di falsificazione, invece di essere presentate come promettenti perché poco studiate.']:
     E_.append(P('• ' + t))
 E_.append(P('5.2 Limiti', H2))
-for t in ["Non è una revisione sistematica secondo PRISMA: non c'è un protocollo registrato a priori, né una ricerca esaustiva con doppia selezione indipendente; le ricerche sono per parole chiave e non sono stati interrogati Embase, Cochrane CENTRAL e letteratura grigia.",
+LIM_DEFAULT = ["Non è una revisione sistematica secondo PRISMA: non c'è un protocollo registrato a priori, né una ricerca esaustiva con doppia selezione indipendente; le ricerche sono per parole chiave e non sono stati interrogati Embase, Cochrane CENTRAL e letteratura grigia.",
           "I dati sono estratti da abstract e record di registro, non dai testi integrali: i dettagli di metodo, gli esiti secondari e i rischi di bias dei singoli studi non sono stati valutati con strumenti formali (ad esempio RoB 2).",
           "La stima combinata riguarda tre trial con lo stesso sponsor e lo stesso disegno; usa gli HR pubblicati, non i dati individuali, e non misura l'eterogeneità né il bias di pubblicazione.",
           "Le affermazioni negative (\"non trovato\") dipendono dalle query usate e non equivalgono a prova di assenza.",
           "Il giro 2 e il giro 3 sono stati svolti con revisori automatici supervisionati; gli errori residui sono possibili, in particolare sui testi non letti per intero. Alcune fonti restano 'non verificate' e sono indicate come tali.",
           "Dati di congresso o di rassegne secondarie (ad esempio REDUSE) non sono stati riletti alla fonte e non sono equiparabili a pubblicazioni peer-reviewed.",
-          "Evidenza preclinica e clinica non sono sommabili: un'analisi quantitativa unica per integratori non è possibile, perché mancano studi clinici con esiti scheletrici."]:
+          "Evidenza preclinica e clinica non sono sommabili: un'analisi quantitativa unica per integratori non è possibile, perché mancano studi clinici con esiti scheletrici."]
+for t in S.get('limiti') or LIM_DEFAULT:
     E_.append(P('• ' + t))
 
 E_ += [P('6. Valutazione oggettiva dei risultati', H1), P(S['valutazione_metodo'])]

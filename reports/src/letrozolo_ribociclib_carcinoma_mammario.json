@@ -54,7 +54,7 @@
   {
    "domanda": "Ribociclib+letrozolo riduce progressione e mortalità rispetto a placebo+letrozolo?",
    "giudizio": "PFS sì (HR 0,56); OS dal registro HR 0,765 (0,628-0,932); stessa direzione in MONALEESA-3 e -7.",
-   "certezza": "Alta per la PFS; moderata per la OS (valori dal registro, analisi esplorative con follow-up lungo e uso successivo di CDK4/6)",
+   "certezza": "Alta per la PFS; moderata per la OS (valori dal registro, endpoint secondario con test formale in MONALEESA-2, -3 e -7, ma partner endocrini diversi (letrozolo, fulvestrant, terapia endocrina con goserelin); esplorativa l'analisi di prima linea di MONALEESA-3; uso successivo di CDK4/6)",
    "motivazione": "RCT doppio cieco; OS dei registri, non dell'articolo (OS immatura nel 29718092); confusione dal trattamento successivo."
   },
   {
@@ -73,7 +73,7 @@
    "domanda": "Le alternative chimiche sono equivalenti?",
    "giudizio": "Tra inibitori dell'aromatasi in adiuvante sì per la DFS; tra CDK4/6 la PFS migliora con tutti ma palbociclib non riduce la mortalità; nessun RCT head-to-head di fase 3 tra i CDK4/6.",
    "certezza": "Moderata tra inibitori dell'aromatasi; bassa tra CDK4/6",
-   "motivazione": "Un solo RCT diretto tra inibitori dell'aromatasi; CDK4/6 solo contro placebo."
+   "motivazione": "Un solo RCT diretto tra inibitori dell'aromatasi riletto (FATA-GIM3, in aperto; altri confronti diretti esistono ma non sono stati riletti); CDK4/6 solo contro placebo."
   },
   {
    "domanda": "Esiste una molecola naturale con efficacia antitumorale clinica con letrozolo o ribociclib?",
@@ -113,5 +113,22 @@
    ]
   ],
   "riferimento_pubblicato": "I tre valori provengono dai record di registro riletti, non dagli articoli; la stima combinata è descrittiva e non è una meta-analisi formale: i tre trial hanno popolazioni e partner endocrini diversi (letrozolo, fulvestrant, terapia endocrina con goserelin)."
- }
+ },
+ "vantaggi": [
+  "Verifica esplicita dell'affermazione di partenza invece della sua assunzione.",
+  "Livelli di prova dichiarati per ogni affermazione, che evitano di trasferire il dato preclinico alla clinica.",
+  "Tre giri di verifica con revisori indipendenti: nella presente analisi hanno corretto attribuzioni di dati a fonti sbagliate (ad esempio l'OS di MONALEESA-2 e di MONALEESA-7, presente nel registro e non nell'abstract), una formulazione di equivalenza non supportata e affermazioni negative troppo assolute.",
+  "Registro dei trial letto insieme alla letteratura: emergono studi terminati o non pubblicati, cioè il rischio di bias di pubblicazione.",
+  "Sintesi quantitativa trasparente, riproducibile dagli intervalli dei registri, dichiarata descrittiva.",
+  "Le lacune sono tradotte in domande con criteri di falsificazione, invece di essere presentate come promettenti perché poco studiate."
+ ],
+ "limiti": [
+  "Non è una revisione sistematica secondo PRISMA: non c'è un protocollo registrato a priori, né una ricerca esaustiva con doppia selezione indipendente; le ricerche sono per parole chiave e non sono stati interrogati Embase, Cochrane CENTRAL e letteratura grigia.",
+  "I dati sono estratti da abstract e record di registro, non dai testi integrali: i dettagli di metodo, gli esiti secondari e i rischi di bias dei singoli studi non sono stati valutati con strumenti formali (ad esempio RoB 2).",
+  "La stima combinata riguarda tre trial con partner endocrini diversi (letrozolo, fulvestrant, terapia endocrina con goserelin) e non lo stesso disegno; usa gli HR dei registri, non i dati individuali, e non misura eterogeneità né bias di pubblicazione.",
+  "Le affermazioni negative (\"non trovato\") dipendono dalle query usate e non equivalgono a prova di assenza.",
+  "Il giro 2 e il giro 3 sono stati svolti con revisori automatici supervisionati; gli errori residui sono possibili, in particolare sui testi non letti per intero. Alcune fonti restano 'non verificate' e sono indicate come tali.",
+  "Rassegne secondarie e abstract di congresso non sono stati riletti alla fonte e non sono equiparabili a pubblicazioni peer-reviewed.",
+  "Evidenza preclinica e clinica non sono sommabili: un'analisi quantitativa unica per integratori non è possibile, perché mancano RCT con esiti antitumorali insieme a letrozolo o ribociclib."
+ ]
 }
