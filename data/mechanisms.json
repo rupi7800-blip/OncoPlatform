@@ -18480,6 +18480,769 @@
     }
    ],
    "report": "reports/rankl_rank_metastasi_ossee.pdf"
+  },
+  {
+   "id": "letrozolo_ribociclib_carcinoma_mammario",
+   "name": "Letrozolo e ribociclib nel carcinoma mammario HR+: meccanismi, risultati, sostituti e molecole naturali",
+   "note": "Affermazione di partenza: letrozolo e ribociclib sono i farmaci sistemici usati nella terapia del carcinoma mammario. Verdetto: (1) corretta ma delimitata: riguardano il carcinoma HR+ (ribociclib anche HER2-); letrozolo come inibitore dell'aromatasi e ribociclib come inibitore di CDK4/6, sempre insieme a una terapia endocrina; (2) contro placebo il letrozolo riduce le ricadute in adiuvante esteso (MA.17: DFS a 4 anni 93% vs 87%; MA.17R: 95% vs 91%; B-42 a 10 anni HR 0,85 senza vantaggio di OS) e ribociclib+letrozolo contro placebo+letrozolo riduce progressione (HR 0,56) e rischio di morte (OS HR 0,765 dal registro); in adiuvante NATALEE (non contro placebo) iDFS HR 0,749; (3) gli effetti avversi principali sono ematologici, QTc ed epatici per ribociclib e scheletrici/articolari per letrozolo; (4) i sostituti chimici (anastrozolo, exemestane, fulvestrant, palbociclib, abemaciclib) hanno PFS o DFS simili senza RCT head-to-head di fase 3 con ribociclib (esiste un RCT piccolo ribociclib vs palbociclib, PFS non diversa), con OS diversa tra i CDK4/6; (5) per le molecole naturali non è stato reperito RCT con efficacia antitumorale insieme a letrozolo o ribociclib (esistono RCT di curcumina con chemioterapia, di altro partner): i dati sono in vitro (curcumina su ciclina D1/CDK4) o riguardano i sintomi (omega-3 negativo, curcumina pilota senza differenze, vitamina D positiva in piccolo studio con anastrozolo). Nessun consiglio terapeutico. Rendiconto di verifica: 30 PMID e 10 record NCT segnati verificata (riletti da me nel giro 1: 23 PMID e 6 NCT; gli altri confrontati con titolo e abstract nel giro 2); 2 PMID e 0 NCT restano non verificati (37111761, 39286738). Limite: testi integrali non letti; ricerche per parole chiave non sistematiche.",
+   "normale": [
+    {
+     "testo": "Verdetto sulla premessa: letrozolo e ribociclib non sono 'i' farmaci del carcinoma mammario in generale. Sono usati nel carcinoma mammario con recettori ormonali positivi (HR+) e, per ribociclib, HER2-negativo; letrozolo da solo o come terapia endocrina di base, ribociclib sempre in aggiunta a una terapia endocrina (letrozolo o altro inibitore dell'aromatasi, fulvestrant). Nei tumori HR-negativi o HER2-positivi non sono i farmaci di riferimento: non è stato ricercato in questa scheda.",
+     "livello": "ipotesi",
+     "fonte": null,
+     "inferenza": "Premessa corretta e delimitata sulla base dei disegni dei trial riletti (MONALEESA-2, -3, -7, NATALEE: HR+/HER2-)"
+    },
+    {
+     "testo": "Stato normale: la via ciclina D-CDK4/6-RB (fosforilazione della proteina del retinoblastoma) governa il passaggio G1/S del ciclo cellulare; la dipendenza degli epiteli mammari dagli estrogeni è conoscenza generale non riletta in questa fonte.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28395543",
+      "verificata": true
+     },
+     "inferenza": "La parte sugli estrogeni non è nell'abstract citato"
+    },
+    {
+     "testo": "Alterazione nel carcinoma HR+: segnalazione ER, ciclina D1 e CDK4/6 convergono su RB; la revisione farmacocinetica descrive l'ipereattivazione della via ciclina D-CDK4/6-Rb come associata ai tumori HR+.",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28395543",
+      "verificata": true
+     },
+     "inferenza": "Rassegna: non è una prova clinica"
+    },
+    {
+     "testo": "Lacuna: i valori numerici di soppressione di estradiolo con letrozolo (mediane, percentuali) non sono stati riletti in questa scheda.",
+     "livello": "ipotesi",
+     "fonte": null
+    }
+   ],
+   "catena": [
+    {
+     "testo": "Passo A: estrogeni (prodotti dall'aromatasi, CYP19A1) attivano ER e inducono ciclina D1; il letrozolo, inibitore non steroideo dell'aromatasi, riduce gli estrogeni circolanti. L'azione sull'enzima è descritta da una revisione (14630089); l'efficacia clinica come terapia adiuvante dopo tamoxifene è misurata in un RCT contro placebo (DFS a 4 anni 93% vs 87%).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "14551341",
+      "verificata": true
+     },
+     "inferenza": "Il meccanismo enzimatico è descritto da una revisione (14630089) letta nell'abstract; la prova clinica è l'esito del trial",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "14630089",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Passo B: ribociclib è un inibitore selettivo di CDK4/6 che induce arresto in G1 a concentrazioni sub-micromolari in cellule pRb-positive (dato preclinico di rassegna).",
+     "livello": "in_vitro",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28395543",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Passo C (clinico): aggiungere ribociclib a letrozolo allunga la sopravvivenza libera da progressione contro placebo+letrozolo in prima linea (HR 0,56; IC 0,43-0,72; 18 mesi: 63,0% vs 42,2%); l'aggiornamento (29718092) riporta OS immatura HR 0,746 (0,517-1,078) e l'OS finale a circa 87 mesi, dal registro NCT01958021, è HR 0,765 (0,628-0,932).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27717303",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29718092",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT01958021",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Passo D: in adiuvante (NATALEE) ribociclib+inibitore dell'aromatasi vs inibitore dell'aromatasi da solo riduce eventi invasivi (iDFS HR 0,749; IC 0,628-0,892); la sopravvivenza globale era immatura. Il confronto non è con placebo (disegno aperto).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39442617",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03701334",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Passo E: l'effetto sulla sopravvivenza globale non è comune a tutta la classe CDK4/6: palbociclib+letrozolo non ha ridotto il rischio di morte (HR 0,96; IC 0,78-1,18) mentre ribociclib sì nei trial MONALEESA; non esiste un RCT head-to-head di fase 3 tra i tre farmaci (solo un RCT piccolo ribociclib vs palbociclib, PFS non diversa, 39342581).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38252901",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37653397",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "ridondanze": {
+    "studiate": true,
+    "voci": [
+     {
+      "testo": "Il beneficio di ribociclib in MONALEESA-2 è mantenuto indipendentemente da stato di PIK3CA o TP53, Rb totale, Ki67, p16 e da vari livelli di mRNA (analisi esplorativa): nessun marcatore che escluda pazienti dall'analisi esplorativa è stato identificato, con beneficio più marcato in assenza di alterazioni dei geni delle tirosin-chinasi recettoriali.",
+      "livello": "clinico",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "29718092",
+       "verificata": true
+      }
+     },
+     {
+      "testo": "Tra inibitori dell'aromatasi in adiuvante non emergono differenze significative di DFS a 5 anni (anastrozolo 90,0%, exemestane 88,0%, letrozolo 89,4%; P=0,24); lo studio non è disegnato per dimostrare equivalenza.",
+      "livello": "clinico",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "29482983",
+       "verificata": true
+      }
+     },
+     {
+      "testo": "Resistenza ai CDK4/6: la rassegna cita che i meccanismi di resistenza acquisita stanno emergendo; perdita di RB1 o ciclina E non sono stati riletti da fonti primarie in questa scheda.",
+      "livello": "ipotesi",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "28395543",
+       "verificata": true
+      }
+     },
+     {
+      "testo": "Dopo la sospensione del trattamento, nei pazienti in prima linea di MONALEESA-3 il 16,7% (ribociclib) e il 35,0% (placebo) hanno ricevuto un CDK4/6 successivo: l'OS del braccio placebo è quindi influenzata dall'uso successivo della classe.",
+      "livello": "clinico",
+      "fonte": {
+       "tipo": "PMID",
+       "id": "37653397",
+       "verificata": true
+      }
+     }
+    ]
+   },
+   "tentativi": [
+    {
+     "composto": "Letrozolo vs tamoxifene, adiuvante (BIG 1-98)",
+     "bersaglio": "Aromatasi",
+     "fase": "Fase 3, doppio cieco, n=8010, NCT00004205",
+     "esito": "DFS HR 0,81 (IC 0,70-0,93; P=0,003) a 25,8 mesi; ricadute a distanza HR 0,73 (0,60-0,88); più eventi scheletrici, cardiaci e ipercolesterolemia con letrozolo; più tromboembolia, tumore dell'endometrio e sanguinamento con tamoxifene",
+     "ragione": "Primo trial a confronto diretto con tamoxifene; follow-up lunghi con risultati meno netti non riletti",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "16382061",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Letrozolo vs placebo dopo 5 anni di tamoxifene (MA.17)",
+     "bersaglio": "Aromatasi",
+     "fase": "Fase 3, doppio cieco, n=5187, NCT00003140",
+     "esito": "DFS a 4 anni 93% vs 87% (75 vs 132 eventi); OS non diversa (P=0,25); osteoporosi 5,8% vs 4,5% (P=0,07); più vampate, artrite, artralgia, mialgia; trial interrotto per l'analisi intermedia",
+     "ragione": "Primo RCT contro placebo; conclusione anticipata dal comitato di monitoraggio",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "14551341",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT00003140",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Letrozolo vs placebo per ulteriori 5 anni dopo 5 anni di inibitore (MA.17R)",
+     "bersaglio": "Aromatasi",
+     "fase": "Fase 3, doppio cieco, n=1918",
+     "esito": "DFS a 5 anni 95% vs 91% (HR 0,66; P=0,01); OS a 5 anni 93% vs 94% (HR 0,97; P=0,83); tumore controlaterale HR 0,42; più dolore osseo, fratture e osteoporosi",
+     "ragione": "Prolunga DFS senza vantaggio di OS",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27264120",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Letrozolo vs placebo per 5 anni dopo inibitore o tamoxifene+inibitore (NSABP B-42)",
+     "bersaglio": "Aromatasi",
+     "fase": "Fase 3, doppio cieco, n=3966, NCT00382070",
+     "esito": "7 anni: HR 0,85 (IC 0,73-0,999; P=0,048) non significativo con soglia 0,0418; artralgia G3 2% vs 3% (30509771); a 10 anni (37184928) DFS HR 0,85 (0,74-0,96; P=0,01), OS HR 0,97 (0,82-1,15), fratture osteoporotiche ed eventi trombotici arteriosi non diversi",
+     "ragione": "Risultato primario non significativo, aggiornamento a 10 anni significativo sulla DFS ma senza OS",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "30509771",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37184928",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Anastrozolo, exemestane, letrozolo in adiuvante (FATA-GIM3)",
+     "bersaglio": "Aromatasi",
+     "fase": "Fase 3, aperto, n=3697, NCT00541086",
+     "esito": "DFS a 5 anni 90,0%, 88,0%, 89,4% (P=0,24); upfront vs dopo tamoxifene HR 0,89 (0,73-1,08)",
+     "ragione": "Nessuna differenza significativa tra i tre inibitori (lo studio non dimostra equivalenza): alternative chimiche in adiuvante senza differenza di DFS osservata",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29482983",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Fulvestrant vs anastrozolo, prima linea avanzata (FALCON)",
+     "bersaglio": "Recettore degli estrogeni (degradazione)",
+     "fase": "Fase 3, doppio cieco, n=462, NCT01602380",
+     "esito": "PFS HR 0,797 (IC 0,637-0,999); mediana 16,6 vs 13,8 mesi; artralgia 17% vs 10%",
+     "ragione": "Alternativa endocrina all'inibitore dell'aromatasi, confronto con anastrozolo non con letrozolo",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27908454",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Ribociclib + letrozolo vs placebo + letrozolo, prima linea postmenopausa (MONALEESA-2)",
+     "bersaglio": "CDK4/6 + aromatasi",
+     "fase": "Fase 3, doppio cieco, n=668, NCT01958021",
+     "esito": "PFS HR 0,56 (0,43-0,72); a 18 mesi 63,0% vs 42,2%; neutropenia G3/4 59,3% vs 0,9%; leucopenia 21,0% vs 0,6%; sospensioni per eventi avversi 7,5% vs 2,1%; aggiornamento: mediana PFS 25,3 vs 16,0 mesi (HR 0,568), OS immatura HR 0,746 (0,517-1,078); OS finale (registro) mediana 63,9 vs 51,4 mesi, HR 0,765 (0,628-0,932; P=0,004)",
+     "ragione": "Trial di riferimento contro placebo per la combinazione; i dati di OS finale sono del registro, non riletti nell'articolo",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27717303",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29718092",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT01958021",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Ribociclib + fulvestrant vs placebo + fulvestrant (MONALEESA-3)",
+     "bersaglio": "CDK4/6 + ER",
+     "fase": "Fase 3, doppio cieco, n=726 (484 vs 242 nell'articolo), NCT02422615",
+     "esito": "PFS mediana 20,5 vs 12,8 mesi (HR 0,593; IC 0,480-0,732; articolo 29860922); OS in prima linea con follow-up lungo 67,6 vs 51,8 mesi, HR 0,67 (0,50-0,90) (37653397); OS del registro HR 0,724 (0,568-0,924)",
+     "ragione": "Beneficio di PFS e OS con fulvestrant come partner",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29860922",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37653397",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02422615",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Ribociclib + terapia endocrina + goserelin vs placebo in premenopausa (MONALEESA-7)",
+     "bersaglio": "CDK4/6",
+     "fase": "Fase 3, doppio cieco, n=672, NCT02278120",
+     "esito": "PFS mediana 23,8 vs 13,0 mesi, HR 0,55 (0,44-0,69); neutropenia G3/4 61% vs 4%, leucopenia 14% vs 1%, sospensioni per eventi avversi 4% vs 3%, nessun decesso correlato (articolo 29804902); OS dal registro HR 0,712 (IC 0,535-0,948; P=0,00973), mediana non raggiunta vs 40,9 mesi",
+     "ragione": "Beneficio di PFS in premenopausa dall'articolo; l'OS è del registro, non dell'abstract",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "29804902",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT02278120",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Ribociclib + inibitore dell'aromatasi vs inibitore da solo, adiuvante (NATALEE)",
+     "bersaglio": "CDK4/6 + aromatasi",
+     "fase": "Fase 3, aperto, n=5101 (2549 vs 2552), NCT03701334",
+     "esito": "iDFS HR 0,749 (0,628-0,892; P=0,0012); iDFS a 3 anni 90,7% vs 87,6%; OS immatura; nessun nuovo segnale di sicurezza",
+     "ragione": "Il confronto non è contro placebo ma contro terapia endocrina da sola, in aperto",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39442617",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03701334",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Palbociclib + letrozolo vs placebo + letrozolo (PALOMA-2)",
+     "bersaglio": "CDK4/6",
+     "fase": "Fase 3, doppio cieco, n=666, NCT01740427",
+     "esito": "PFS mediana 24,8 vs 14,5 mesi (HR 0,58; 0,46-0,72); neutropenia G3/4 66,4% vs 1,4%; OS mediana 53,9 vs 51,2 mesi, HR 0,96 (0,78-1,18) non significativa",
+     "ragione": "Alternativa della classe: PFS migliorata, OS non ridotta in modo significativo",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27959613",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38252901",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT01740427",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Abemaciclib + inibitore dell'aromatasi vs placebo (MONARCH-3) e + fulvestrant (MONARCH-2)",
+     "bersaglio": "CDK4/6",
+     "fase": "Fase 3, doppio cieco, n=493 e n=669",
+     "esito": "MONARCH-3: HR PFS 0,54 (0,41-0,72), diarrea 81,3% (G3 9,5% vs 1,2%), neutropenia G3/4 21,1% vs 1,2%; MONARCH-2: PFS mediana 16,4 vs 9,3 mesi (HR 0,553), diarrea 86,4% vs 24,7%, neutropenia di qualsiasi grado 46,0% vs 4,0%",
+     "ragione": "Alternativa della classe con profilo di tossicità diverso (diarrea), senza RCT head-to-head di fase 3 con ribociclib",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "28968163",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "28580882",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Omega-3 vs placebo, artralgia da inibitori dell'aromatasi (SWOG S0927)",
+     "bersaglio": "Sintomo, non tumore",
+     "fase": "Fase 3, doppio cieco, n=262 (249 valutabili)",
+     "esito": "BPI-SF a 12 settimane P=0,58: miglioramento sostanziale (>50%) in entrambi i bracci; trigliceridi ridotti con omega-3",
+     "ragione": "Integratore naturale: prova negativa sul dolore articolare; non misura efficacia antitumorale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "25940724",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Curcumina in nanoemulsione vs placebo, artralgia da inibitori dell'aromatasi",
+     "bersaglio": "Sintomo, non tumore",
+     "fase": "Pilota randomizzato, n=42 (34 completati), NCT03865992",
+     "esito": "Questionari FACT-ES, DASH, BPI-SF e forza di presa senza differenza significativa; curcumina plasmatica solo nel braccio attivo; effetti gastrointestinali in entrambi",
+     "ragione": "Pilota di fattibilità: nessuna prova di efficacia; non misura attività antitumorale",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38280052",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03865992",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "composto": "Vitamina D2 ad alte dosi vs placebo, sintomi muscoloscheletrici con anastrozolo",
+     "bersaglio": "Sintomo, non tumore",
+     "fase": "Fase 2, doppio cieco, n=60",
+     "esito": "Dolore (FIQ, BPI) migliore con vitamina D a 2 mesi (P da 0,0045 a 0,04); BMD del collo femorale non cambiata vs calo con placebo (P=0,06)",
+     "ragione": "Segnale positivo di piccolo studio con anastrozolo (non letrozolo); da replicare",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "21691817",
+      "verificata": true
+     }
+    },
+    {
+     "composto": "Curcumina su cicline e CDK4 in linee cellulari",
+     "bersaglio": "Ciclina D1, CDK4, RB",
+     "fase": "In vitro (linee di mammella, prostata, squamose)",
+     "esito": "Riduzione di ciclina D1 e della fosforilazione di RB mediata da CDK4; effetto transcrizionale e proteolitico",
+     "ragione": "Solo in vitro: nessun dato clinico di attività CDK4/6 reperito",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "12483537",
+      "verificata": true
+     }
+    }
+   ],
+   "finestra": [
+    {
+     "testo": "Ribociclib, effetti avversi misurati: neutropenia G3/4 59,3% e leucopenia 21,0% (placebo 0,9% e 0,6%); sospensione per eventi avversi 7,5% vs 2,1% in MONALEESA-2.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27717303",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Ribociclib, QTc: meta-analisi di 14 RCT (n=16.196) con RR del prolungamento QTc 3,12 (2,09-4,65) per ribociclib e 1,51 (1,05-2,15) per palbociclib; il grado 3 solo con ribociclib.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39254653",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Segnali di farmacovigilanza (segnalazioni spontanee, non frequenze): per ribociclib prolungamento QT, epatotossicità, nefrotossicità, trombocitopenia; per palbociclib tossicità ematologica; per abemaciclib diarrea e polmonite interstiziale.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39123221",
+      "verificata": true
+     },
+     "inferenza": "Disproporzionalità in FAERS, non incidenza"
+    },
+    {
+     "testo": "Letrozolo, effetti avversi: osteoporosi di nuova diagnosi 5,8% vs 4,5% (P=0,07), più vampate, artrite, artralgia, mialgia (MA.17); più dolore osseo, fratture e osteoporosi con estensione a 10 anni (MA.17R); in B-42 artralgia G3 2% vs 3%; BIG 1-98: più eventi scheletrici, cardiaci e ipercolesterolemia vs tamoxifene.",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "14551341",
+      "verificata": true
+     },
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27264120",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "30509771",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "16382061",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "testo": "Sicurezza di ribociclib in adiuvante: nessun nuovo segnale di sicurezza nell'analisi finale di NATALEE; sospensione per qualsiasi causa in 78,3% (alla chiusura 42,8% ha completato 3 anni).",
+     "livello": "clinico",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39442617",
+      "verificata": true
+     }
+    },
+    {
+     "testo": "Interazioni con sostanze naturali o farmaci: per ribociclib sono descritte interazioni CYP3A4 da modelli farmacocinetici e da rassegne non rilette; non è stato riletto alcuno studio clinico su pompelmo o erba di San Giovanni.",
+     "livello": "ipotesi",
+     "fonte": null
+    }
+   ],
+   "buchi": [
+    {
+     "domanda": "Gli inibitori CDK4/6 migliorano la sopravvivenza globale nel carcinoma HR+/HER2- avanzato? (Domanda mal posta: la risposta è diversa per farmaco; va chiesto per singolo agente e linea.)",
+     "verifica": "PARZIALMENTE FATTO: ribociclib sì nei trial MONALEESA (OS registro HR 0,765 in MONALEESA-2, 0,712 in -7, 0,724 in -3; HR 0,67 in prima linea di MONALEESA-3 con follow-up lungo); palbociclib no in PALOMA-2 (HR 0,96; 0,78-1,18); abemaciclib non riletto; nessun RCT head-to-head di fase 3 con OS tra i tre farmaci (esistono un RCT piccolo ribociclib vs palbociclib con fulvestrant, PFS 12,69 vs 13,67 mesi, non significativa, e uno di fase 2 su tre CDK4/6 con endpoint immunologico)",
+     "disegno": "RCT head-to-head tra due CDK4/6 con OS come endpoint o analisi di rete con dati individuali",
+     "falsificazione": "Respinta se l'HR di OS tra i due farmaci ha IC che include 1 con potenza per HR 0,8",
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT01958021",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02278120",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02422615",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "38252901",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "37653397",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "39342581",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT05766410",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "domanda": "Esiste un RCT di ribociclib contro placebo in adiuvante? (Riformulata: NATALEE confronta con terapia endocrina da sola, non con placebo.)",
+     "verifica": "PARZIALMENTE FATTO: NATALEE è in aperto contro terapia endocrina; in fase 2 esistono RCT con placebo: NCT03078751 (n=54, endpoint sicurezza, completato) e NCT02712723 (neoadiuvante con letrozolo, n=121, endpoint PEPI 0, risultati non riletti); in fase 3 un controllo con placebo in adiuvante non reperito (38959677 è un lavoro che dichiara l'assenza di dati adiuvanti controllati con placebo; non è un RCT); OS di NATALEE immatura",
+     "disegno": "Analisi a follow-up lungo di NATALEE per OS e tossicità tardiva",
+     "falsificazione": "Respinta se OS HR ha IC che include 1 con potenza prespecificata",
+     "altre_fonti": [
+      {
+       "tipo": "NCT",
+       "id": "NCT03701334",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT03078751",
+       "verificata": true
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT02712723",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "38959677",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "domanda": "Esiste un RCT con efficacia antitumorale di una molecola naturale associata a letrozolo o ribociclib? (Domanda spezzata: efficacia antitumorale vs gestione di artralgia e sintomi da inibitori dell'aromatasi.)",
+     "verifica": "PARZIALMENTE FATTO per i sintomi (omega-3 negativo in S0927; curcumina pilota senza differenze; vitamina D con anastrozolo positiva in n=60); per l'antitumorale con letrozolo o ribociclib NON TROVATO (curcumina agisce su ciclina D1/CDK4 solo in vitro), mentre esistono RCT con altri partner: curcumina + paclitaxel vs placebo + paclitaxel n=150, ORR 51% vs 33% (32335356; singolo centro, endpoint surrogato), curcumina + docetaxel n=42 con ORR non diversa e studio fermato per futilità (39286738) e una revisione di 7 RCT con curcumina non efficace su OS e PFS in generale (37111761), entrambi non riletti da me; vitamina D3 con letrozolo senza differenza di sintomi (28770449 VITAL, 26868123); altri composti (resveratrolo, flavonoidi anti-aromatasi) solo in vitro o animale da fonti non riletti",
+     "disegno": "RCT placebo-controllato dell'integratore aggiunto alla terapia endocrina con PFS o marcatori di estrogeno come endpoint",
+     "falsificazione": "Respinta se PFS non differisce con IC che include 1 e margine prespecificato",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25940724",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "38280052",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "21691817",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "12483537",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "32335356",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "39286738",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "37111761",
+       "verificata": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "28770449",
+       "verificata": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "26868123",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "domanda": "Pompelmo, erba di San Giovanni e altri prodotti naturali alterano l'esposizione a ribociclib o letrozolo? (Riformulata: servono studi di interazione per singolo prodotto.)",
+     "verifica": "NON TROVATO come studio clinico specifico: solo rassegne e modelli farmacocinetici non riletti da me",
+     "disegno": "Studio di interazione farmacocinetica con ribociclib",
+     "falsificazione": "Respinta se AUC non cambia oltre il margine di bioequivalenza",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "28395543",
+       "verificata": true
+      }
+     ]
+    },
+    {
+     "domanda": "Esistono biomarcatori che predicono quali pazienti non traggono beneficio da ribociclib?",
+     "verifica": "PARZIALMENTE FATTO: analisi esplorativa MONALEESA-2 senza marcatori predittivi negativi chiari (PIK3CA, TP53, Rb totale, Ki67, p16); beneficio più evidente con geni delle tirosin-chinasi non alterati",
+     "disegno": "Analisi con interazione marcatore × trattamento in una coorte indipendente",
+     "falsificazione": "Respinta se l'interazione ha IC che include 1",
+     "altre_fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29718092",
+       "verificata": true
+      }
+     ]
+    }
+   ],
+   "parametri": [
+    {
+     "nome": "PFS, ribociclib+letrozolo vs placebo+letrozolo (MONALEESA-2)",
+     "stato": "misurato",
+     "valore": "HR 0,56 (0,43-0,72); aggiornamento HR 0,568 (0,457-0,704)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27717303",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "OS finale, ribociclib+letrozolo vs placebo+letrozolo",
+     "stato": "misurato",
+     "valore": "HR 0,765 (0,628-0,932), mediana 63,9 vs 51,4 mesi (registro)",
+     "fonte": {
+      "tipo": "NCT",
+      "id": "NCT01958021",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "iDFS adiuvante, ribociclib+inibitore vs inibitore (NATALEE)",
+     "stato": "misurato",
+     "valore": "HR 0,749 (0,628-0,892); 3 anni 90,7% vs 87,6%",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39442617",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "DFS, letrozolo vs placebo dopo tamoxifene (MA.17)",
+     "stato": "misurato",
+     "valore": "4 anni 93% vs 87%",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "14551341",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "DFS, letrozolo esteso vs placebo (B-42, 10 anni)",
+     "stato": "misurato",
+     "valore": "HR 0,85 (0,74-0,96); OS HR 0,97 (0,82-1,15)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "37184928",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "OS, palbociclib+letrozolo vs placebo+letrozolo",
+     "stato": "misurato",
+     "valore": "HR 0,96 (0,78-1,18)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "38252901",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Neutropenia G3/4 con ribociclib",
+     "stato": "misurato",
+     "valore": "59,3% vs 0,9% (MONALEESA-2)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "27717303",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Prolungamento QTc con ribociclib (meta-analisi)",
+     "stato": "misurato",
+     "valore": "RR 3,12 (2,09-4,65)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "39254653",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Dolore articolare, omega-3 vs placebo (S0927)",
+     "stato": "misurato",
+     "valore": "Nessuna differenza (P=0,58)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "25940724",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Efficacia antitumorale clinica di integratori o molecole naturali con letrozolo o ribociclib",
+     "stato": "assente",
+     "valore": "Nessun RCT con letrozolo o ribociclib; RCT di curcumina con chemioterapia (altro partner) non sovrapponibili: con paclitaxel ORR migliore, singolo centro (32335356)",
+     "fonte": {
+      "tipo": "PMID",
+      "id": "32335356",
+      "verificata": true
+     }
+    },
+    {
+     "nome": "Confronto diretto tra ribociclib, palbociclib e abemaciclib",
+     "stato": "assente",
+     "valore": "Nessun RCT head-to-head di fase 3; un RCT piccolo ribociclib vs palbociclib con fulvestrant (39342581, PFS non diversa), uno di fase 2 con endpoint immunologico (NCT05766410), il resto confronti indiretti e real-world",
+     "fonte": null
+    }
+   ],
+   "report": "reports/letrozolo_ribociclib_carcinoma_mammario.pdf"
   }
  ]
 }

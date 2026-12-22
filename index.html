@@ -21,6 +21,8 @@
   <label for="sel">Meccanismo</label>
   <select id="sel"></select>
   <button type="button" id="favbtn" aria-expanded="false" aria-controls="favpanel">★ Preferiti (<span id="favn">0</span>)</button>
+  <button type="button" class="pdfbtn" data-pdf="one">⬇ PDF di questa scheda</button>
+  <button type="button" class="pdfbtn" data-pdf="all">⬇ PDF di tutte le ricerche</button>
   <button type="button" id="instbtn" hidden>Installa app</button>
 </header>
 <section id="favpanel" hidden aria-live="polite"></section>
@@ -30,6 +32,7 @@
   <p><strong>Legenda fonti:</strong> <span class="b ok">verificata</span> controllata su PubMed o registro trial in sessione · <span class="b ko">non verificata</span> identificativo non riletto in sessione, oppure fonte non reperita. Gli identificativi non vengono mai inventati.</p>
   <p><strong>Installazione:</strong> su Android o computer usa il pulsante "Installa app" (o il menu del browser). Su iPhone e iPad: Condividi, poi "Aggiungi a Home". Dopo la prima visita le schede si aprono anche senza connessione; i link alle fonti richiedono la rete.</p>
 </footer>
+<script src="pdfgen.js"></script>
 <script src="app.js"></script>
 <script src="pwa.js"></script>
 </body>
