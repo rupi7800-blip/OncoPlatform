@@ -112,6 +112,74 @@ document.addEventListener('click', e=>{
     if(!p.hidden){ renderFav(); p.scrollIntoView({block:'start'}); }
   }
 });
+
+// Esportazione PDF: i risultati delle schede (una o tutte) in un file scaricabile, generato nel browser.
+let ALL = [];
+const srcT = (f) => (!f || !f.id) ? 'fonte non reperita (non verificata)' : f.tipo + ' ' + f.id + ' (' + (f.verificata === true ? 'verificata' : 'non verificata') + ')';
+const altreT = (o) => o && o.altre_fonti && o.altre_fonti.length ? ' Altre fonti: ' + o.altre_fonti.map(srcT).join('; ') + '.' : '';
+function claimBlocks(arr, empty){
+  if(!arr || !arr.length) return [{t:empty, gray:true, indent:8}];
+  const out = [];
+  arr.forEach(c=>{
+    out.push({t:'\u2022 ' + c.testo, indent:8, before:4, keep:3});
+    out.push({t:[c.livello?(LIV[c.livello]||c.livello):'', c.prova?'prova: '+c.prova:'', srcT(c.fonte), c.inferenza?'inferenza, non misura diretta':''].filter(Boolean).join(' - ') + '.' + altreT(c), size:8, gray:true, indent:18});
+  });
+  return out;
+}
+function mechBlocks(m, first){
+  const r = m.ridondanze || {studiate:false, voci:[]};
+  const b = [{t:m.name, size:15, bold:true, newPage:!first, after:4, keep:3}];
+  if(m.note) b.push({t:m.note, size:9, before:4});
+  if(m.report) b.push({t:'Rapporto di sintesi in PDF: ' + m.report + ' (scaricabile dalla scheda).', size:8, gray:true, before:4});
+  const sec = (t)=>b.push({t, size:11.5, bold:true, before:12, after:2, keep:4});
+  sec(SECTIONS[0][1]); b.push(...claimBlocks(m.normale,'Nessuna voce.'));
+  sec(SECTIONS[1][1]); b.push(...claimBlocks(m.catena,'Nessuna voce.'));
+  sec(SECTIONS[2][1]);
+  if(!r.studiate) b.push({t:'Nessuno studio di ridondanza reperito: \u00e8 un buco nella conoscenza, non un\'assenza di ridondanza.', size:9, bold:true, indent:8});
+  b.push(...claimBlocks(r.voci,'Nessuna via parallela registrata.'));
+  sec(SECTIONS[3][1]);
+  if(!(m.tentativi||[]).length) b.push({t:'Nessun tentativo registrato.', gray:true, indent:8});
+  (m.tentativi||[]).forEach(t=>{
+    b.push({t:'\u2022 ' + t.composto + ' - bersaglio: ' + t.bersaglio, bold:true, indent:8, before:4, keep:3});
+    b.push({t:'Fase: ' + (t.fase||'n.d.') + '. Esito: ' + (t.esito||'n.d.') + '. Ragione dell\'interruzione: ' + (t.ragione||'non reperita') + '. Fonte: ' + srcT(t.fonte) + '.' + altreT(t), size:8.5, indent:18});
+  });
+  sec(SECTIONS[4][1]); b.push(...claimBlocks(m.finestra,'Nessuna voce.'));
+  sec(SECTIONS[5][1]);
+  if(!(m.buchi||[]).length) b.push({t:'Nessuna domanda residua registrata.', gray:true, indent:8});
+  (m.buchi||[]).forEach(q=>{
+    b.push({t:'\u2022 ' + q.domanda, bold:true, indent:8, before:4, keep:3});
+    if(q.verifica) b.push({t:'Verifica nella letteratura: ' + q.verifica + altreT(q), size:8.5, indent:18});
+    b.push({t:'Disegno proposto: ' + q.disegno + ' Falsificata se: ' + q.falsificazione, size:8.5, indent:18});
+  });
+  sec(SECTIONS[6][1]);
+  if(!(m.parametri||[]).length) b.push({t:'Nessun parametro registrato.', gray:true, indent:8});
+  (m.parametri||[]).forEach(p=>b.push({t:'\u2022 ' + p.nome + ' [' + p.stato + ']' + (p.valore!=null&&p.valore!==''?': ' + p.valore:'') + ' - ' + srcT(p.fonte), indent:8, before:3, size:9}));
+  return b;
+}
+function pdfIntro(titolo, sub){
+  return [{t:'OncoPlatform', size:20, bold:true, after:2},
+    {t:titolo, size:13, bold:true, after:4, keep:3},
+    {t:sub + ' Generato il ' + new Date().toLocaleDateString('it-IT') + '.', size:9, gray:true, after:6},
+    {t:'Solo per ricerca e discussione scientifica: nessuna indicazione terapeutica per singoli pazienti. Legenda: "verificata" = identificativo riletto su PubMed o registro dei trial; "non verificata" = non riletto o fonte non reperita. Gli identificativi non vengono mai inventati. I livelli di prova (in vitro, ex vivo, modello animale, clinico, ipotesi) non sono sommabili.', size:8.5, after:8}];
+}
+function downloadPdf(which){
+  try {
+    const list = which === 'all' ? ALL : (cur ? [cur] : []);
+    if(!list.length) return;
+    const day = new Date().toISOString().slice(0,10);
+    let blocks = which === 'all'
+      ? pdfIntro('Risultati di tutte le ricerche (' + list.length + ' schede)', 'Raccolta completa delle schede a sei passi.').concat([{t:'Indice', size:11.5, bold:true, before:8, after:2}], list.map((m,i)=>({t:(i+1)+'. '+m.name, indent:8, size:9})))
+      : pdfIntro('Scheda: ' + cur.name, 'Risultati della ricerca selezionata.');
+    list.forEach((m,i)=>{ blocks = blocks.concat(mechBlocks(m, which !== 'all' && i === 0)); });
+    if(which !== 'all') blocks.splice(4, 1); // il titolo compare già nell'intestazione
+    const bytes = PDFGEN.build(blocks, {title:'OncoPlatform - ' + (which === 'all' ? 'tutte le ricerche' : cur.name), footer:'OncoPlatform - solo ricerca, nessuna indicazione terapeutica'});
+    PDFGEN.download(bytes, which === 'all' ? 'oncoplatform_tutte_le_ricerche_' + day + '.pdf' : 'oncoplatform_' + cur.id + '_' + day + '.pdf');
+  } catch(e){ alert('Impossibile creare il PDF: ' + (e.message||e)); }
+}
+document.addEventListener('click', e=>{
+  const p = e.target.closest('[data-pdf]');
+  if(p) downloadPdf(p.dataset.pdf);
+});
 function render(m){
   cur = m;
   if(!m){ $('#main').innerHTML='<div class="note">Nessun meccanismo disponibile.</div>'; return; }
@@ -132,6 +200,7 @@ function render(m){
   syncFav();
 }
 fetch('data/mechanisms.json').then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(d=>{
+  ALL = d.mechanisms;
   const sel = $('#sel');
   sel.innerHTML = d.mechanisms.map(m=>`<option value="${esc(m.id)}">${esc(m.name)}</option>`).join('');
   const go = () => { try { render(d.mechanisms.find(m=>m.id===sel.value)); } catch(e){ $('#main').innerHTML='<div class="note">Errore nella visualizzazione della scheda ('+esc(e.message||e)+').</div>'; } };
